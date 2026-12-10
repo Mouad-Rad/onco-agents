@@ -1,0 +1,19 @@
+{
+  "patient_id": "TCGA-75-5122",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": null,
+    "age_at_diagnosis_years": null,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "stage": "Stage IB",
+    "vital_status": "Dead",
+    "days_to_death": null,
+    "days_to_last_follow_up": null
+  },
+  "imaging": [],
+  "biology": [],
+  "reports": [],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD"
+  }
+}

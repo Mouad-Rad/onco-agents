@@ -1,0 +1,19 @@
+{
+  "patient_id": "TCGA-64-1677",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": null,
+    "age_at_diagnosis_years": 79.0,
+    "primary_diagnosis": "Not Reported",
+    "stage": null,
+    "vital_status": "Dead",
+    "days_to_death": 628.0,
+    "days_to_last_follow_up": null
+  },
+  "imaging": [],
+  "biology": [],
+  "reports": [],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD"
+  }
+}

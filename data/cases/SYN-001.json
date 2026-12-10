@@ -1,0 +1,26 @@
+{
+  "patient_id": "SYN-001",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 63.0,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "stage": "Stage IIA",
+    "vital_status": "Alive",
+    "days_to_death": null,
+    "days_to_last_follow_up": 820
+  },
+  "imaging": [
+    {"source": "synthetic", "modality": "CT", "body_part": "CHEST",
+     "study_id": "SYN-CT-001", "description": "Chest CT with contrast"}
+  ],
+  "biology": [
+    {"name": "EGFR mutation", "value": "L858R", "unit": null},
+    {"name": "CEA", "value": "8.2", "unit": "ng/mL"}
+  ],
+  "reports": [
+    {"source": "synthetic", "report_type": "radiology",
+     "text": "Spiculated 2.4 cm nodule in the right upper lobe. No pleural effusion. Mediastinal lymph nodes not enlarged."}
+  ],
+  "provenance": {"note": "fully synthetic case for pipeline testing"}
+}
