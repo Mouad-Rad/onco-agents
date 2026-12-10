@@ -1,0 +1,186 @@
+{
+  "patient_id": "TCGA-50-6595",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 74.5,
+    "year_of_diagnosis": 2009,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage IIIA",
+    "t_stage": "T2",
+    "n_stage": "N2",
+    "m_stage": "M0",
+    "residual_disease": null,
+    "smoking_status": "Current Reformed Smoker for > 15 yrs",
+    "smoking_quit_year": 1979,
+    "vital_status": "Dead",
+    "days_to_death": 189.0,
+    "days_to_last_follow_up": 189.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.140494957337365122665628989385",
+      "study_date": "2000-07-22 00:00:00.0",
+      "patient_age": "074Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "SCOUT",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "CHEST WO-Helical 5s",
+          "body_part": "LUNG",
+          "image_count": 38,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "Recon 2: CHEST WO-Helical 5s",
+          "body_part": "LUNG",
+          "image_count": 38,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 11,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.175167571598823717416844320294",
+      "study_date": "2000-08-17 00:00:00.0",
+      "patient_age": "074Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "2D WB AC",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "PT",
+          "description": "2D WB NAC",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT SCOUT",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "STD CTAC",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LUNG CTAC",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.414530650520592976265083061155",
+      "study_date": "2000-06-21 00:00:00.0",
+      "patient_age": "074Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "LOCALIZATION",
+          "body_part": "LUNG",
+          "image_count": 15,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "TIMING BOLUS PULMONARY ARTERY",
+          "body_part": "LUNG",
+          "image_count": 7,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "BOTTOM TO TOP",
+          "body_part": "LUNG",
+          "image_count": 197,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "Recon 2: BOTTOM TO TOP",
+          "body_part": "LUNG",
+          "image_count": 197,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "Reformatted",
+          "body_part": "LUNG",
+          "image_count": 131,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-1436",
+      "exam": "PA and lateral chest radiograph, XXXX at XXXX hours. ",
+      "indication": "XXXX-year-old male with worsening XXXX loss. Rule out malignancy.",
+      "findings": "The cardiac and mediastinal contours are within normal limits. There are calcifications of the aortic XXXX. The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms. There is haziness in the right lung apex. There is a 1.7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view. This may represent a vessel on end. There is no consolidation, pneumothorax, or effusion. There are mild degenerative changes of the spine.",
+      "impression": "1. Haziness in the right lung apex and questionable right middle lobe pulmonary nodule. These may be explained by overlapping structures, XXXX chest would be useful for further evaluation. 2. Emphysematous changes.",
+      "mesh_terms": [
+        "Calcinosis/aorta",
+        "Lung/hyperdistention",
+        "Diaphragm/flattened",
+        "Opacity/lung/apex/right",
+        "Density/lung/base/right/round",
+        "Nodule/lung/base/right",
+        "Emphysema",
+        "Spine/degenerative/mild"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 1,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "patient_id": "TCGA-50-5055",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 79.4,
+    "year_of_diagnosis": 2008,
+    "primary_diagnosis": "Adenocarcinoma with mixed subtypes",
+    "icd10": "C34.3",
+    "tumor_site": "Lower lobe, lung",
+    "laterality": "Left",
+    "stage": "Stage IIA",
+    "t_stage": "T1",
+    "n_stage": "N1",
+    "m_stage": "M0",
+    "residual_disease": "R0",
+    "smoking_status": "Not Reported",
+    "smoking_quit_year": null,
+    "vital_status": "Dead",
+    "days_to_death": 1830.0,
+    "days_to_last_follow_up": 1830.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.297120642515849721447416758417",
+      "study_date": "1998-12-25 00:00:00.0",
+      "patient_age": "079Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "FDG,Filtered Backprojection,WHOLE BODY",
+          "body_part": "LUNG",
+          "image_count": 32,
+          "manufacturer": "CTI / MIMvista"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.500165031271483517632573353740",
+      "study_date": "1998-12-25 00:00:00.0",
+      "patient_age": "079Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "ATTN,FDG,2D Iterative OSEM,WHOLE BODY",
+          "body_part": "LUNG",
+          "image_count": 161,
+          "manufacturer": "CTI / MIMvista"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-1571",
+      "exam": "Xray Chest PA and Lateral",
+      "indication": "Lung cancer.",
+      "findings": "The heart size and pulmonary vascularity appear within normal limits. Left pleural effusion is present. A mass density is present in the left midlung zone. This measures approximately 3.2 cm in diameter. Air-fluid level is present behind the heart which probably represents a hiatal hernia. Some XXXX of right lung atelectasis are noted. Osteopenia and XXXX deformities are present in the spine. Multiple surgical clips are noted. No pneumothorax is seen.",
+      "impression": "1. Left midlung mass. 2. Left base effusion. 3. Probable hiatal hernia.",
+      "mesh_terms": [
+        "Pleural Effusion/base/left",
+        "Density/lung/lingula",
+        "Mass/lung/lingula",
+        "Hernia, Hiatal",
+        "Pulmonary Atelectasis/right",
+        "Bone Diseases, Metabolic/spine",
+        "Deformity/spine",
+        "Surgical Instruments/multiple"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": null,
+      "patient_laterality": "Left"
+    }
+  }
+}

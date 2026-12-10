@@ -1,0 +1,82 @@
+{
+  "patient_id": "TCGA-50-6593",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 49.7,
+    "year_of_diagnosis": 2008,
+    "primary_diagnosis": "Adenocarcinoma with mixed subtypes",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage IIIA",
+    "t_stage": "T1",
+    "n_stage": "N2",
+    "m_stage": "M0",
+    "residual_disease": "R0",
+    "smoking_status": "Current Reformed Smoker for < or = 15 yrs",
+    "smoking_quit_year": null,
+    "vital_status": "Dead",
+    "days_to_death": 336.0,
+    "days_to_last_follow_up": 336.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.203479708730936953495099673125",
+      "study_date": "2000-01-06 00:00:00.0",
+      "patient_age": "049Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "SCOUT",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "HELICAL 5s",
+          "body_part": "LUNG",
+          "image_count": 125,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "Recon 2: HELICAL 5s",
+          "body_part": "LUNG",
+          "image_count": 125,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-517",
+      "exam": "Xray Chest PA and Lateral",
+      "indication": "724.1 lung nodule",
+      "findings": null,
+      "impression": "Calcified right basilar nodule compatible with granuloma / histoplasmoma. A few calcified right hilar lymph XXXX. Lungs overall well expanded and clear. Unremarkable mediastinal contour. No acute cardiopulmonary abnormality identified.",
+      "mesh_terms": [
+        "Granuloma/lung/base/right",
+        "Calcinosis/lung/hilum/lymph nodes/right/multiple",
+        "Nodule/lung/base/right",
+        "Calcinosis/lung/base/right"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 1,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

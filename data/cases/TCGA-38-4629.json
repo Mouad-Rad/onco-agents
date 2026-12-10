@@ -1,0 +1,119 @@
+{
+  "patient_id": "TCGA-38-4629",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "male",
+    "age_at_diagnosis_years": 68.7,
+    "year_of_diagnosis": 2003,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage IIB",
+    "t_stage": "T3",
+    "n_stage": "N0",
+    "m_stage": "M0",
+    "residual_disease": "R0",
+    "smoking_status": "Current Reformed Smoker for < or = 15 yrs",
+    "smoking_quit_year": 2003,
+    "vital_status": "Dead",
+    "days_to_death": 864.0,
+    "days_to_last_follow_up": 864.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.8421.9002.339796756301032857217469691853",
+      "study_date": "1994-04-29 00:00:00.0",
+      "patient_age": "068Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "Staging Chest  5.0  B30f",
+          "body_part": "LUNG",
+          "image_count": 63,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "Topogram  1.0  T20s",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "SIEMENS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.8421.9002.262499549436698155480465243799",
+      "study_date": "1994-04-29 00:00:00.0",
+      "patient_age": "068Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "Topogram  1.0  T20s",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "Staging Chest  5.0  B30f",
+          "body_part": "LUNG",
+          "image_count": 54,
+          "manufacturer": "SIEMENS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.8421.9002.156490705599276641298338320056",
+      "study_date": "1995-06-12 00:00:00.0",
+      "patient_age": "069Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "Topogram  1.0  T20s",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "Routine Chest  5.0  B40f",
+          "body_part": "LUNG",
+          "image_count": 62,
+          "manufacturer": "SIEMENS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-2944",
+      "exam": "Xray Chest PA and Lateral",
+      "indication": "XXXX",
+      "findings": null,
+      "impression": "There is a large masslike opacity in the right lung base which may represent a lung cancer. Additional evaluation XXXX advised. Right hilum appears prominent and may contain some enlarged lymph XXXX. Some calcified granulomas are seen with within the right lung. Unremarkable mediastinal contour. No effusions.",
+      "mesh_terms": [
+        "Mass/lung/base/right/large",
+        "Opacity/lung/base/right/large",
+        "Lung/hilum/right/prominent",
+        "Calcified Granuloma/lung/right/multiple"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

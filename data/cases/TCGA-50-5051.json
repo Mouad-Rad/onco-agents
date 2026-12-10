@@ -1,0 +1,96 @@
+{
+  "patient_id": "TCGA-50-5051",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 42.7,
+    "year_of_diagnosis": 2007,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Left",
+    "stage": "Stage IIIA",
+    "t_stage": "T2",
+    "n_stage": "N2",
+    "m_stage": "M0",
+    "residual_disease": "R0",
+    "smoking_status": "Current Reformed Smoker for < or = 15 yrs",
+    "smoking_quit_year": 2006,
+    "vital_status": "Dead",
+    "days_to_death": 478.0,
+    "days_to_last_follow_up": 478.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.277623970839946159192611850292",
+      "study_date": "1998-03-26 00:00:00.0",
+      "patient_age": "042Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "INSPIRATION",
+          "body_part": "LUNG",
+          "image_count": 429,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "EXPIRATION",
+          "body_part": "LUNG",
+          "image_count": 422,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "PRONE INSPRATION",
+          "body_part": "LUNG",
+          "image_count": 451,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-463",
+      "exam": "Xray Chest PA and Lateral",
+      "indication": "Preoperative, knee surgery.",
+      "findings": "There is a approximately 4 cm opacity with one XXXX margin and the other ill-defined in the lateral lower left lung is seen on the PA view. This is not definitely seen on the lateral view. There is no pneumothorax or pleural effusion. The cardiac silhouette is within normal limits. There are T-spine osteophytes. There is no pneumothorax or pleural effusion. There are calcified hilar lymph XXXX there",
+      "impression": "Approximately 4.8 cm mass in the left lower hemithorax. This is favored to be arising from the chest wall and be pleural based. A CT of the chest is recommended for further evaluation. Critical result notification documented through Primordial.",
+      "mesh_terms": [
+        "Opacity/lung/lower lobe/left",
+        "Osteophyte/thoracic vertebrae/multiple",
+        "Calcinosis/lung/hilum/lymph nodes",
+        "Mass/thorax/left"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": "left",
+      "patient_laterality": "Left"
+    }
+  }
+}

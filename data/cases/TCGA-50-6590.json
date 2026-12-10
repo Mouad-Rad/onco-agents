@@ -1,0 +1,94 @@
+{
+  "patient_id": "TCGA-50-6590",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 72.4,
+    "year_of_diagnosis": 2005,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage IB",
+    "t_stage": "T2",
+    "n_stage": "N0",
+    "m_stage": "M0",
+    "residual_disease": null,
+    "smoking_status": "Current Reformed Smoker for < or = 15 yrs",
+    "smoking_quit_year": 2002,
+    "vital_status": "Dead",
+    "days_to_death": 1288.0,
+    "days_to_last_follow_up": 1288.0,
+    "disease_response": "TF-Tumor Free"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.125969062420301466106414902377",
+      "study_date": "1996-12-13 00:00:00.0",
+      "patient_age": "072Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "PET WB-uncorrected",
+          "body_part": "LUNG",
+          "image_count": 261,
+          "manufacturer": "CPS"
+        },
+        {
+          "modality": "PT",
+          "description": "PET WB",
+          "body_part": "LUNG",
+          "image_count": 261,
+          "manufacturer": "CPS"
+        },
+        {
+          "modality": "CT",
+          "description": "Topogram",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT Spiral 5.0 B40s",
+          "body_part": "LUNG",
+          "image_count": 262,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT Spiral 5.0 B70s",
+          "body_part": "LUNG",
+          "image_count": 262,
+          "manufacturer": "SIEMENS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-3951",
+      "exam": " PA and lateral views. ",
+      "indication": "XXXX-year-old male. XXXX.",
+      "findings": "The cardiomediastinal silhouette is normal in size and contour. Masslike opacification of right apex. No pneumothorax or large pleural effusion. XXXX are grossly normal.",
+      "impression": "Worsening masslike opacification of right apex, suggesting worsening malignancy or malignancy with postobstructive pneumonia.",
+      "mesh_terms": [
+        "Opacity/lung/apex/right",
+        "Mass/lung/apex/right"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

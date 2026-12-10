@@ -1,0 +1,129 @@
+{
+  "patient_id": "TCGA-50-6591",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 63.2,
+    "year_of_diagnosis": 2007,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.3",
+    "tumor_site": "Lower lobe, lung",
+    "laterality": "Left",
+    "stage": "Stage IV",
+    "t_stage": "T2",
+    "n_stage": "N0",
+    "m_stage": "M1",
+    "residual_disease": null,
+    "smoking_status": "Lifelong Non-Smoker",
+    "smoking_quit_year": null,
+    "vital_status": "Dead",
+    "days_to_death": 119.0,
+    "days_to_last_follow_up": 119.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.319994044941868899289746299229",
+      "study_date": "1998-01-22 00:00:00.0",
+      "patient_age": "063Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "PET WB-uncorrected",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "CPS"
+        },
+        {
+          "modality": "PT",
+          "description": "PET WB",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "CPS"
+        },
+        {
+          "modality": "CT",
+          "description": "Topogram",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT Spiral 5.0 B40s",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT Spiral 5.0 B70s",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "FUSED PET/CT",
+          "body_part": "LUNG",
+          "image_count": 151,
+          "manufacturer": "Siemens"
+        },
+        {
+          "modality": "CT",
+          "description": "FUSED LUNG WINDOW",
+          "body_part": "LUNG",
+          "image_count": 59,
+          "manufacturer": "Siemens"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.371439624441448267540983688094",
+      "study_date": "1998-02-01 00:00:00.0",
+      "patient_age": "063Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 31,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-3791",
+      "exam": "Xray Chest PA and Lateral",
+      "indication": "XXXX.",
+      "findings": null,
+      "impression": "There are 2 XXXX masses within the right chest, largest over the right heart XXXX measuring up to 3.8 x 3.4 cm. The appearance is concerning for metastatic disease, given the history of right-sided breast cancer.",
+      "mesh_terms": [
+        "Mass/thorax/multiple"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": null,
+      "patient_laterality": "Left"
+    }
+  }
+}

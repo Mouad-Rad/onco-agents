@@ -1,0 +1,67 @@
+{
+  "patient_id": "TCGA-50-5044",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 72.7,
+    "year_of_diagnosis": 2002,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.3",
+    "tumor_site": "Lower lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage IIIB",
+    "t_stage": "T4",
+    "n_stage": "N1",
+    "m_stage": "M0",
+    "residual_disease": null,
+    "smoking_status": "Not Reported",
+    "smoking_quit_year": null,
+    "vital_status": "Dead",
+    "days_to_death": 624.0,
+    "days_to_last_follow_up": 624.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.569105199546131301526240895218",
+      "study_date": "1993-10-30 00:00:00.0",
+      "patient_age": "072Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "HELICAL MODE",
+          "body_part": "LUNG",
+          "image_count": 43,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-3182",
+      "exam": "CHEST FRONTAL AND LATERAL VIEWS dated XXXX at XXXX.",
+      "indication": "XXXX-year-old female with achalasia post myotomy in XXXX. Upper XXXX with retained contrast. Known right lung mass.",
+      "findings": "There is a moderate amount of retained contrast within the distal esophagus. There is no evidence of aspiration. A 3.0 cm nodule is present within the right hilum. No moderate to large pleural effusion or pneumothorax is identified. The cardiomediastinal silhouette is within normal limits. The pulmonary vasculature is normal.",
+      "impression": "1. Retained contrast in the distal esophagus. 2. Unchanged right hilar mass.",
+      "mesh_terms": [
+        "Nodule/lung/hilum/right",
+        "Mass/lung/hilum/right",
+        "Contrast Media/esophagus"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

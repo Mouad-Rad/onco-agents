@@ -1,0 +1,249 @@
+{
+  "patient_id": "TCGA-50-6673",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 84.0,
+    "year_of_diagnosis": 2004,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage I",
+    "t_stage": "T1",
+    "n_stage": "N0",
+    "m_stage": "M0",
+    "residual_disease": "R0",
+    "smoking_status": "Lifelong Non-Smoker",
+    "smoking_quit_year": null,
+    "vital_status": "Dead",
+    "days_to_death": 22.0,
+    "days_to_last_follow_up": 22.0,
+    "disease_response": "Unknown"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.825785084373537235569114192497",
+      "study_date": "1995-07-05 00:00:00.0",
+      "patient_age": "083Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "prone scout",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "decub scout",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 57,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 17,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 22,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 9,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 25,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 17,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 17,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 25,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.176388890598478027350479678176",
+      "study_date": "1995-07-05 00:00:00.0",
+      "patient_age": "083Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "decub scout",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "prone scout",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 17,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 25,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 57,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 22,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 9,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 17,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 25,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "DYNAMIC MODE",
+          "body_part": "LUNG",
+          "image_count": 17,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.831040543056463454351773985760",
+      "study_date": "1995-06-30 00:00:00.0",
+      "patient_age": "083Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "SCOUT",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "SCOUT",
+          "body_part": "LUNG",
+          "image_count": 63,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "Recon 2: SCOUT",
+          "body_part": "LUNG",
+          "image_count": 63,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-1581",
+      "exam": "PA and lateral chest x-XXXX ",
+      "indication": "XXXX-year-old female XXXX.",
+      "findings": "Cardiomediastinal silhouettes are within normal limits. There are 2 right upper lobe lung nodules, the largest measuring approximately 12 mm. Lungs are without focal consolidation, pneumothorax, or pleural effusion. Bony thorax is unremarkable.",
+      "impression": "Right upper lobe lung nodules. Recommend XXXX.",
+      "mesh_terms": [
+        "Nodule/lung/upper lobe/right/multiple"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 1,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

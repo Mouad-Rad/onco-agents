@@ -1,0 +1,90 @@
+{
+  "patient_id": "TCGA-50-5941",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 55.7,
+    "year_of_diagnosis": 2010,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.1",
+    "tumor_site": "Upper lobe, lung",
+    "laterality": "Right",
+    "stage": "Stage IIIA",
+    "t_stage": "T2a",
+    "n_stage": "N2",
+    "m_stage": "M0",
+    "residual_disease": null,
+    "smoking_status": "Current Smoker",
+    "smoking_quit_year": null,
+    "vital_status": "Alive",
+    "days_to_death": null,
+    "days_to_last_follow_up": 1474.0,
+    "disease_response": "TF-Tumor Free"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.811372462350348436115880241565",
+      "study_date": "2001-08-30 00:00:00.0",
+      "patient_age": "055Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "WB_2D AC",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "PT",
+          "description": "WB_2D NAC",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT SCOUT HEAD IN",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "ATTEN CORR CT",
+          "body_part": "LUNG",
+          "image_count": 267,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-3324",
+      "exam": "Xray Chest PA and Lateral",
+      "indication": "XXXX",
+      "findings": "The heart is normal in size. Atherosclerotic calcifications of the aorta. The mediastinum is stable. There is again soft tissue density projected over the right mid chest, XXXX patient's known large breast mass. The appearance is grossly stable to decreased from prior study. The lateral projection is suboptimal as patient could not raise XXXX. There is no pleural effusion.",
+      "impression": "Redemonstration of right chest wall mass compatible with patient's known breast carcinoma.",
+      "mesh_terms": [
+        "Atherosclerosis/aorta",
+        "Density/thorax/right",
+        "Mass/breast/large",
+        "Technical Quality of Image Unsatisfactory",
+        "Mass/thorax/right"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 0,
+      "report_side": "right",
+      "patient_laterality": "Right"
+    }
+  }
+}

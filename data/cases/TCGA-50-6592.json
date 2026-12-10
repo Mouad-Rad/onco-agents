@@ -1,0 +1,202 @@
+{
+  "patient_id": "TCGA-50-6592",
+  "cancer_type": "Lung adenocarcinoma",
+  "clinical": {
+    "gender": "female",
+    "age_at_diagnosis_years": 71.7,
+    "year_of_diagnosis": 2007,
+    "primary_diagnosis": "Adenocarcinoma, NOS",
+    "icd10": "C34.3",
+    "tumor_site": "Lower lobe, lung",
+    "laterality": "Left",
+    "stage": "Stage IB",
+    "t_stage": "T2",
+    "n_stage": "N0",
+    "m_stage": "M0",
+    "residual_disease": null,
+    "smoking_status": "Current Reformed Smoker for < or = 15 yrs",
+    "smoking_quit_year": null,
+    "vital_status": "Dead",
+    "days_to_death": 777.0,
+    "days_to_last_follow_up": 777.0,
+    "disease_response": "WT-With Tumor"
+  },
+  "imaging": [
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.256822832756566055874151999412",
+      "study_date": "1998-02-14 00:00:00.0",
+      "patient_age": "071Y",
+      "series": [
+        {
+          "modality": "PT",
+          "description": "PET WB-uncorrected",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "CPS"
+        },
+        {
+          "modality": "PT",
+          "description": "PET WB",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "CPS"
+        },
+        {
+          "modality": "CT",
+          "description": "Topogram",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT Spiral 5.0 B40s",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "CT Spiral 5.0 B70s",
+          "body_part": "LUNG",
+          "image_count": 226,
+          "manufacturer": "SIEMENS"
+        },
+        {
+          "modality": "CT",
+          "description": "FUSED PET/CT",
+          "body_part": "LUNG",
+          "image_count": 151,
+          "manufacturer": "Siemens"
+        },
+        {
+          "modality": "CT",
+          "description": "FUSED LUNG",
+          "body_part": "LUNG",
+          "image_count": 61,
+          "manufacturer": "Siemens"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.158531776447178658556468635746",
+      "study_date": "1998-03-13 00:00:00.0",
+      "patient_age": "071Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "INSPIRATION",
+          "body_part": "LUNG",
+          "image_count": 516,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "EXPIRATION",
+          "body_part": "LUNG",
+          "image_count": 516,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "PRONE INSPRATION",
+          "body_part": "LUNG",
+          "image_count": 574,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 1,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.162285621823889687624933267787",
+      "study_date": "1998-02-08 00:00:00.0",
+      "patient_age": "071Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "Recon 2:",
+          "body_part": "LUNG",
+          "image_count": 70,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "with Contrast",
+          "body_part": "LUNG",
+          "image_count": 70,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    },
+    {
+      "source": "TCIA",
+      "study_uid": "1.3.6.1.4.1.14519.5.2.1.6450.9002.301526640154768591243321309772",
+      "study_date": "1998-02-11 00:00:00.0",
+      "patient_age": "071Y",
+      "series": [
+        {
+          "modality": "CT",
+          "description": "HELICAL MODE",
+          "body_part": "LUNG",
+          "image_count": 14,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        },
+        {
+          "modality": "CT",
+          "description": "LOCALIZER",
+          "body_part": "LUNG",
+          "image_count": 2,
+          "manufacturer": "GE MEDICAL SYSTEMS"
+        }
+      ]
+    }
+  ],
+  "biology": [],
+  "reports": [
+    {
+      "source": "IU X-Ray (Open-i, NLM)",
+      "report_id": "IU-48",
+      "exam": "PA and lateral chest radiograph, XXXX at XXXX hours. ",
+      "indication": "XXXX-year-old female with XXXX.",
+      "findings": "The cardiac and mediastinal contours are within normal limits. The lungs are well-inflated and clear. There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma. There is no pneumothorax or effusion. Bony structures of the thorax are intact with minimal early degenerative change.",
+      "impression": "1. No evidence of acute cardiopulmonary process. 2. 8mm nodule in the left lung base, XXXX calcified granuloma.",
+      "mesh_terms": [
+        "Nodule/lung/base/left",
+        "Bone and Bones/thorax/degenerative/mild"
+      ]
+    }
+  ],
+  "provenance": {
+    "clinical": "GDC API / TCGA-LUAD",
+    "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
+    "report_match": {
+      "tier": 1,
+      "report_side": "left",
+      "patient_laterality": "Left"
+    }
+  }
+}
