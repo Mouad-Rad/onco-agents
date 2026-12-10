@@ -1,0 +1,10 @@
+langgraph>=0.2
+langchain-core>=0.3
+langchain-groq>=0.2
+neo4j>=5.20
+pandas>=2.2
+requests>=2.32
+pydantic>=2.7
+python-dotenv>=1.0
+tqdm
+pytest
