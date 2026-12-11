@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
+from src.llm import get_llm
 from langchain_groq import ChatGroq
 from neo4j import GraphDatabase
 
@@ -45,7 +46,7 @@ def get_facts(session, pid):
 
 
 def write_summary(facts):
-    llm = ChatGroq(model=os.getenv("GROQ_MODEL"), temperature=0)
+    llm = get_llm()
     msg = [("system", SYSTEM), ("human", f"Faits du dossier (JSON):\n{facts}\n\nRedige la synthese.")]
     return llm.invoke(msg).content.strip()
 
@@ -66,4 +67,5 @@ def run(pid):
 
 if __name__ == "__main__":
     run(sys.argv[1] if len(sys.argv) > 1 else "TCGA-50-5051")
+
 

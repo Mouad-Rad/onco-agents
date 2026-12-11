@@ -1,0 +1,186 @@
+{
+  "patient": "TCGA-50-6590",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IB",
+      "found": [
+        "IB",
+        "I"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N0",
+        "T2"
+      ],
+      "found": [
+        "T2",
+        "N0",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Patient code TCGA‑50‑6590 is a woman",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'female'"
+    },
+    {
+      "claim": "Patient age is 72.4 years",
+      "verdict": "supported",
+      "evidence": "patient.age = 72.4"
+    },
+    {
+      "claim": "Patient is a former smoker",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "Patient is deceased",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Dead'"
+    },
+    {
+      "claim": "Death interval is 1288 days",
+      "verdict": "supported",
+      "evidence": "patient.days_to_death = 1288.0"
+    },
+    {
+      "claim": "Follow‑up time is 1288 days",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 1288.0"
+    },
+    {
+      "claim": "Vital status is Dead",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Dead'"
+    },
+    {
+      "claim": "Disease response is TF‑Tumor Free",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+    },
+    {
+      "claim": "Diagnosis is adenocarcinoma of lung, not otherwise specified (Adenocarcinoma, NOS)",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "Tumor location is right upper lobe",
+      "verdict": "supported",
+      "evidence": "diagnostic.site = 'Upper lobe, lung' and diagnostic.laterality = 'Right'"
+    },
+    {
+      "claim": "Stage is IB (stage group I)",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IB' and diagnostic.stage_group = 'I'"
+    },
+    {
+      "claim": "TNM classification is T2 N0 M0",
+      "verdict": "supported",
+      "evidence": "diagnostic.t = 'T2', diagnostic.n = 'N0', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "ICD‑10 code is C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "A splice_donor_variant mutation in TP53 (variant X187_splice) was detected",
+      "verdict": "supported",
+      "evidence": "mutations includes {'gene':'TP53','variant':'X187_splice','consequence':'splice_donor_variant'}"
+    },
+    {
+      "claim": "A missense_variant mutation in PIK3CA (variant T342S) was detected",
+      "verdict": "supported",
+      "evidence": "mutations includes {'gene':'PIK3CA','variant':'T342S','consequence':'missense_variant'}"
+    },
+    {
+      "claim": "Imaging includes CT and PT series",
+      "verdict": "supported",
+      "evidence": "imagerie.modalites = ['CT','PT']"
+    },
+    {
+      "claim": "Number of imaging series is 5",
+      "verdict": "supported",
+      "evidence": "imagerie.series = 5"
+    },
+    {
+      "claim": "Total number of imaging images is 1047",
+      "verdict": "supported",
+      "evidence": "imagerie.images = 1047"
+    },
+    {
+      "claim": "The associated report is from another patient and does not describe the tumor of the present case",
+      "verdict": "supported",
+      "evidence": "Note: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Examination: PA and lateral views",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = ' PA and lateral views. '"
+    },
+    {
+      "claim": "Indication: XXXX‑year‑old male. XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Indication: XXXX-year-old male. XXXX'"
+    },
+    {
+      "claim": "Finding: The cardiomediastinal silhouette is normal in size and contour",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'The cardiomediastinal silhouette is normal in size and contour'"
+    },
+    {
+      "claim": "Finding: Masslike opacification of right apex",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Masslike opacification of right apex'"
+    },
+    {
+      "claim": "Finding: No pneumothorax or large pleural effusion",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'No pneumothorax or large pleural effusion'"
+    },
+    {
+      "claim": "Finding: XXXX are grossly normal",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'XXXX are grossly normal'"
+    },
+    {
+      "claim": "Impression: Worsening masslike opacification of right apex, suggesting worsening malignancy or malignancy with postobstructive pneumonia",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains the same impression sentence"
+    },
+    {
+      "claim": "Reported findings include a \"Mass\" located in the lung, apex, right",
+      "verdict": "supported",
+      "evidence": "rapports[0].trouvailles includes {'finding':'Mass','location':'lung, apex, right','side':'right'}"
+    },
+    {
+      "claim": "Reported findings include an \"Opacity\" at the same location and side",
+      "verdict": "supported",
+      "evidence": "rapports[0].trouvailles includes {'finding':'Opacity','location':'lung, apex, right','side':'right'}"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 28,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

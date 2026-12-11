@@ -1,0 +1,201 @@
+{
+  "patient": "TCGA-50-5044",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIIB",
+      "found": [
+        "IIIB",
+        "III"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N1",
+        "T4"
+      ],
+      "found": [
+        "T4",
+        "N1",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient TCGA-50-5044 est une femme.",
+      "verdict": "supported",
+      "evidence": "sex: 'female'"
+    },
+    {
+      "claim": "Le patient TCGA-50-5044 est âgé de 72,7 ans.",
+      "verdict": "supported",
+      "evidence": "age: 72.7"
+    },
+    {
+      "claim": "Le dossier du patient TCGA-50-5044 a été enregistré en 2002.",
+      "verdict": "supported",
+      "evidence": "year: 2002"
+    },
+    {
+      "claim": "Le statut tabagique du patient TCGA-50-5044 est non renseigné.",
+      "verdict": "supported",
+      "evidence": "smoking: 'unknown'"
+    },
+    {
+      "claim": "Le diagnostic est un adénocarcinome pulmonaire (adénocarcinome, SAI).",
+      "verdict": "supported",
+      "evidence": "type: 'Lung adenocarcinoma', detail: 'Adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "La tumeur est localisée au niveau du lobe inférieur du poumon droit.",
+      "verdict": "supported",
+      "evidence": "site: 'Lower lobe, lung', laterality: 'Right'"
+    },
+    {
+      "claim": "Le code CIM-10 est C34.3.",
+      "verdict": "supported",
+      "evidence": "icd10: 'C34.3'"
+    },
+    {
+      "claim": "La tumeur est classée au stade IIIB (groupe de stade III).",
+      "verdict": "supported",
+      "evidence": "stage: 'IIIB', stage_group: 'III'"
+    },
+    {
+      "claim": "Le profil TNM est T4 N1 M0.",
+      "verdict": "supported",
+      "evidence": "t: 'T4', n: 'N1', m: 'M0'"
+    },
+    {
+      "claim": "La patiente est décédée au 624,0e jour de suivi.",
+      "verdict": "supported",
+      "evidence": "vital_status: 'Dead', days_to_death: 624.0"
+    },
+    {
+      "claim": "La patiente est décédée avec persistance de la maladie tumorale (\"WT-With Tumor\").",
+      "verdict": "supported",
+      "evidence": "disease_response: 'WT-With Tumor'"
+    },
+    {
+      "claim": "Le dernier suivi a été réalisé à 624,0 jours.",
+      "verdict": "supported",
+      "evidence": "days_to_last_follow_up: 624.0"
+    },
+    {
+      "claim": "Une mutation faux-sens (missense_variant) E542K a été détectée sur le gène PIK3CA.",
+      "verdict": "supported",
+      "evidence": "gene: 'PIK3CA', variant: 'E542K', consequence: 'missense_variant'"
+    },
+    {
+      "claim": "Une mutation faux-sens (missense_variant) D634H a été identifiée sur le gène BRAF.",
+      "verdict": "supported",
+      "evidence": "gene: 'BRAF', variant: 'D634H', consequence: 'missense_variant'"
+    },
+    {
+      "claim": "Le dossier comporte un examen tomodensitométrique (CT).",
+      "verdict": "supported",
+      "evidence": "modalites: ['CT']"
+    },
+    {
+      "claim": "L'examen tomodensitométrique comprend 1 série totalisant 43 images.",
+      "verdict": "supported",
+      "evidence": "series: 1, images: 43"
+    },
+    {
+      "claim": "Le compte rendu externe provient d'un autre patient (dossier composite), ne décrit pas le présent patient et ne doit en aucun cas être relié à sa tumeur.",
+      "verdict": "supported",
+      "evidence": "NOTE: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient (dossier composite)."
+    },
+    {
+      "claim": "L'examen mentionné correspond à des clichés thoraciques de face et de profil (CHEST FRONTAL AND LATERAL VIEWS dated [mot masqué] at [mot masqué]).",
+      "verdict": "supported",
+      "evidence": "examen: 'CHEST FRONTAL AND LATERAL VIEWS dated XXXX at XXXX.'"
+    },
+    {
+      "claim": "L'indication concerne une femme de [mot masqué] ans présentant une achalasie après myotomie en [mot masqué].",
+      "verdict": "supported",
+      "evidence": "texte: 'Indication: XXXX-year-old female with achalasia post myotomy in XXXX.'"
+    },
+    {
+      "claim": "L'indication concerne un [mot masqué] supérieur avec rétention de produit de contraste.",
+      "verdict": "supported",
+      "evidence": "texte: 'Upper XXXX with retained contrast.'"
+    },
+    {
+      "claim": "L'indication mentionne une masse pulmonaire droite connue.",
+      "verdict": "supported",
+      "evidence": "texte: 'Known right lung mass.'"
+    },
+    {
+      "claim": "L'examen rapporte une quantité modérée de produit de contraste retenu dans l'œsophage distal.",
+      "verdict": "supported",
+      "evidence": "texte: 'There is a moderate amount of retained contrast within the distal esophagus.'"
+    },
+    {
+      "claim": "Il n'y a pas d'élément en faveur d'une inhalation.",
+      "verdict": "supported",
+      "evidence": "texte: 'There is no evidence of aspiration.'"
+    },
+    {
+      "claim": "Un nodule de 3,0 cm est visualisé au niveau du hile droit.",
+      "verdict": "supported",
+      "evidence": "texte: 'A 3.0 cm nodule is present within the right hilum.'"
+    },
+    {
+      "claim": "Aucun épanchement pleural modéré à abondant ni pneumothorax n'est identifié.",
+      "verdict": "supported",
+      "evidence": "texte: 'No moderate to large pleural effusion or pneumothorax is identified.'"
+    },
+    {
+      "claim": "La silhouette cardiomédiastinale est dans les limites de la normale.",
+      "verdict": "supported",
+      "evidence": "texte: 'The cardiomediastinal silhouette is within normal limits.'"
+    },
+    {
+      "claim": "La vascularisation pulmonaire est normale.",
+      "verdict": "supported",
+      "evidence": "texte: 'The pulmonary vasculature is normal.'"
+    },
+    {
+      "claim": "La conclusion mentionne une rétention de produit de contraste dans l'œsophage distal.",
+      "verdict": "supported",
+      "evidence": "texte: 'Impression: 1. Retained contrast in the distal esophagus.'"
+    },
+    {
+      "claim": "La conclusion mentionne une masse hilaire droite inchangée.",
+      "verdict": "supported",
+      "evidence": "texte: 'Impression: 2. Unchanged right hilar mass.'"
+    },
+    {
+      "claim": "Les constatations répertoriées rapportent du produit de contraste dans l'œsophage.",
+      "verdict": "supported",
+      "evidence": "trouvailles: [{'finding': 'Contrast Media', 'location': 'esophagus', 'side': None}]"
+    },
+    {
+      "claim": "Les constatations répertoriées rapportent une masse et un nodule au niveau du hile pulmonaire droit.",
+      "verdict": "supported",
+      "evidence": "trouvailles: [{'finding': 'Mass', 'location': 'lung, hilum, right', 'side': 'right'}, {'finding': 'Nodule', 'location': 'lung, hilum, right', 'side': 'right'}]"
+    }
+  ],
+  "n_claims": 31,
+  "supported": 31,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

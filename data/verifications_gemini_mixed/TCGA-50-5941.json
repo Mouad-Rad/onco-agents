@@ -1,0 +1,163 @@
+{
+  "patient": "TCGA-50-5941",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIIA",
+      "found": [],
+      "ok": false
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N2",
+        "T2a"
+      ],
+      "found": [
+        "T2a",
+        "N2",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est une femme de 55,7 ans",
+      "verdict": "supported",
+      "evidence": "patient['sex']='female', patient['age']=55.7"
+    },
+    {
+      "claim": "Le statut vital est « Alive »",
+      "verdict": "supported",
+      "evidence": "patient['vital_status']='Alive'"
+    },
+    {
+      "claim": "Suivi de 1474,0 jours depuis le dernier contrôle",
+      "verdict": "supported",
+      "evidence": "patient['days_to_last_follow_up']=1474.0"
+    },
+    {
+      "claim": "Le tabagisme est indiqué comme « current »",
+      "verdict": "supported",
+      "evidence": "patient['smoking']='current'"
+    },
+    {
+      "claim": "La réponse à la maladie est « TF‑Tumor Free »",
+      "verdict": "supported",
+      "evidence": "patient['disease_response']='TF-Tumor Free'"
+    },
+    {
+      "claim": "L’année de diagnostic est 2010",
+      "verdict": "supported",
+      "evidence": "patient['year']=2010"
+    },
+    {
+      "claim": "La tumeur est située dans le lobe supérieur du poumon droit (site : Upper lobe, lung ; latéralité : Right)",
+      "verdict": "supported",
+      "evidence": "diagnostic['site']='Upper lobe, lung', diagnostic['laterality']='Right'"
+    },
+    {
+      "claim": "Le code CIM‑10 est C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic['icd10']='C34.1'"
+    },
+    {
+      "claim": "Le type histologique est « Adenocarcinoma, NOS »",
+      "verdict": "supported",
+      "evidence": "diagnostic['detail']='Adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "Le stade TNM est T2a N2 M0",
+      "verdict": "supported",
+      "evidence": "diagnostic['t']='T2a', diagnostic['n']='N2', diagnostic['m']='M0'"
+    },
+    {
+      "claim": "Le groupe de stade est III et le stade précis est II A (IIIA)",
+      "verdict": "supported",
+      "evidence": "diagnostic['stage_group']='III', diagnostic['stage']='IIIA'"
+    },
+    {
+      "claim": "Mutation TP53 : variante V73Wfs*50, conséquence frameshift_variant",
+      "verdict": "supported",
+      "evidence": "mutations contains {'gene':'TP53','variant':'V73Wfs*50','consequence':'frameshift_variant'}"
+    },
+    {
+      "claim": "Mutation KRAS : variante G12A, conséquence missense_variant",
+      "verdict": "supported",
+      "evidence": "mutations contains {'gene':'KRAS','variant':'G12A','consequence':'missense_variant'}"
+    },
+    {
+      "claim": "L’imagerie comprend des séries de tomodensitométrie (CT) et de tomographie par émission de positons (PT) au nombre de 4 séries et 803 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0]['modalites']=['CT','PT'], imagerie[0]['series']=4, imagerie[0]['images']=803"
+    },
+    {
+      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "verdict": "supported",
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Indication : XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Indication: XXXX'"
+    },
+    {
+      "claim": "The heart is normal in size",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'The heart is normal in size'"
+    },
+    {
+      "claim": "Atherosclerotic calcifications of the aorta",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Atherosclerotic calcifications of the aorta'"
+    },
+    {
+      "claim": "The mediastinum is stable",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'The mediastinum is stable'"
+    },
+    {
+      "claim": "There is again soft tissue density projected over the right mid chest, XXXX patient's known large breast mass",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'There is again soft tissue density projected over the right mid chest, XXXX patient\\'s known large breast mass'"
+    },
+    {
+      "claim": "The appearance is grossly stable to decreased from prior study",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'The appearance is grossly stable to decreased from prior study'"
+    },
+    {
+      "claim": "The lateral projection is suboptimal as patient could not raise XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'The lateral projection is suboptimal as patient could not raise XXXX'"
+    },
+    {
+      "claim": "There is no pleural effusion",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'There is no pleural effusion'"
+    },
+    {
+      "claim": "Impression : Redemonstration of right chest wall mass compatible with patient's known breast carcinoma",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Impression: Redemonstration of right chest wall mass compatible with patient\\'s known breast carcinoma'"
+    }
+  ],
+  "n_claims": 24,
+  "supported": 24,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": false
+}

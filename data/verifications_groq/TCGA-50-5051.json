@@ -1,0 +1,170 @@
+{
+  "patient": "TCGA-50-5051",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIIA",
+      "found": [
+        "IIIA"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N2",
+        "T2"
+      ],
+      "found": [
+        "T2",
+        "N2",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "left",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est une femme de 42,7 ans",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'female' et patient.age = 42.7"
+    },
+    {
+      "claim": "Le patient est une ancienne fumeuse",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "Diagnostiquée en 2007 d’un adénocarcinome non spécifié du lobe supérieur du poumon gauche",
+      "verdict": "supported",
+      "evidence": "patient.year = 2007, diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Left', diagnostic.detail = 'Adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "Stade IIIA (T2 N2 M0)",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage_group = 'III', diagnostic.stage = 'IIIA', diagnostic.t = 'T2', diagnostic.n = 'N2', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "Résection R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Le type histologique est « Adenocarcinoma, NOS » selon la classification ICD‑10 C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS' et diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "Le statut vital est décédé",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Dead'"
+    },
+    {
+      "claim": "Le décès est survenu 478 jours après le diagnostic",
+      "verdict": "supported",
+      "evidence": "patient.days_to_death = 478.0"
+    },
+    {
+      "claim": "Le décès est survenu 478 jours depuis le dernier suivi",
+      "verdict": "contradicted",
+      "evidence": "patient.days_to_last_follow_up = 478.0 (le dernier suivi coïncide avec le décès, pas 478 jours avant)"
+    },
+    {
+      "claim": "La réponse à la maladie est notée « WT‑With Tumor »",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
+    },
+    {
+      "claim": "L’identifiant du dossier est TCGA‑50‑5051",
+      "verdict": "supported",
+      "evidence": "patient.id = 'TCGA-50-5051'"
+    },
+    {
+      "claim": "Mutation KRAS, variante G12C, consécutive à un variant de type missense_variant",
+      "verdict": "supported",
+      "evidence": "mutations contient {gene: 'KRAS', variant: 'G12C', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "Mutation KEAP1, variante G417R, consécutive à un variant de type missense_variant",
+      "verdict": "supported",
+      "evidence": "mutations contient {gene: 'KEAP1', variant: 'G417R', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "Imagerie réalisée par tomodensitométrie (CT) comprenant 5 séries et 1 304 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0].modalites = ['CT'], series = 5, images = 1304"
+    },
+    {
+      "claim": "Indication : Preoperative, knee surgery",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Indication: Preoperative, knee surgery.'"
+    },
+    {
+      "claim": "Findings : There is a approximately 4 cm opacity with one XXXX margin and the other ill-defined in the lateral lower left lung is seen on the PA view",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient la phrase exacte"
+    },
+    {
+      "claim": "This is not definitely seen on the lateral view",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'This is not definitely seen on the lateral view.'"
+    },
+    {
+      "claim": "There is no pneumothorax or pleural effusion",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'There is no pneumothorax or pleural effusion.'"
+    },
+    {
+      "claim": "The cardiac silhouette is within normal limits",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'The cardiac silhouette is within normal limits.'"
+    },
+    {
+      "claim": "There are T‑spine osteophytes",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'There are T-spine osteophytes.'"
+    },
+    {
+      "claim": "There are calcified hilar lymph XXXX there",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'There are calcified hilar lymph XXXX there'"
+    },
+    {
+      "claim": "Impression : Approximately 4.8 cm mass in the left lower hemithorax",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Impression: Approximately 4.8 cm mass in the left lower hemithorax.'"
+    },
+    {
+      "claim": "This is favored to be arising from the chest wall and be pleural based",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'This is favored to be arising from the chest wall and be pleural based.'"
+    },
+    {
+      "claim": "A CT of the chest is recommended for further evaluation",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'A CT of the chest is recommended for further evaluation.'"
+    },
+    {
+      "claim": "Critical result notification documented through Primordial",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Critical result notification documented through Primordial.'"
+    }
+  ],
+  "n_claims": 25,
+  "supported": 24,
+  "contradicted": 1,
+  "unverifiable": 0,
+  "rules_ok": true
+}

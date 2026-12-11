@@ -1,0 +1,151 @@
+{
+  "patient": "TCGA-50-6591",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IV",
+      "found": [
+        "IV",
+        "IV"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M1",
+        "N0",
+        "T2"
+      ],
+      "found": [
+        "T2",
+        "N0",
+        "M1"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "left",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Patient is a woman of 63,2 ans",
+      "verdict": "supported",
+      "evidence": "patient sex = female and age = 63.2"
+    },
+    {
+      "claim": "Patient is non‑fumeuse",
+      "verdict": "supported",
+      "evidence": "smoking = 'never'"
+    },
+    {
+      "claim": "Patient died 119 jours après le dernier suivi",
+      "verdict": "contradicted",
+      "evidence": "days_to_death = 119.0 and days_to_last_follow_up = 119.0 (death not after follow‑up)"
+    },
+    {
+      "claim": "Statut vital « Dead »",
+      "verdict": "supported",
+      "evidence": "vital_status = 'Dead'"
+    },
+    {
+      "claim": "Réponse tumorale « WT‑With Tumor »",
+      "verdict": "supported",
+      "evidence": "disease_response = 'WT-With Tumor'"
+    },
+    {
+      "claim": "Identifiant du dossier est TCGA‑50‑6591",
+      "verdict": "supported",
+      "evidence": "id = 'TCGA-50-6591'"
+    },
+    {
+      "claim": "Année de collecte est 2007",
+      "verdict": "supported",
+      "evidence": "year = 2007"
+    },
+    {
+      "claim": "Cancer est un adénocarcinome non spécifié (NOS) du lobe inférieur du poumon gauche",
+      "verdict": "supported",
+      "evidence": "detail = 'Adenocarcinoma, NOS', site = 'Lower lobe, lung', laterality = 'Left'"
+    },
+    {
+      "claim": "Stade du cancer est IV (T2 N0 M1)",
+      "verdict": "supported",
+      "evidence": "stage = 'IV', t = 'T2', n = 'N0', m = 'M1'"
+    },
+    {
+      "claim": "Groupe de stade est IV",
+      "verdict": "supported",
+      "evidence": "stage_group = 'IV'"
+    },
+    {
+      "claim": "Code ICD‑10 C34.3",
+      "verdict": "supported",
+      "evidence": "icd10 = 'C34.3'"
+    },
+    {
+      "claim": "Mutation frameshift_variant du gène TP53 (variant F54Sfs*69) détectée",
+      "verdict": "supported",
+      "evidence": "mutations include TP53 F54Sfs*69 with consequence frameshift_variant"
+    },
+    {
+      "claim": "Mutation missense_variant du gène EGFR (variant L833V) détectée",
+      "verdict": "supported",
+      "evidence": "mutations include EGFR L833V with consequence missense_variant"
+    },
+    {
+      "claim": "Mutation inframe_deletion du gène EGFR (variant K754_I759del) détectée",
+      "verdict": "supported",
+      "evidence": "mutations include EGFR K754_I759del with consequence inframe_deletion"
+    },
+    {
+      "claim": "Acquisitions CT comprennent 2 séries contenant 33 images",
+      "verdict": "supported",
+      "evidence": "imagerie entry: modalites ['CT'], series 2, images 33"
+    },
+    {
+      "claim": "Acquisitions combinées CT et PT comprennent 7 séries contenant 1 115 images",
+      "verdict": "supported",
+      "evidence": "imagerie entry: modalites ['CT','PT'], series 7, images 1115"
+    },
+    {
+      "claim": "Le compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "verdict": "supported",
+      "evidence": "note indique que le rapport IU provient d'un autre patient"
+    },
+    {
+      "claim": "Indication : XXXX",
+      "verdict": "supported",
+      "evidence": "rapport IU texte contient 'Indication: XXXX.'"
+    },
+    {
+      "claim": "Impression : There are 2 XXXX masses within the right chest, largest over the right heart XXXX measuring up to 3.8 x 3.4 cm",
+      "verdict": "supported",
+      "evidence": "rapport IU texte contient cette phrase avec les placeholders XXXX"
+    },
+    {
+      "claim": "The appearance is concerning for metastatic disease, given the history of right‑sided breast cancer",
+      "verdict": "supported",
+      "evidence": "rapport IU texte contient cette phrase"
+    },
+    {
+      "claim": "Finding : Mass, location = thorax, multiple",
+      "verdict": "supported",
+      "evidence": "trouvailles list includes finding 'Mass' location 'thorax, multiple'"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 20,
+  "contradicted": 1,
+  "unverifiable": 0,
+  "rules_ok": true
+}

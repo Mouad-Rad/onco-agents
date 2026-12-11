@@ -1,0 +1,157 @@
+[
+  {
+    "patient": "TCGA-38-4625",
+    "status": "verified",
+    "writes": 1,
+    "claims": 23,
+    "supported": 23,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-38-4629",
+    "status": "flagged",
+    "writes": 2,
+    "claims": 29,
+    "supported": 29,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": false
+  },
+  {
+    "patient": "TCGA-38-A44F",
+    "status": "verified",
+    "writes": 1,
+    "claims": 21,
+    "supported": 21,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-5044",
+    "status": "verified",
+    "writes": 1,
+    "claims": 14,
+    "supported": 14,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-5051",
+    "status": "flagged",
+    "writes": 2,
+    "claims": 25,
+    "supported": 24,
+    "contradicted": 1,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-5055",
+    "status": "verified",
+    "writes": 1,
+    "claims": 29,
+    "supported": 29,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-5941",
+    "status": "flagged",
+    "writes": 2,
+    "claims": 24,
+    "supported": 24,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": false
+  },
+  {
+    "patient": "TCGA-50-6590",
+    "status": "verified",
+    "writes": 1,
+    "claims": 28,
+    "supported": 28,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-6591",
+    "status": "flagged",
+    "writes": 2,
+    "claims": 21,
+    "supported": 20,
+    "contradicted": 1,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-6592",
+    "status": "verified",
+    "writes": 1,
+    "claims": 22,
+    "supported": 22,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-6593",
+    "status": "verified",
+    "writes": 1,
+    "claims": 23,
+    "supported": 23,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-6595",
+    "status": "error",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service tier `on_demand` on tokens per day (TPD): Limit 200"
+  },
+  {
+    "patient": "TCGA-50-6673",
+    "status": "corrected",
+    "writes": 2,
+    "claims": 19,
+    "supported": 19,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-8459",
+    "status": "verified",
+    "writes": 1,
+    "claims": 20,
+    "supported": 20,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true
+  },
+  {
+    "patient": "TCGA-50-8460",
+    "status": "error",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service tier `on_demand` on tokens per day (TPD): Limit 200"
+  },
+  {
+    "patient": "TCGA-J2-8192",
+    "status": "error",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service t"
+  },
+  {
+    "patient": "TCGA-J2-A4AE",
+    "status": "error",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service t"
+  },
+  {
+    "patient": "TCGA-J2-A4AG",
+    "status": "error",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service t"
+  }
+]

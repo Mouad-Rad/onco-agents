@@ -1,0 +1,58 @@
+[
+  {
+    "patient": "TCGA-38-4625",
+    "status": "verified",
+    "writes": 1,
+    "claims": 26,
+    "supported": 26,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "patient": "TCGA-38-4629",
+    "status": "verified",
+    "writes": 1,
+    "claims": 34,
+    "supported": 34,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "patient": "TCGA-38-A44F",
+    "status": "verified",
+    "writes": 1,
+    "claims": 28,
+    "supported": 28,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "patient": "TCGA-50-5044",
+    "status": "verified",
+    "writes": 1,
+    "claims": 31,
+    "supported": 31,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "gemini-flash-latest"
+  },
+  {
+    "patient": "TCGA-50-5051",
+    "status": "error",
+    "error": "Error calling model 'gemini-flash-latest' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details.",
+    "model": "gemini-flash-latest"
+  },
+  {
+    "patient": "TCGA-50-5055",
+    "status": "error",
+    "error": "Error calling model 'gemini-flash-latest' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details.",
+    "model": "gemini-flash-latest"
+  }
+]

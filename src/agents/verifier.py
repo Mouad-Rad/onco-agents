@@ -5,13 +5,15 @@ import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
+from src.llm import get_llm
 from langchain_groq import ChatGroq
 from neo4j import GraphDatabase
 
 from src.agents.writer import get_facts
+from src.llm_utils import ask_json_retry
 
 load_dotenv()
-llm = ChatGroq(model=os.getenv("GROQ_MODEL"), temperature=0)
+llm = get_llm()
 
 EXTRACT = """Decoupe la synthese en affirmations factuelles atomiques (une information par affirmation).
 Reponds UNIQUEMENT par un tableau JSON: [{"claim": "...", "source": "TCGA|GDC|TCIA|IU"}]
@@ -29,6 +31,10 @@ evidence = courte justification citant le fait."""
 
 
 def ask_json(system, human):
+    return ask_json_retry(llm, system, human)
+
+
+def ask_json_unused(system, human):
     out = llm.invoke([("system", system), ("human", human)]).content
     m = re.search(r"\[.*\]", out, re.S)
     return json.loads(m.group(0))
@@ -39,7 +45,7 @@ def rule_checks(facts, summary):
     d = facts["diagnostic"]
     res = []
 
-    stages = re.findall(r"stade\s+([IV]+[ABC]?)\b", body, re.I)
+    stages = [t for ln in body.splitlines() if re.search(r"stade|stage", ln, re.I) for t in re.findall(r"\b(?:IV|I{1,3})[ABC]?\b", ln)]
     ok = all(s.upper() in (str(d.get("stage")).upper(), str(d.get("stage_group")).upper()) for s in stages)
     res.append({"check": "stade", "expected": d.get("stage"), "found": stages, "ok": bool(stages) and ok})
 
@@ -96,6 +102,9 @@ if __name__ == "__main__":
     for c in r["claims"]:
         if c["verdict"] != "supported":
             print("\n  [", c["verdict"], "]", c["claim"], "\n     ->", c["evidence"])
+
+
+
 
 
 

@@ -1,0 +1,251 @@
+{
+  "patient": "TCGA-50-6595",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIIA",
+      "found": [
+        "IIIA",
+        "III"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N2",
+        "T2"
+      ],
+      "found": [
+        "T2",
+        "N2",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est une femme.",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'female'"
+    },
+    {
+      "claim": "La patiente est âgée de 74,5 ans.",
+      "verdict": "supported",
+      "evidence": "patient.age = 74.5"
+    },
+    {
+      "claim": "La patiente est une ancienne fumeuse.",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "La patiente est enregistrée sous l'identifiant TCGA-50-6595.",
+      "verdict": "supported",
+      "evidence": "patient.id = 'TCGA-50-6595'"
+    },
+    {
+      "claim": "L'enregistrement correspond à l'année 2009.",
+      "verdict": "supported",
+      "evidence": "patient.year = 2009"
+    },
+    {
+      "claim": "Le diagnostic posé est un adénocarcinome pulmonaire (Adenocarcinoma, NOS).",
+      "verdict": "supported",
+      "evidence": "type = 'Lung adenocarcinoma', diagnostic.detail = 'Adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "Le diagnostic est classé sous le code CIM-10 C34.1.",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "La tumeur primitive est localisée au niveau du lobe supérieur du poumon droit.",
+      "verdict": "supported",
+      "evidence": "diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Right'"
+    },
+    {
+      "claim": "Le stade clinique rapporté est de stade IIIA (groupe de stade III).",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IIIA', diagnostic.stage_group = 'III'"
+    },
+    {
+      "claim": "La classification TNM est T2 N2 M0.",
+      "verdict": "supported",
+      "evidence": "diagnostic.t = 'T2', diagnostic.n = 'N2', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "La réponse à la maladie est documentée comme « WT-With Tumor ».",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
+    },
+    {
+      "claim": "La patiente est décédée à 189,0 jours.",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Dead', patient.days_to_death = 189.0"
+    },
+    {
+      "claim": "Le dernier suivi de la patiente est à 189,0 jours.",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 189.0"
+    },
+    {
+      "claim": "Deux mutations du gène EGFR sont rapportées.",
+      "verdict": "supported",
+      "evidence": "mutations liste deux entrées pour le gène EGFR"
+    },
+    {
+      "claim": "Une mutation faux-sens du gène EGFR présente le variant S768I.",
+      "verdict": "supported",
+      "evidence": "gene = 'EGFR', variant = 'S768I', consequence = 'missense_variant'"
+    },
+    {
+      "claim": "Une mutation faux-sens du gène EGFR présente le variant G719A.",
+      "verdict": "supported",
+      "evidence": "gene = 'EGFR', variant = 'G719A', consequence = 'missense_variant'"
+    },
+    {
+      "claim": "Le dossier d'imagerie comprend une étude avec la modalité CT totalisant 6 séries et 549 images.",
+      "verdict": "supported",
+      "evidence": "imagerie[0]: modalites = ['CT'], series = 6, images = 549"
+    },
+    {
+      "claim": "Une deuxième étude d'imagerie combinant les modalités CT et PT comporte 5 séries et 1069 images.",
+      "verdict": "supported",
+      "evidence": "imagerie[1]: modalites = ['CT', 'PT'], series = 5, images = 1069"
+    },
+    {
+      "claim": "Une troisième étude d'imagerie avec la modalité CT comprend 4 séries et 89 images.",
+      "verdict": "supported",
+      "evidence": "imagerie[2]: modalites = ['CT'], series = 4, images = 89"
+    },
+    {
+      "claim": "Le compte rendu provient d'une source externe et concerne un autre patient, ne décrivant pas ce patient et n'étant pas relié à sa tumeur.",
+      "verdict": "supported",
+      "evidence": "La note indique que le compte rendu IU provient d'un autre patient"
+    },
+    {
+      "claim": "L'examen mentionné dans le compte rendu externe est une radiographie thoracique postéro-antérieure et de profil, réalisée à [mot masqué] à [mot masqué] heures.",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = 'PA and lateral chest radiograph, XXXX at XXXX hours. '"
+    },
+    {
+      "claim": "L'indication du compte rendu externe rapporte un homme de [mot masqué] ans présentant une aggravation de perte de [mot masqué], avec pour motif d'écarter une malignité.",
+      "verdict": "supported",
+      "evidence": "texte: 'Indication: XXXX-year-old male with worsening XXXX loss. Rule out malignancy.'"
+    },
+    {
+      "claim": "Les contours cardiaques et médiastinaux sont dans les limites de la normale.",
+      "verdict": "supported",
+      "evidence": "texte: 'The cardiac and mediastinal contours are within normal limits.'"
+    },
+    {
+      "claim": "Des calcifications de [mot masqué] aortique sont présentes.",
+      "verdict": "supported",
+      "evidence": "texte: 'There are calcifications of the aortic XXXX.'"
+    },
+    {
+      "claim": "Les poumons sont hyperinsufflés avec une augmentation de l'espace clair rétrosternal et un aplatissement des hémidiaphragmes.",
+      "verdict": "supported",
+      "evidence": "texte: 'The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms.'"
+    },
+    {
+      "claim": "Un flou est présent au niveau de l'apex pulmonaire droit.",
+      "verdict": "supported",
+      "evidence": "texte: 'There is haziness in the right lung apex.'"
+    },
+    {
+      "claim": "Une densité nodulaire de 1,7 cm est visible à la base pulmonaire droite médiale sur la vue de face, mais non identifiée sur la vue de profil, pouvant représenter un vaisseau vu de face.",
+      "verdict": "supported",
+      "evidence": "texte: 'There is a 1.7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view. This may represent a vessel on end.'"
+    },
+    {
+      "claim": "Il n'y a pas de condensation, de pneumothorax ou d'épanchement.",
+      "verdict": "supported",
+      "evidence": "texte: 'There is no consolidation, pneumothorax, or effusion.'"
+    },
+    {
+      "claim": "De légers remaniements dégénératifs du rachis sont notés.",
+      "verdict": "supported",
+      "evidence": "texte: 'There are mild degenerative changes of the spine.'"
+    },
+    {
+      "claim": "En conclusion, le compte rendu retient un flou au sommet pulmonaire droit.",
+      "verdict": "supported",
+      "evidence": "texte: 'Impression: 1. Haziness in the right lung apex...'"
+    },
+    {
+      "claim": "En conclusion, le compte rendu retient un nodule pulmonaire douteux du lobe moyen droit, pouvant s'expliquer par une superposition de structures.",
+      "verdict": "supported",
+      "evidence": "texte: 'questionable right middle lobe pulmonary nodule. These may be explained by overlapping structures'"
+    },
+    {
+      "claim": "Un examen thoracique [mot masqué] est mentionné comme étant utile pour une évaluation plus approfondie.",
+      "verdict": "supported",
+      "evidence": "texte: 'XXXX chest would be useful for further evaluation.'"
+    },
+    {
+      "claim": "Des signes d'emphysème sont retenus en conclusion.",
+      "verdict": "supported",
+      "evidence": "texte: '2. Emphysematous changes.'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent des anomalies au niveau du rachis (dégénératif léger).",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Spine', location 'degenerative, mild'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent de l'emphysème.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Emphysema'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent un nodule à la base du poumon droit.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Nodule', location 'lung, base, right', side 'right'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent une densité ronde à la base du poumon droit.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Density', location 'lung, base, right, round', side 'right'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent une opacité à l'apex pulmonaire droit.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Opacity', location 'lung, apex, right', side 'right'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent un aplatissement diaphragmatique.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Diaphragm', location 'flattened'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent une hyperdistension pulmonaire.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Lung', location 'hyperdistention'"
+    },
+    {
+      "claim": "Les constatations répertoriées incluent une calcinose de l'aorte.",
+      "verdict": "supported",
+      "evidence": "trouvailles: finding 'Calcinosis', location 'aorta'"
+    }
+  ],
+  "n_claims": 41,
+  "supported": 41,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

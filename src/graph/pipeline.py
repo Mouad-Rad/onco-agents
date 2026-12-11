@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import TypedDict
 
 from dotenv import load_dotenv
+from src.llm import get_llm
 from langchain_groq import ChatGroq
 from langgraph.graph import END, START, StateGraph
 from neo4j import GraphDatabase
@@ -12,6 +13,7 @@ from src.agents.kg_loader import load_patient
 from src.agents.normalizer import normalize
 from src.agents.verifier import verify
 from src.agents.writer import SYSTEM, get_facts
+from src.llm_utils import invoke_retry
 from src.schema import PatientCase
 
 load_dotenv()
@@ -73,8 +75,8 @@ def write_node(state):
     if state.get("feedback"):
         human += ("\n\nUne verification a releve ces erreurs dans ta version precedente. "
                   "Corrige-les en respectant strictement les faits:\n" + state["feedback"])
-    llm = ChatGroq(model=os.getenv("GROQ_MODEL"), temperature=0)
-    summary = llm.invoke([("system", SYSTEM), ("human", human)]).content.strip()
+    llm = get_llm()
+    summary = invoke_retry(llm, [("system", SYSTEM), ("human", human)]).strip()
     Path("data/summaries").mkdir(parents=True, exist_ok=True)
     Path(f"data/summaries/{pid}.md").write_text(summary, encoding="utf-8")
     return {"summary": summary, "attempts": state.get("attempts", 0) + 1}
@@ -123,3 +125,5 @@ def build():
 
 def run_patient(pid):
     return build().invoke({"patient_id": pid})
+
+

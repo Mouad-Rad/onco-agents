@@ -1,0 +1,191 @@
+{
+  "patient": "TCGA-50-5055",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIA",
+      "found": [
+        "IIA",
+        "II"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N1",
+        "T1"
+      ],
+      "found": [
+        "T1",
+        "N1",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "left",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Patiente de sexe féminin, âgée de 79,4 ans, identifiée sous le code TCGA‑50‑5055, décédée après 1 830 jours de suivi",
+      "verdict": "supported",
+      "evidence": "patient.sex='female', patient.age=79.4, patient.id='TCGA-50-5055', patient.vital_status='Dead', patient.days_to_last_follow_up=1830"
+    },
+    {
+      "claim": "Statut vital : décédée",
+      "verdict": "supported",
+      "evidence": "patient.vital_status='Dead'"
+    },
+    {
+      "claim": "Durée jusqu’au décès de 1 830 jours",
+      "verdict": "supported",
+      "evidence": "patient.days_to_death=1830"
+    },
+    {
+      "claim": "Statut tabagique : non renseigne",
+      "verdict": "supported",
+      "evidence": "patient.smoking='unknown'"
+    },
+    {
+      "claim": "Réponse à la maladie : WT‑With Tumor",
+      "verdict": "supported",
+      "evidence": "patient.disease_response='WT-With Tumor'"
+    },
+    {
+      "claim": "Localisation de la tumeur : lobe inférieur du poumon gauche, site C34.3",
+      "verdict": "supported",
+      "evidence": "diagnostic.site='Lower lobe, lung', diagnostic.laterality='Left', diagnostic.icd10='C34.3'"
+    },
+    {
+      "claim": "Type histologique : adénocarcinome avec sous‑types mixtes",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail='Adenocarcinoma with mixed subtypes'"
+    },
+    {
+      "claim": "Stade clinique : stade IIA (groupe II)",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage='IIA', diagnostic.stage_group='II'"
+    },
+    {
+      "claim": "Stade clinique : T1 N1 M0",
+      "verdict": "supported",
+      "evidence": "diagnostic.t='T1', diagnostic.n='N1', diagnostic.m='M0'"
+    },
+    {
+      "claim": "Stade clinique : résection R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual='R0'"
+    },
+    {
+      "claim": "Aucune mutation répertoriée dans le jeu de données fourni",
+      "verdict": "supported",
+      "evidence": "mutations=[]"
+    },
+    {
+      "claim": "Imagerie disponible en tomographie par émission de positons (PT) : 2 séries au total",
+      "verdict": "supported",
+      "evidence": "imagerie contains two entries with modalites ['PT']"
+    },
+    {
+      "claim": "Première série comprend 161 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0].images=161"
+    },
+    {
+      "claim": "Seconde série comprend 32 images",
+      "verdict": "supported",
+      "evidence": "imagerie[1].images=32"
+    },
+    {
+      "claim": "Total d'images = 193",
+      "verdict": "supported",
+      "evidence": "161 + 32 = 193"
+    },
+    {
+      "claim": "Ce compte rendu ne décrit pas la patiente du présent dossier",
+      "verdict": "supported",
+      "evidence": "Note indique que le compte rendu IU provient d'un autre patient"
+    },
+    {
+      "claim": "Indication : Lung cancer",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Indication: Lung cancer.'"
+    },
+    {
+      "claim": "Findings : The heart size and pulmonary vascularity appear within normal limits",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'The heart size and pulmonary vascularity appear within normal limits.'"
+    },
+    {
+      "claim": "Findings : Left pleural effusion is present",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Left pleural effusion is present.'"
+    },
+    {
+      "claim": "Findings : A mass density is present in the left midlung zone",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'A mass density is present in the left midlung zone.'"
+    },
+    {
+      "claim": "Findings : This measures approximately 3.2 cm in diameter",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'approximately 3.2 cm in diameter.'"
+    },
+    {
+      "claim": "Findings : Air‑fluid level is present behind the heart which probably represents a hiatal hernia",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Air‑fluid level is present behind the heart which probably represents a hiatal hernia.'"
+    },
+    {
+      "claim": "Findings : Some XXXX of right lung atelectasis are noted",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Some XXXX of right lung atelectasis are noted.'"
+    },
+    {
+      "claim": "Findings : Osteopenia and XXXX deformities are present in the spine",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Osteopenia and XXXX deformities are present in the spine.'"
+    },
+    {
+      "claim": "Findings : Multiple surgical clips are noted",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Multiple surgical clips are noted.'"
+    },
+    {
+      "claim": "Findings : No pneumothorax is seen",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'No pneumothorax is seen.'"
+    },
+    {
+      "claim": "Impression : 1. Left midlung mass",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains 'Impression: 1. Left midlung mass.'"
+    },
+    {
+      "claim": "Impression : 2. Left base effusion",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains '2. Left base effusion.'"
+    },
+    {
+      "claim": "Impression : 3. Probable hiatal hernia",
+      "verdict": "supported",
+      "evidence": "rapport.texte contains '3. Probable hiatal hernia.'"
+    }
+  ],
+  "n_claims": 29,
+  "supported": 29,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

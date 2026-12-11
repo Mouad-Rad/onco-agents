@@ -1,0 +1,115 @@
+{
+  "patient": "TCGA-50-5044",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIIB",
+      "found": [
+        "III"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N1",
+        "T4"
+      ],
+      "found": [
+        "T4",
+        "N1",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 1,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Patiente de sexe féminin, âgée de 72,7 ans, décédée après 624 jours de suivi, statut vital : décédée ; la cause du décès n’est pas renseignée",
+      "verdict": "supported",
+      "evidence": "patient: sex='female', age=72.7, vital_status='Dead', days_to_last_follow_up=624"
+    },
+    {
+      "claim": "Le cancer est un adénocarcinome non spécifié du lobe inférieur du poumon droit, classé stade III (IIIB) avec T4, N1, M0",
+      "verdict": "supported",
+      "evidence": "diagnostic: site='Lower lobe, lung', laterality='Right', detail='Adenocarcinoma, NOS', stage_group='III', stage='IIIB', t='T4', n='N1', m='M0'"
+    },
+    {
+      "claim": "Le code ICD‑10 associé est C34.3",
+      "verdict": "supported",
+      "evidence": "diagnostic: icd10='C34.3'"
+    },
+    {
+      "claim": "Mutation du gène PIK3CA, variante E542K, de type missense_variant",
+      "verdict": "supported",
+      "evidence": "mutations includes {gene='PIK3CA', variant='E542K', consequence='missense_variant'}"
+    },
+    {
+      "claim": "Mutation du gène BRAF, variante D634H, de type missense_variant",
+      "verdict": "supported",
+      "evidence": "mutations includes {gene='BRAF', variant='D634H', consequence='missense_variant'}"
+    },
+    {
+      "claim": "Imagerie réalisée par tomodensitométrie (CT) : 1 série contenant 43 images",
+      "verdict": "supported",
+      "evidence": "imagerie: modalites=['CT'], series=1, images=43"
+    },
+    {
+      "claim": "Le compte rendu radiologique présenté provient d’un autre patient et ne décrit pas la patiente du présent dossier",
+      "verdict": "supported",
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Examen : « CHEST FRONTAL AND LATERAL VIEWS dated XXXX at XXXX. »",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = 'CHEST FRONTAL AND LATERAL VIEWS dated XXXX at XXXX.'"
+    },
+    {
+      "claim": "Indication : « XXXX‑year‑old female with achalasia post myotomy in XXXX. Upper XXXX with retained contrast. Known right lung mass. »",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Indication: XXXX-year-old female with achalasia post myotomy in XXXX. Upper XXXX with retained contrast. Known right lung mass.'"
+    },
+    {
+      "claim": "Constatations : présence d’une quantité modérée de contraste retenu dans l’œsophage distal",
+      "verdict": "supported",
+      "evidence": "Findings: 'There is a moderate amount of retained contrast within the distal esophagus.'"
+    },
+    {
+      "claim": "Constatations : masse droite hiliaire",
+      "verdict": "supported",
+      "evidence": "Findings mention a right hilar mass; trouvailles include {'finding':'Mass','location':'lung, hilum, right'}"
+    },
+    {
+      "claim": "Constatations : nodule de 3,0 cm dans le hile droit",
+      "verdict": "supported",
+      "evidence": "Findings: 'A 3.0 cm nodule is present within the right hilum.'"
+    },
+    {
+      "claim": "Impression : contraste retenu dans l’œsophage distal",
+      "verdict": "supported",
+      "evidence": "Impression line 1: 'Retained contrast in the distal esophagus.'"
+    },
+    {
+      "claim": "Impression : masse hiliaire droite inchangée",
+      "verdict": "supported",
+      "evidence": "Impression line 2: 'Unchanged right hilar mass.'"
+    }
+  ],
+  "n_claims": 14,
+  "supported": 14,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

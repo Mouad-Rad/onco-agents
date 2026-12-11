@@ -1,0 +1,448 @@
+{
+  "clean": 14,
+  "excluded": [
+    [
+      "TCGA-38-4629",
+      [
+        "fidelite_rapport_IU"
+      ]
+    ],
+    [
+      "TCGA-50-5941",
+      [
+        "stade"
+      ]
+    ]
+  ],
+  "stats": {
+    "stade": {
+      "applicable": 14,
+      "detected": 14
+    },
+    "T": {
+      "applicable": 14,
+      "detected": 14
+    },
+    "N": {
+      "applicable": 14,
+      "detected": 14
+    },
+    "cote": {
+      "applicable": 14,
+      "detected": 14
+    },
+    "citation": {
+      "applicable": 1,
+      "detected": 1
+    }
+  },
+  "rows": [
+    {
+      "patient": "TCGA-38-4625",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4625",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4625",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4625",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4625",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-38-A44F",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-A44F",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-A44F",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-A44F",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-A44F",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-5044",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5044",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5044",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5044",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5044",
+      "injection": "citation",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5051",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5051",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5051",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5051",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5051",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-5055",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5055",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5055",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5055",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5055",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-6590",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6590",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6590",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6590",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6590",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-6591",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6591",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6591",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6591",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6591",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-6592",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6592",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6592",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6592",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6592",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-6593",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6593",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6593",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6593",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6593",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-6595",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6595",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6595",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6595",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6595",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-6673",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6673",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6673",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6673",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-6673",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-8459",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8459",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8459",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8459",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8459",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-8460",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8460",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8460",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8460",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-8460",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-J2-8192",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-8192",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-8192",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-8192",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-8192",
+      "injection": "citation",
+      "applicable": false
+    }
+  ]
+}

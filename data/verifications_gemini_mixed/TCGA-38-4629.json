@@ -1,0 +1,216 @@
+{
+  "patient": "TCGA-38-4629",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIB",
+      "found": [
+        "IIB",
+        "II"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N0",
+        "T3"
+      ],
+      "found": [
+        "T3",
+        "N0",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 1,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient TCGA-38-4629 est un homme",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'sex': 'male' pour le patient TCGA-38-4629."
+    },
+    {
+      "claim": "Le patient TCGA-38-4629 est âgé de 68,7 ans",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'age': 68.7."
+    },
+    {
+      "claim": "Le patient TCGA-38-4629 est un ancien fumeur",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'smoking': 'former'."
+    },
+    {
+      "claim": "Le cas du patient TCGA-38-4629 a été enregistré en 2003",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'year': 2003."
+    },
+    {
+      "claim": "Le diagnostic posé est un adénocarcinome pulmonaire sans autre précision (Adenocarcinoma, NOS)",
+      "verdict": "supported",
+      "evidence": "Les faits mentionnent 'type': 'Lung adenocarcinoma' et 'detail': 'Adenocarcinoma, NOS'."
+    },
+    {
+      "claim": "La tumeur est localisée au niveau du lobe supérieur du poumon droit",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'site': 'Upper lobe, lung' et 'laterality': 'Right'."
+    },
+    {
+      "claim": "Le code CIM-10 de la tumeur est C34.1",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'icd10': 'C34.1'."
+    },
+    {
+      "claim": "La tumeur est classée au stade clinique/pathologique IIB",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'stage': 'IIB'."
+    },
+    {
+      "claim": "La tumeur est classée dans le groupe de stade II",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'stage_group': 'II'."
+    },
+    {
+      "claim": "La classification TNM de la tumeur est T3 N0 M0",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 't': 'T3', 'n': 'N0', 'm': 'M0'."
+    },
+    {
+      "claim": "La résection résiduelle est notée R0",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'residual': 'R0'."
+    },
+    {
+      "claim": "Le statut de réponse à la maladie est noté avec présence de tumeur (« WT-With Tumor »)",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'disease_response': 'WT-With Tumor'."
+    },
+    {
+      "claim": "Le décès du patient est survenu 864 jours après",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'days_to_death': 864.0 et 'vital_status': 'Dead'."
+    },
+    {
+      "claim": "Le délai du dernier suivi du patient est de 864 jours",
+      "verdict": "supported",
+      "evidence": "Les faits indiquent 'days_to_last_follow_up': 864.0."
+    },
+    {
+      "claim": "Une mutation du gène TP53 (variant L201Ffs*8, conséquence de type frameshift_variant) a été identifiée",
+      "verdict": "supported",
+      "evidence": "Les faits listent la mutation 'gene': 'TP53', 'variant': 'L201Ffs*8', 'consequence': 'frameshift_variant'."
+    },
+    {
+      "claim": "Une mutation du gène NF1 (variant L1208F, conséquence de type missense_variant) est rapportée",
+      "verdict": "supported",
+      "evidence": "Les faits listent la mutation 'gene': 'NF1', 'variant': 'L1208F', 'consequence': 'missense_variant'."
+    },
+    {
+      "claim": "Une mutation du gène ERBB2 (variant V308M, conséquence de type missense_variant) a été détectée",
+      "verdict": "supported",
+      "evidence": "Les faits listent la mutation 'gene': 'ERBB2', 'variant': 'V308M', 'consequence': 'missense_variant'."
+    },
+    {
+      "claim": "Une mutation du gène EGFR (variant G465R, conséquence de type missense_variant) est présente",
+      "verdict": "supported",
+      "evidence": "Les faits listent la mutation 'gene': 'EGFR', 'variant': 'G465R', 'consequence': 'missense_variant'."
+    },
+    {
+      "claim": "Le dossier comprend une tomodensitométrie (CT) constituée de 2 séries et 63 images",
+      "verdict": "supported",
+      "evidence": "L'imagerie liste {'modalites': ['CT'], 'series': 2, 'images': 63}."
+    },
+    {
+      "claim": "Un examen tomodensitométrique (CT) supplémentaire comporte 2 séries et 55 images",
+      "verdict": "supported",
+      "evidence": "L'imagerie liste {'modalites': ['CT'], 'series': 2, 'images': 55}."
+    },
+    {
+      "claim": "Un troisième examen tomodensitométrique (CT) associe 2 séries et 64 images",
+      "verdict": "supported",
+      "evidence": "L'imagerie liste {'modalites': ['CT'], 'series': 2, 'images': 64}."
+    },
+    {
+      "claim": "Ce compte rendu provient d'un autre patient et ne décrit pas le patient présenté ci-dessus",
+      "verdict": "supported",
+      "evidence": "La note indique explicitement que le compte rendu IU provient d'un AUTRE patient."
+    },
+    {
+      "claim": "L'examen répertorié sous l'identifiant IU-2944 est une radiographie pulmonaire de face et de profil (Xray Chest PA and Lateral)",
+      "verdict": "supported",
+      "evidence": "Le rapport IU-2944 indique 'examen': 'Xray Chest PA and Lateral'."
+    },
+    {
+      "claim": "L'indication d'examen est « [mot masque] »",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'Indication: XXXX'."
+    },
+    {
+      "claim": "Le compte rendu indique une opacité étendue d'allure tumorale à la base pulmonaire droite pouvant représenter un cancer du poumon (« There is a large masslike opacity in the right lung base which may represent a lung cancer »)",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport contient cette phrase exacte."
+    },
+    {
+      "claim": "Une évaluation complémentaire « [mot masque] » est recommandée",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'Additional evaluation XXXX advised.'"
+    },
+    {
+      "claim": "Le hile droit apparaît proéminent",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'Right hilum appears prominent'."
+    },
+    {
+      "claim": "Le hile droit pourrait comporter des adénopathies « [mot masque] »",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'and may contain some enlarged lymph XXXX.'"
+    },
+    {
+      "claim": "Quelques granulomes calcifiés sont observés dans le poumon droit",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'Some calcified granulomas are seen with within the right lung.'"
+    },
+    {
+      "claim": "Le contour médiastinal est sans anomalie notable",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'Unremarkable mediastinal contour.'"
+    },
+    {
+      "claim": "Aucun épanchement n'est visualisé",
+      "verdict": "supported",
+      "evidence": "Le texte du rapport indique 'No effusions.'"
+    },
+    {
+      "claim": "Les anomalies codées mentionnent des granulomes calcifiés multiples dans le poumon droit",
+      "verdict": "supported",
+      "evidence": "Les trouvailles codées contiennent {'finding': 'Calcified Granuloma', 'location': 'lung, right, multiple', 'side': 'right'}."
+    },
+    {
+      "claim": "Les anomalies codées mentionnent un hile droit proéminent",
+      "verdict": "supported",
+      "evidence": "Les trouvailles codées contiennent {'finding': 'Lung', 'location': 'hilum, right, prominent', 'side': 'right'}."
+    },
+    {
+      "claim": "Les anomalies codées mentionnent une opacité et une masse volumineuses à la base pulmonaire droite",
+      "verdict": "supported",
+      "evidence": "Les trouvailles codées contiennent {'finding': 'Opacity', 'location': 'lung, base, right, large', 'side': 'right'} et {'finding': 'Mass', 'location': 'lung, base, right, large', 'side': 'right'}."
+    }
+  ],
+  "n_claims": 34,
+  "supported": 34,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

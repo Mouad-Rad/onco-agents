@@ -1,0 +1,146 @@
+{
+  "patient": "TCGA-50-8459",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIB",
+      "found": [
+        "IIB",
+        "II"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N0",
+        "T3"
+      ],
+      "found": [
+        "T3",
+        "N0",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est un homme de 68,1 ans",
+      "verdict": "supported",
+      "evidence": "patient.age = 68.1 et patient.sex = 'male'"
+    },
+    {
+      "claim": "Le patient est fumeur actuel",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'current'"
+    },
+    {
+      "claim": "Le patient a été suivi jusqu’à 1119 jours après le dernier suivi, et est vivant",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 1119.0 et patient.vital_status = 'Alive'"
+    },
+    {
+      "claim": "Le diagnostic est un adénocarcinome mucineux du lobe inférieur du poumon droit, classé stade IIB (T3 N0 M0) selon le groupe de stade II",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Mucinous adenocarcinoma', diagnostic.site = 'Lower lobe, lung', diagnostic.laterality = 'Right', diagnostic.stage = 'IIB', diagnostic.t = 'T3', diagnostic.n = 'N0', diagnostic.m = 'M0', diagnostic.stage_group = 'II'"
+    },
+    {
+      "claim": "Le type histologique est adénocarcinome pulmonaire",
+      "verdict": "supported",
+      "evidence": "type = 'Lung adenocarcinoma'"
+    },
+    {
+      "claim": "Le code ICD‑10 est C34.30",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.30'"
+    },
+    {
+      "claim": "Le statut de réponse à la maladie est WT‑With Tumor",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
+    },
+    {
+      "claim": "Une mutation KRAS de type missense_variant, variante G12C, a été identifiée",
+      "verdict": "supported",
+      "evidence": "mutations[0] = {gene: 'KRAS', variant: 'G12C', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "Des acquisitions d’imagerie ont été réalisées, incluant des séries de tomodensitométrie (CT) au nombre de 4 séries et 519 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0] = {modalites: ['CT'], series: 4, images: 519}"
+    },
+    {
+      "claim": "Une seconde acquisition combine CT et PT, comportant également 4 séries et 802 images",
+      "verdict": "supported",
+      "evidence": "imagerie[1] = {modalites: ['CT', 'PT'], series: 4, images: 802}"
+    },
+    {
+      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "verdict": "supported",
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Indication : XXXX for one XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Indication: XXXX for one XXXX.'"
+    },
+    {
+      "claim": "Findings : 2 images",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Findings: 2 images.'"
+    },
+    {
+      "claim": "There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient la phrase correspondante"
+    },
+    {
+      "claim": "Otherwise, the lungs are clear",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Otherwise, the lungs are clear.'"
+    },
+    {
+      "claim": "No pleural effusion or pneumothorax",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'No pleural effusion or pneumothorax.'"
+    },
+    {
+      "claim": "Heart size is normal",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Heart size is normal.'"
+    },
+    {
+      "claim": "Critical result notification documented through Primordial",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Critical result notification documented through Primordial.'"
+    },
+    {
+      "claim": "Impression : 7 mm right upper lobe lung nodule",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Impression: 7 mm right upper lobe lung nodule.'"
+    },
+    {
+      "claim": "Recommend followup characterization with XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contient 'Recommend followup characterization with XXXX.'"
+    }
+  ],
+  "n_claims": 20,
+  "supported": 20,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

@@ -1,0 +1,186 @@
+{
+  "patient": "TCGA-38-A44F",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IB",
+      "found": [
+        "IB",
+        "I"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N0",
+        "T2a"
+      ],
+      "found": [
+        "T2a",
+        "N0",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient TCGA-38-A44F est un homme",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'male'"
+    },
+    {
+      "claim": "Le patient est âgé de 80,9 ans",
+      "verdict": "supported",
+      "evidence": "patient.age = 80.9"
+    },
+    {
+      "claim": "Le patient est un ancien fumeur",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "Le patient est enregistré pour l'année 2012",
+      "verdict": "supported",
+      "evidence": "patient.year = 2012"
+    },
+    {
+      "claim": "Le diagnostic posé est un carcinome à cellules acineuses (Acinar cell carcinoma)",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Acinar cell carcinoma'"
+    },
+    {
+      "claim": "La tumeur est localisée au lobe supérieur du poumon droit",
+      "verdict": "supported",
+      "evidence": "diagnostic.site = 'Upper lobe, lung' et diagnostic.laterality = 'Right'"
+    },
+    {
+      "claim": "Le code CIM-10 de la tumeur est C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "La tumeur est classée au stade IB (stade groupé I)",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IB' et diagnostic.stage_group = 'I'"
+    },
+    {
+      "claim": "Le profil TNM de la tumeur est T2a N0 M0",
+      "verdict": "supported",
+      "evidence": "diagnostic.t = 'T2a', diagnostic.n = 'N0', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "Le statut de résection résiduelle est R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Au dernier suivi réalisé à 133,0 jours, le patient était vivant",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 133.0 et patient.vital_status = 'Alive'"
+    },
+    {
+      "claim": "Au dernier suivi réalisé à 133,0 jours, le patient était sans récidive tumorale (TF-Tumor Free)",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+    },
+    {
+      "claim": "Aucune mutation n'est renseignée",
+      "verdict": "supported",
+      "evidence": "mutations = []"
+    },
+    {
+      "claim": "Le dossier contient des examens de tomodensitométrie (CT)",
+      "verdict": "supported",
+      "evidence": "imagerie[0].modalites = ['CT']"
+    },
+    {
+      "claim": "Les examens de tomodensitométrie totalisent 6 séries",
+      "verdict": "supported",
+      "evidence": "imagerie[0].series = 6"
+    },
+    {
+      "claim": "Les examens de tomodensitométrie totalisent 278 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0].images = 278"
+    },
+    {
+      "claim": "Le compte rendu provient d'un autre patient (dossier composite) et ne décrit pas ce patient ni sa tumeur",
+      "verdict": "supported",
+      "evidence": "NOTE: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient (dossier composite)."
+    },
+    {
+      "claim": "L'examen correspond à une radiographie thoracique face et profil (Xray Chest PA and Lateral)",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = 'Xray Chest PA and Lateral'"
+    },
+    {
+      "claim": "L'indication rapporte des douleurs à l'épaule droite",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'Indication: right shoulder pain cxr sob'"
+    },
+    {
+      "claim": "L'indication rapporte une dyspnée",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'sob' (shortness of breath = dyspnée)"
+    },
+    {
+      "claim": "La taille du cœur est normale",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'The heart is normal in size.'"
+    },
+    {
+      "claim": "Une densité tissulaire molle paratrachéale droite proéminente est observée",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'Prominent right paratracheal soft tissue density.'"
+    },
+    {
+      "claim": "Une masse arrondie mesurant environ 4,6 cm x 3,7 cm est décrite dans le lobe moyen droit",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm.'"
+    },
+    {
+      "claim": "Une discrète atélectasie et/ou maladie de l'espace aérien est notée autour de la lésion",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'There is mild surrounding airspace disease and/or atelectasis.'"
+    },
+    {
+      "claim": "Aucun épanchement pleural n'est mis en évidence",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'No pleural effusions noted.'"
+    },
+    {
+      "claim": "Le squelette thoracique visualisé est globalement intact",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'The visualized bony thorax appears grossly intact.'"
+    },
+    {
+      "claim": "La conclusion évoque une masse du poumon moyen droit avec épaississement modéré des tissus mous paratrachéaux droits pouvant être secondaire à une lymphadénopathie associée",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy.'"
+    },
+    {
+      "claim": "Une imagerie complémentaire par tomodensitométrie thoracique est recommandée",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte: 'Further imaging with CT of the chest is recommended.'"
+    }
+  ],
+  "n_claims": 28,
+  "supported": 28,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

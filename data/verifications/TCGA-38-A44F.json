@@ -1,0 +1,151 @@
+{
+  "patient": "TCGA-38-A44F",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IB",
+      "found": [
+        "IB",
+        "I"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N0",
+        "T2a"
+      ],
+      "found": [
+        "T2a",
+        "N0",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est un homme de 80,9 ans",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'male' et patient.age = 80.9"
+    },
+    {
+      "claim": "Le patient est un ancien fumeur",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "Le patient a été suivi jusqu’à 133 jours après le dernier suivi",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 133.0"
+    },
+    {
+      "claim": "Le patient était vivant au moment du dernier contact",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Alive'"
+    },
+    {
+      "claim": "La réponse tumorale est « TF‑Tumor Free »",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+    },
+    {
+      "claim": "Le diagnostic est un carcinome acinaire de la partie supérieure du poumon droit",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Acinar cell carcinoma', diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Right'"
+    },
+    {
+      "claim": "Le stade est IB (T2a N0 M0)",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IB', diagnostic.t = 'T2a', diagnostic.n = 'N0', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "La résection était R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Le groupe de stade est I",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage_group = 'I'"
+    },
+    {
+      "claim": "Le code ICD‑10 est C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "Aucune mutation n’est répertoriée dans le dossier",
+      "verdict": "supported",
+      "evidence": "mutations = []"
+    },
+    {
+      "claim": "Une imagerie par tomodensitométrie (CT) a été réalisée, comprenant 6 séries",
+      "verdict": "supported",
+      "evidence": "imagerie[0].modalites contient 'CT' et imagerie[0].series = 6"
+    },
+    {
+      "claim": "L’imagerie CT comprend 278 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0].images = 278"
+    },
+    {
+      "claim": "Ce compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "verdict": "supported",
+      "evidence": "note indiquant que le compte rendu IU est attaché mais provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Le compte rendu radiologique IU‑3096 décrit une radiographie thoracique (PA et latérale) avec une masse ronde dans le lobe moyen droit mesurant approximativement 4,6 cm × 3,7 cm",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte mentionne 'Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm'"
+    },
+    {
+      "claim": "Le compte rendu indique un épaississement paratracheal droit",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte mentionne 'Prominent right paratracheal soft tissue density'"
+    },
+    {
+      "claim": "Le compte rendu indique une atteinte aéroportée et/ou atélectasie modérée du lobe moyen droit",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte mentionne 'mild surrounding airspace disease and/or atelectasis'"
+    },
+    {
+      "claim": "Le compte rendu indique l’absence d’épanchement pleural",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte mentionne 'No pleural effusions noted'"
+    },
+    {
+      "claim": "Le compte rendu indique un thorax osseux visuel intact",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte mentionne 'The visualized bony thorax appears grossly intact'"
+    },
+    {
+      "claim": "L’impression du rapport indique une masse pulmonaire droite du lobe moyen avec un épaississement paratracheal droit pouvant correspondre à une lymphadénopathie",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte Impression: 'Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy'"
+    },
+    {
+      "claim": "L’impression recommande une imagerie CT supplémentaire",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte Impression: 'Further imaging with CT of the chest is recommended'"
+    }
+  ],
+  "n_claims": 21,
+  "supported": 21,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}
