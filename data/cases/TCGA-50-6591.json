@@ -102,7 +102,26 @@
       ]
     }
   ],
-  "biology": [],
+  "biology": [
+    {
+      "name": "Somatic mutation",
+      "value": "EGFR K754_I759del (inframe_deletion)",
+      "unit": null,
+      "source": "GDC ssm_occurrences"
+    },
+    {
+      "name": "Somatic mutation",
+      "value": "EGFR L833V (missense_variant)",
+      "unit": null,
+      "source": "GDC ssm_occurrences"
+    },
+    {
+      "name": "Somatic mutation",
+      "value": "TP53 F54Sfs*69 (frameshift_variant)",
+      "unit": null,
+      "source": "GDC ssm_occurrences"
+    }
+  ],
   "reports": [
     {
       "source": "IU X-Ray (Open-i, NLM)",
@@ -119,6 +138,7 @@
   "provenance": {
     "clinical": "GDC API / TCGA-LUAD",
     "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "biology": "GDC ssm_occurrences; 13 lung driver genes; non-silent mutations, canonical transcript only",
     "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
     "report_match": {
       "tier": 0,

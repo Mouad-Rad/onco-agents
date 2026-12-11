@@ -5,6 +5,7 @@ from pathlib import Path
 
 import requests
 
+from src.agents.mutations import fetch_mutations
 from src.schema import Clinical, ImagingSeries, ImagingStudy, PatientCase, Report
 
 GDC_CASES = "https://api.gdc.cancer.gov/cases"
@@ -183,6 +184,8 @@ def run():
     full = sorted([c for c in cases if is_complete(c)], key=lambda c: c.patient_id)[:N_PATIENTS]
     print("patients cliniquement complets:", len(full))
 
+    muts = fetch_mutations([c.patient_id for c in full])
+    print("patients avec mutations:", len(muts), "/", len(full))
     pool = load_iu_pool()
     print("rapports IU candidats:", len(pool))
     assigned = assign_reports(full, pool)
@@ -192,9 +195,11 @@ def run():
 
     for c in full:
         c.imaging = fetch_tcia_imaging(c.patient_id)
+        c.biology = muts.get(c.patient_id, [])
         tier, uid, r = assigned[c.patient_id]
         c.reports = [to_report(uid, r)]
         c.provenance["imaging"] = f"TCIA NBIA API / {COLLECTION} (CC BY 3.0)"
+        c.provenance["biology"] = "GDC ssm_occurrences; 13 lung driver genes; non-silent mutations, canonical transcript only"
         c.provenance["reports"] = "IU X-Ray (Open-i, NLM) - composite: report from a different patient"
         c.provenance["report_match"] = {"tier": tier, "report_side": side(r["MeSH"]),
                                         "patient_laterality": c.clinical.laterality}
@@ -205,3 +210,4 @@ def run():
 
 if __name__ == "__main__":
     run()
+

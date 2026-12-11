@@ -152,7 +152,20 @@
       ]
     }
   ],
-  "biology": [],
+  "biology": [
+    {
+      "name": "Somatic mutation",
+      "value": "EGFR G719A (missense_variant)",
+      "unit": null,
+      "source": "GDC ssm_occurrences"
+    },
+    {
+      "name": "Somatic mutation",
+      "value": "EGFR S768I (missense_variant)",
+      "unit": null,
+      "source": "GDC ssm_occurrences"
+    }
+  ],
   "reports": [
     {
       "source": "IU X-Ray (Open-i, NLM)",
@@ -176,6 +189,7 @@
   "provenance": {
     "clinical": "GDC API / TCGA-LUAD",
     "imaging": "TCIA NBIA API / TCGA-LUAD (CC BY 3.0)",
+    "biology": "GDC ssm_occurrences; 13 lung driver genes; non-silent mutations, canonical transcript only",
     "reports": "IU X-Ray (Open-i, NLM) - composite: report from a different patient",
     "report_match": {
       "tier": 1,
