@@ -1,0 +1,101 @@
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+from dotenv import load_dotenv
+from langchain_groq import ChatGroq
+from neo4j import GraphDatabase
+
+from src.agents.writer import get_facts
+
+load_dotenv()
+llm = ChatGroq(model=os.getenv("GROQ_MODEL"), temperature=0)
+
+EXTRACT = """Decoupe la synthese en affirmations factuelles atomiques (une information par affirmation).
+Reponds UNIQUEMENT par un tableau JSON: [{"claim": "...", "source": "TCGA|GDC|TCIA|IU"}]
+Ignore les titres de section. Ne reformule pas les valeurs."""
+
+JUDGE = """Tu es un verificateur de faits. Pour chaque affirmation, compare-la aux FAITS fournis.
+Verdicts: "supported" (confirmee par les faits), "contradicted" (en desaccord avec les faits),
+"unverifiable" (absente des faits).
+Regles:
+- Une valeur differente de celle des faits = contradicted.
+- Dans le compte rendu IU, XXXX est un mot masque: une affirmation qui remplace XXXX par un mot precis = contradicted.
+- Dire que le compte rendu IU provient d'un autre patient est supported.
+Reponds UNIQUEMENT par un tableau JSON: [{"claim": "...", "verdict": "...", "evidence": "..."}]
+evidence = courte justification citant le fait."""
+
+
+def ask_json(system, human):
+    out = llm.invoke([("system", system), ("human", human)]).content
+    m = re.search(r"\[.*\]", out, re.S)
+    return json.loads(m.group(0))
+
+
+def rule_checks(facts, summary):
+    body = summary.split("4)")[0]
+    d = facts["diagnostic"]
+    res = []
+
+    stages = re.findall(r"stade\s+([IV]+[ABC]?)\b", body, re.I)
+    ok = all(s.upper() in (str(d.get("stage")).upper(), str(d.get("stage_group")).upper()) for s in stages)
+    res.append({"check": "stade", "expected": d.get("stage"), "found": stages, "ok": bool(stages) and ok})
+
+    tnm = re.findall(r"\b(T[0-4][a-c]?|N[0-3]|M[01])\b", body)
+    allowed = {d.get("t"), d.get("n"), d.get("m")}
+    res.append({"check": "TNM", "expected": sorted(x for x in allowed if x), "found": tnm,
+                "ok": bool(tnm) and all(x in allowed for x in tnm)})
+
+    lat = str(d.get("laterality", "")).lower()
+    wrong = "droit" if lat == "left" else "gauche" if lat == "right" else None
+    found = bool(wrong and re.search(rf"\b{wrong}", body, re.I))
+    res.append({"check": "cote", "expected": lat, "ok": not found})
+    src = " ".join(r["texte"] for r in facts["rapports"])
+    norm = lambda x: re.sub(r"\s+", " ", x.replace("\u2011", "-").replace("\u2010", "-").replace("\u202f", " ").replace("\u00a0", " ")).strip()
+    segs = re.findall(r"[\u00ab\u201c\"]([^\u00bb\u201d\"]{60,})[\u00bb\u201d\"]", summary)
+    bad = [x for x in segs if norm(x) not in norm(src)]
+    res.append({"check": "fidelite_rapport_IU", "citations": len(segs), "alterees": len(bad), "ok": not bad})
+    return res
+
+
+def verify(pid):
+    driver = GraphDatabase.driver(
+        os.getenv("NEO4J_URI"), auth=(os.getenv("NEO4J_USER"), os.getenv("NEO4J_PASSWORD"))
+    )
+    with driver.session() as s:
+        facts = get_facts(s, pid)
+    driver.close()
+
+    summary = Path(f"data/summaries/{pid}.md").read_text(encoding="utf-8")
+    rules = rule_checks(facts, summary)
+    claims = ask_json(EXTRACT, summary)
+    verdicts = ask_json(JUDGE, f"NOTE: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient (dossier composite).\nFAITS:\n{facts}\n\nAFFIRMATIONS:\n{json.dumps(claims, ensure_ascii=False)}")
+
+    n = len(verdicts)
+    count = lambda v: sum(x["verdict"] == v for x in verdicts)
+    result = {
+        "patient": pid, "rules": rules, "claims": verdicts,
+        "n_claims": n, "supported": count("supported"),
+        "contradicted": count("contradicted"), "unverifiable": count("unverifiable"),
+        "rules_ok": all(r["ok"] for r in rules),
+    }
+    Path("data/verifications").mkdir(parents=True, exist_ok=True)
+    Path(f"data/verifications/{pid}.json").write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    return result
+
+
+if __name__ == "__main__":
+    r = verify(sys.argv[1] if len(sys.argv) > 1 else "TCGA-50-5051")
+    print("REGLES:")
+    for x in r["rules"]:
+        print("  ", "OK " if x["ok"] else "KO ", x)
+    print(f'\nAFFIRMATIONS: {r["n_claims"]} | supported {r["supported"]} | '
+          f'contradicted {r["contradicted"]} | unverifiable {r["unverifiable"]}')
+    for c in r["claims"]:
+        if c["verdict"] != "supported":
+            print("\n  [", c["verdict"], "]", c["claim"], "\n     ->", c["evidence"])
+
+
+

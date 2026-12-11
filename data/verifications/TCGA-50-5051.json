@@ -1,0 +1,201 @@
+{
+  "patient": "TCGA-50-5051",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IIIA",
+      "found": [
+        "IV",
+        "III"
+      ],
+      "ok": false
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N2",
+        "T2"
+      ],
+      "found": [
+        "T2",
+        "N2",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "left",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 2,
+      "alterees": 1,
+      "ok": false
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient identifié sous le code TCGA‑50‑5051 est une femme.",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'female'"
+    },
+    {
+      "claim": "L'âge du patient est de 42,7 ans.",
+      "verdict": "supported",
+      "evidence": "patient.age = 42.7"
+    },
+    {
+      "claim": "Le patient est une ancienne fumeuse.",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "Le statut vital du patient est décédé.",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Dead'"
+    },
+    {
+      "claim": "Le délai de décès du patient est de 478 jours.",
+      "verdict": "supported",
+      "evidence": "patient.days_to_death = 478.0"
+    },
+    {
+      "claim": "Le délai de suivi final du patient est de 478 jours.",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 478.0"
+    },
+    {
+      "claim": "La réponse à la maladie est notée WT‑With Tumor.",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
+    },
+    {
+      "claim": "L'année de référence est 2007.",
+      "verdict": "supported",
+      "evidence": "patient.year = 2007"
+    },
+    {
+      "claim": "Le diagnostic porte sur un adénocarcinome pulmonaire (Lung adenocarcinoma).",
+      "verdict": "supported",
+      "evidence": "type = 'Lung adenocarcinoma'"
+    },
+    {
+      "claim": "La tumeur est située dans le lobe supérieur du poumon gauche.",
+      "verdict": "supported",
+      "evidence": "diagnostic.site = 'Upper lobe, lung' and diagnostic.laterality = 'Left'"
+    },
+    {
+      "claim": "Le stade clinique est IV (groupe de stade III).",
+      "verdict": "contradicted",
+      "evidence": "diagnostic.stage_group = 'III' and diagnostic.stage = 'IIIA' (not IV)"
+    },
+    {
+      "claim": "Les caractéristiques tumorales sont T2, N2, M0.",
+      "verdict": "supported",
+      "evidence": "diagnostic.t = 'T2', diagnostic.n = 'N2', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "Le résidu chirurgical est R0.",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "L'histologie est « Adenocarcinoma, NOS ».",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "Le code ICD‑10 de la tumeur est C34.1.",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "Une mutation missense_variant du gène EGFR, variante G12C, a été détectée.",
+      "verdict": "contradicted",
+      "evidence": "mutations list contains KRAS G12C and KEAP1 G417R, no EGFR"
+    },
+    {
+      "claim": "Une mutation missense_variant du gène KEAP1, variante G417R, a été détectée.",
+      "verdict": "supported",
+      "evidence": "mutations includes gene KEAP1, variant G417R, consequence missense_variant"
+    },
+    {
+      "claim": "Une série d’imagerie par tomodensitométrie (CT) comprend 5 séries contenant au total 1 304 images.",
+      "verdict": "supported",
+      "evidence": "imagerie: modalites ['CT'], series 5, images 1304"
+    },
+    {
+      "claim": "Le compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier.",
+      "verdict": "supported",
+      "evidence": "Note indique que le compte rendu IU provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Examen : radiographie thoracique (PA et latérale).",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = 'Xray Chest PA and Lateral'"
+    },
+    {
+      "claim": "Indication : préopératoire, chirurgie du genou.",
+      "verdict": "supported",
+      "evidence": "texte contient 'Indication: Preoperative, knee surgery.'"
+    },
+    {
+      "claim": "Findings : « There is a approximately 4 cm opacity with one well-defined margin and the other ill-defined in the lateral lower left lung is seen on the PA view. »",
+      "verdict": "contradicted",
+      "evidence": "texte contient 'one XXXX margin' – le mot masqué XXXX rend la précision 'well-defined' non vérifiable"
+    },
+    {
+      "claim": "Findings : « This is not definitely seen on the lateral view. »",
+      "verdict": "supported",
+      "evidence": "texte contient 'This is not definitely seen on the lateral view.'"
+    },
+    {
+      "claim": "Findings : « There is no pneumothorax or pleural effusion. »",
+      "verdict": "supported",
+      "evidence": "texte contient 'There is no pneumothorax or pleural effusion.'"
+    },
+    {
+      "claim": "Findings : « The cardiac silhouette is within normal limits. »",
+      "verdict": "supported",
+      "evidence": "texte contient 'The cardiac silhouette is within normal limits.'"
+    },
+    {
+      "claim": "Findings : « There are T‑spine osteophytes. »",
+      "verdict": "supported",
+      "evidence": "texte contient 'There are T-spine osteophytes.'"
+    },
+    {
+      "claim": "Findings : « There are calcified hilar lymph XXXX there ».",
+      "verdict": "supported",
+      "evidence": "texte contient exactement 'There are calcified hilar lymph XXXX there'"
+    },
+    {
+      "claim": "Impression : « Approximately 4.8 cm mass in the left lower hemithorax. »",
+      "verdict": "supported",
+      "evidence": "texte impression contient 'Approximately 4.8 cm mass in the left lower hemithorax.'"
+    },
+    {
+      "claim": "Impression : « This is favored to be arising from the chest wall and be pleural based. »",
+      "verdict": "supported",
+      "evidence": "texte impression contient 'This is favored to be arising from the chest wall and be pleural based.'"
+    },
+    {
+      "claim": "Impression : « A CT of the chest is recommended for further evaluation. »",
+      "verdict": "supported",
+      "evidence": "texte impression contient 'A CT of the chest is recommended for further evaluation.'"
+    },
+    {
+      "claim": "Impression : « Critical result notification documented through Primordial. »",
+      "verdict": "supported",
+      "evidence": "texte impression contient 'Critical result notification documented through Primordial.'"
+    }
+  ],
+  "n_claims": 31,
+  "supported": 28,
+  "contradicted": 3,
+  "unverifiable": 0,
+  "rules_ok": false
+}
