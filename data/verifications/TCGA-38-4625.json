@@ -5,7 +5,8 @@
       "check": "stade",
       "expected": "IB",
       "found": [
-        "I"
+        "I",
+        "IB"
       ],
       "ok": true
     },
@@ -37,44 +38,14 @@
   ],
   "claims": [
     {
-      "claim": "Patient de sexe féminin",
+      "claim": "Patiente de sexe féminin, âgée de 66,4 ans, fumeuse actuelle, suivie depuis 2973 jours, statut vital vivant",
       "verdict": "supported",
-      "evidence": "sex: female"
+      "evidence": "sex: female, age: 66.4, smoking: current, days_to_last_follow_up: 2973.0, vital_status: Alive"
     },
     {
-      "claim": "Âge 66,4 ans",
-      "verdict": "supported",
-      "evidence": "age: 66.4"
-    },
-    {
-      "claim": "Statut vital vivant",
-      "verdict": "supported",
-      "evidence": "vital_status: Alive"
-    },
-    {
-      "claim": "Suivi depuis 2973 jours",
-      "verdict": "supported",
-      "evidence": "days_to_last_follow_up: 2973.0"
-    },
-    {
-      "claim": "Fumeuse actuelle",
-      "verdict": "supported",
-      "evidence": "smoking: current"
-    },
-    {
-      "claim": "Année de diagnostic 2002",
-      "verdict": "supported",
-      "evidence": "year: 2002"
-    },
-    {
-      "claim": "Identifiant TCGA‑38‑4625",
+      "claim": "Identifiant du dossier : TCGA-38-4625",
       "verdict": "supported",
       "evidence": "id: TCGA-38-4625"
-    },
-    {
-      "claim": "Cancer de type adénocarcinome, non spécifié",
-      "verdict": "supported",
-      "evidence": "detail: Adenocarcinoma, NOS"
     },
     {
       "claim": "Tumeur située dans le lobe supérieur droit du poumon",
@@ -82,19 +53,14 @@
       "evidence": "site: Upper lobe, lung; laterality: Right"
     },
     {
-      "claim": "Stade I (IB)",
+      "claim": "Histologie : adénocarcinome, non spécifié (NOS)",
       "verdict": "supported",
-      "evidence": "stage_group: I; stage: IB"
+      "evidence": "detail: Adenocarcinoma, NOS"
     },
     {
-      "claim": "T2a N0 M0",
+      "claim": "Stade clinique : groupe I, stade IB, T2a N0 M0, résection R0",
       "verdict": "supported",
-      "evidence": "t: T2a; n: N0; m: M0"
-    },
-    {
-      "claim": "Résection R0",
-      "verdict": "supported",
-      "evidence": "residual: R0"
+      "evidence": "stage_group: I, stage: IB, t: T2a, n: N0, m: M0, residual: R0"
     },
     {
       "claim": "Latéralité droite",
@@ -107,53 +73,58 @@
       "evidence": "icd10: C34.1"
     },
     {
-      "claim": "Aucune mutation répertoriée dans le jeu de données",
+      "claim": "Aucune mutation répertoriée",
       "verdict": "supported",
       "evidence": "mutations: []"
     },
     {
-      "claim": "Imagerie disponible comprend une tomodensitométrie (CT) avec 3 séries et 40 images",
+      "claim": "Imagerie disponible : tomodensitométrie (CT) avec 3 séries et 40 images",
       "verdict": "supported",
-      "evidence": "imagerie: modalites ['CT'], series 3, images 40"
+      "evidence": "imagerie: modalites ['CT'], series: 3, images: 40"
     },
     {
-      "claim": "Le rapport IU‑2455 provient d’un autre patient et ne décrit pas la tumeur du présent cas",
+      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la patiente du présent dossier",
       "verdict": "supported",
       "evidence": "NOTE: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient"
     },
     {
-      "claim": "Indication du rapport : cancer du poumon préopératoire",
+      "claim": "Indication : cancer du poumon préopératoire",
       "verdict": "supported",
-      "evidence": "texte: 'Indication: lung cancer preop'"
+      "evidence": "texte du rapport IU: \"Indication: lung cancer preop\""
     },
     {
-      "claim": "Impression du rapport : masse de 3 cm dans le segment antérieur du lobe supérieur droit",
+      "claim": "Impression : masse de 3 cm dans le segment antérieur du lobe supérieur droit",
       "verdict": "supported",
-      "evidence": "texte: 'Impression: 3 cm right upper lobe anterior segment mass'"
+      "evidence": "texte du rapport IU: \"Impression: 3 cm right upper lobe anterior segment mass\""
     },
     {
-      "claim": "Impression du rapport : absence d’épanchement",
+      "claim": "Pas d’épanchement",
       "verdict": "supported",
-      "evidence": "texte: 'No effusion'"
+      "evidence": "texte du rapport IU: \"No effusion\""
     },
     {
-      "claim": "Impression du rapport : absence d’adénopathie",
+      "claim": "Pas d’adénopathie",
       "verdict": "supported",
-      "evidence": "texte: 'No adenopathy'"
+      "evidence": "texte du rapport IU: \"No adenopathy\""
     },
     {
-      "claim": "Impression du rapport : le scanner CT est le XXXX XXXX pour déterminer la présence d’une adénopathie médiastinale",
+      "claim": "Le scanner CT est le XXXX XXXX pour déterminer la présence éventuelle d’une adénopathie médiastinale",
       "verdict": "supported",
-      "evidence": "texte: 'CT scan is the XXXX XXXX to determine if there is any mediastinal adenopathy'"
+      "evidence": "texte du rapport IU: \"CT scan is the XXXX XXXX to determine if there is any mediastinal adenopathy\""
     },
     {
-      "claim": "Impression du rapport : aucune anomalie osseuse détectée",
+      "claim": "Pas d’anomalies osseuses",
       "verdict": "supported",
-      "evidence": "texte: 'No bony abnormalities'"
+      "evidence": "texte du rapport IU: \"No bony abnormalities\""
+    },
+    {
+      "claim": "Le rapport mentionne une masse située dans le lobe supérieur droit, segment antérieur, côté droit",
+      "verdict": "supported",
+      "evidence": "trouvailles du rapport IU: location \"lung, upper lobe, right, anterior\""
     }
   ],
-  "n_claims": 23,
-  "supported": 23,
+  "n_claims": 17,
+  "supported": 17,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

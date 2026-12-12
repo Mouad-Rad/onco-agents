@@ -1,14 +1,21 @@
 **1) Profil et diagnostic**  
-Le patient est un homme de 80,9 ans, ancien fumeur, suivi jusqu’à 133 jours après le dernier suivi, vivant au moment du dernier contact, avec une réponse tumorale « TF‑Tumor Free » [TCGA].  
-Le diagnostic est un carcinome acinaire de la partie supérieure du poumon droit, stade IB (T2a N0 M0), résection R0, groupe de stade I, code ICD‑10 C34.1 [TCGA].  
+Patient de sexe masculin, âgé de 80,9 ans, ancien fumeur, statut vital « Alive », réponse de la maladie « TF‑Tumor Free », suivi de 133 jours, année 2012, identifiant TCGA‑38‑A44F [TCGA].  
+Diagnostic : carcinome acinaire du lobe supérieur du poumon droit, stade IB (T2a N0 M0), groupe de stade I, résection R0, latéralité droite, code ICD‑10 C34.1 [TCGA].
 
 **2) Biologie (mutations)**  
-Aucune mutation n’est répertoriée dans le dossier [GDC].  
+non renseigne [GDC].
 
 **3) Imagerie**  
-Une imagerie par tomodensitométrie (CT) a été réalisée, comprenant 6 séries et 278 images [TCIA].  
+Imagerie disponible : tomodensitométrie (CT) comprenant 6 séries et 278 images [TCIA].
 
 **4) Compte rendu associé (source externe)**  
 Ce compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier [IU].  
-Le compte rendu radiologique IU‑3096 décrit une radiographie thoracique (PA et latérale) avec une masse ronde dans le lobe moyen droit mesurant approximativement 4,6 cm × 3,7 cm, un épaississement paratracheal droit, une atteinte aéroportée et/ou atélectasie modérée du lobe moyen droit, sans épanchement pleural et avec un thorax osseux visuel intact [IU].  
-L’impression du même rapport indique une masse pulmonaire droite du lobe moyen avec un épaississement paratracheal droit pouvant correspondre à une lymphadénopathie, et recommande une imagerie CT supplémentaire [IU].
+Indication : right shoulder pain cxr sob [IU].  
+Findings : The heart is normal in size [IU].  
+Findings : Prominent right paratracheal soft tissue density [IU].  
+Findings : Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm [IU].  
+Findings : There is mild surrounding airspace disease and/or atelectasis [IU].  
+Findings : No pleural effusions noted [IU].  
+Findings : The visualized bony thorax appears grossly intact [IU].  
+Impression : Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy [IU].  
+Impression : Further imaging with CT of the chest is recommended [IU].

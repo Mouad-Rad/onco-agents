@@ -1,0 +1,159 @@
+{
+  "patient": "TCGA-J2-A4AG",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IA",
+      "found": [
+        "IA"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "MX",
+        "N0",
+        "T1b"
+      ],
+      "found": [
+        "T1b",
+        "N0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "left",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est une femme de 66,3 ans",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'female', patient.age = 66.3"
+    },
+    {
+      "claim": "Le patient est un ancien fumeur",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
+    },
+    {
+      "claim": "Le patient est suivi depuis 988 jours",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 988.0"
+    },
+    {
+      "claim": "Le statut vital est « Alive »",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Alive'"
+    },
+    {
+      "claim": "La réponse de la maladie est « TF‑Tumor Free »",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+    },
+    {
+      "claim": "Le cancer est un adénocarcinome non spécifié du lobe supérieur du poumon gauche",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS', diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Left'"
+    },
+    {
+      "claim": "Le cancer est stade IA (T1b, N0, MX)",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IA', diagnostic.t = 'T1b', diagnostic.n = 'N0', diagnostic.m = 'MX'"
+    },
+    {
+      "claim": "La résection est R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Le code CIM‑10 associé est C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "Une mutation du gène KRAS, variante G12D, de type missense_variant, a été identifiée",
+      "verdict": "supported",
+      "evidence": "mutations[0] = {gene: 'KRAS', variant: 'G12D', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "L’imagerie comprend des séries de tomodensitométrie (CT)",
+      "verdict": "supported",
+      "evidence": "imagerie[0].modalites includes 'CT'"
+    },
+    {
+      "claim": "L’imagerie comprend des séries de tomographie par émission de positons (PT)",
+      "verdict": "supported",
+      "evidence": "imagerie[0].modalites includes 'PT'"
+    },
+    {
+      "claim": "Il y a 3 séries d’imagerie",
+      "verdict": "supported",
+      "evidence": "imagerie[0].series = 3"
+    },
+    {
+      "claim": "Il y a 535 images au total",
+      "verdict": "supported",
+      "evidence": "imagerie[0].images = 535"
+    },
+    {
+      "claim": "Le compte rendu suivant ne décrit pas ce patient et ne doit pas être relié à sa tumeur",
+      "verdict": "supported",
+      "evidence": "Note indique que le rapport IU provient d’un autre patient"
+    },
+    {
+      "claim": "Examen : PA and lateral chest XXXX, XXXX at XXXX comparison CT from XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = 'PA and lateral chest XXXX, XXXX at XXXX comparison CT from XXXX'"
+    },
+    {
+      "claim": "Indication : cigarette smoking with XXXX",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Indication: cigarette smoking with XXXX'"
+    },
+    {
+      "claim": "Impression : Vague 1.5 cm nodule left mid chest periphery overlying the posterior lateral left 7th rib",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Impression: Vague 1.5 cm nodule left mid chest periphery overlying the posterior lateral left 7th rib'"
+    },
+    {
+      "claim": "Further evaluation will require a chest CT",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Further evaluation will require a chest CT'"
+    },
+    {
+      "claim": "Remainder of the lungs are clear",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Remainder of the lungs are clear'"
+    },
+    {
+      "claim": "There is no effusion or adenopathy",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'There is no effusion or adenopathy'"
+    },
+    {
+      "claim": "Heart size is normal",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Heart size is normal'"
+    },
+    {
+      "claim": "Finding : Nodule, location : thorax, left, side : left",
+      "verdict": "supported",
+      "evidence": "rapports[0].trouvailles[0] = {finding: 'Nodule', location: 'thorax, left', side: 'left'}"
+    }
+  ],
+  "n_claims": 23,
+  "supported": 23,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}

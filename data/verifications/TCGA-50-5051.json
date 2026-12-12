@@ -47,12 +47,12 @@
       "evidence": "patient.smoking = 'former'"
     },
     {
-      "claim": "Diagnostiquée en 2007 d’un adénocarcinome non spécifié du lobe supérieur du poumon gauche",
+      "claim": "Diagnostiquée en 2007 avec un adénocarcinome pulmonaire non spécifié (NOS) du lobe supérieur gauche (C34.1)",
       "verdict": "supported",
-      "evidence": "patient.year = 2007, diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Left', diagnostic.detail = 'Adenocarcinoma, NOS'"
+      "evidence": "patient.year = 2007, diagnostic.detail = 'Adenocarcinoma, NOS', diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Left', diagnostic.icd10 = 'C34.1'"
     },
     {
-      "claim": "Stade IIIA (T2 N2 M0)",
+      "claim": "Le stade clinique est IIIA (T2 N2 M0)",
       "verdict": "supported",
       "evidence": "diagnostic.stage_group = 'III', diagnostic.stage = 'IIIA', diagnostic.t = 'T2', diagnostic.n = 'N2', diagnostic.m = 'M0'"
     },
@@ -62,109 +62,109 @@
       "evidence": "diagnostic.residual = 'R0'"
     },
     {
-      "claim": "Le type histologique est « Adenocarcinoma, NOS » selon la classification ICD‑10 C34.1",
-      "verdict": "supported",
-      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS' et diagnostic.icd10 = 'C34.1'"
-    },
-    {
-      "claim": "Le statut vital est décédé",
+      "claim": "Le statut vital est « Dead »",
       "verdict": "supported",
       "evidence": "patient.vital_status = 'Dead'"
     },
     {
-      "claim": "Le décès est survenu 478 jours après le diagnostic",
+      "claim": "Délai de 478 jours entre le diagnostic et le décès",
       "verdict": "supported",
       "evidence": "patient.days_to_death = 478.0"
     },
     {
-      "claim": "Le décès est survenu 478 jours depuis le dernier suivi",
-      "verdict": "contradicted",
-      "evidence": "patient.days_to_last_follow_up = 478.0 (le dernier suivi coïncide avec le décès, pas 478 jours avant)"
-    },
-    {
-      "claim": "La réponse à la maladie est notée « WT‑With Tumor »",
+      "claim": "Réponse à la maladie « WT‑With Tumor »",
       "verdict": "supported",
       "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "L’identifiant du dossier est TCGA‑50‑5051",
+      "claim": "Identifiant du dossier TCGA‑50‑5051",
       "verdict": "supported",
       "evidence": "patient.id = 'TCGA-50-5051'"
     },
     {
-      "claim": "Mutation KRAS, variante G12C, consécutive à un variant de type missense_variant",
+      "claim": "Mutation KRAS, variante G12C, type missense_variant",
       "verdict": "supported",
       "evidence": "mutations contient {gene: 'KRAS', variant: 'G12C', consequence: 'missense_variant'}"
     },
     {
-      "claim": "Mutation KEAP1, variante G417R, consécutive à un variant de type missense_variant",
+      "claim": "Mutation KEAP1, variante G417R, type missense_variant",
       "verdict": "supported",
       "evidence": "mutations contient {gene: 'KEAP1', variant: 'G417R', consequence: 'missense_variant'}"
     },
     {
-      "claim": "Imagerie réalisée par tomodensitométrie (CT) comprenant 5 séries et 1 304 images",
+      "claim": "Imagerie réalisée par tomodensitométrie (CT)",
       "verdict": "supported",
-      "evidence": "imagerie[0].modalites = ['CT'], series = 5, images = 1304"
+      "evidence": "imagerie[0].modalites inclut 'CT'"
     },
     {
-      "claim": "Indication : Preoperative, knee surgery",
+      "claim": "La série comprend 5 séries contenant au total 1 304 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0].series = 5 et imagerie[0].images = 1304"
+    },
+    {
+      "claim": "Ce compte rendu radiologique ne décrit pas le patient présenté ci‑dessus",
+      "verdict": "supported",
+      "evidence": "Note indique que le rapport IU provient d'un autre patient"
+    },
+    {
+      "claim": "Indication : préopératoire, chirurgie du genou",
       "verdict": "supported",
       "evidence": "rapports[0].texte contient 'Indication: Preoperative, knee surgery.'"
     },
     {
-      "claim": "Findings : There is a approximately 4 cm opacity with one XXXX margin and the other ill-defined in the lateral lower left lung is seen on the PA view",
+      "claim": "Findings : il existe une opacité d’environ 4 cm avec un bord XXXX et l’autre mal défini dans le lobe inférieur gauche du poumon, visible sur la vue PA",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient la phrase exacte"
+      "evidence": "rapports[0].texte contient 'There is a approximately 4 cm opacity with one XXXX margin and the other ill-defined in the lateral lower left lung is seen on the PA view.'"
     },
     {
-      "claim": "This is not definitely seen on the lateral view",
+      "claim": "Cette opacité n’est pas clairement visible sur la vue latérale",
       "verdict": "supported",
       "evidence": "rapports[0].texte contient 'This is not definitely seen on the lateral view.'"
     },
     {
-      "claim": "There is no pneumothorax or pleural effusion",
+      "claim": "Il n’y a pas de pneumothorax ni d’épanchement pleural",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'There is no pneumothorax or pleural effusion.'"
+      "evidence": "rapports[0].texte indique 'There is no pneumothorax or pleural effusion.'"
     },
     {
-      "claim": "The cardiac silhouette is within normal limits",
+      "claim": "La silhouette cardiaque est dans les limites normales",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'The cardiac silhouette is within normal limits.'"
+      "evidence": "rapports[0].texte indique 'The cardiac silhouette is within normal limits.'"
     },
     {
-      "claim": "There are T‑spine osteophytes",
+      "claim": "Des ostéophytes de la colonne thoracique sont présents",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'There are T-spine osteophytes.'"
+      "evidence": "rapports[0].texte indique 'There are T-spine osteophytes.'"
     },
     {
-      "claim": "There are calcified hilar lymph XXXX there",
+      "claim": "Des ganglions lymphatiques hilaires calcifiés XXXX sont observés",
       "verdict": "supported",
       "evidence": "rapports[0].texte contient 'There are calcified hilar lymph XXXX there'"
     },
     {
-      "claim": "Impression : Approximately 4.8 cm mass in the left lower hemithorax",
+      "claim": "Impression : masse d’environ 4,8 cm dans l’hémithorax inférieur gauche",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Impression: Approximately 4.8 cm mass in the left lower hemithorax.'"
+      "evidence": "rapports[0].texte contient 'Approximately 4.8 cm mass in the left lower hemithorax.'"
     },
     {
-      "claim": "This is favored to be arising from the chest wall and be pleural based",
+      "claim": "Cette masse est probablement d’origine pariétale et pleurale",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'This is favored to be arising from the chest wall and be pleural based.'"
+      "evidence": "rapports[0].texte indique 'favored to be arising from the chest wall and be pleural based.'"
     },
     {
-      "claim": "A CT of the chest is recommended for further evaluation",
+      "claim": "Un scanner thoracique est recommandé pour une évaluation plus approfondie",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'A CT of the chest is recommended for further evaluation.'"
+      "evidence": "rapports[0].texte indique 'A CT of the chest is recommended for further evaluation.'"
     },
     {
-      "claim": "Critical result notification documented through Primordial",
+      "claim": "Notification de résultat critique documentée via Primordial",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Critical result notification documented through Primordial.'"
+      "evidence": "rapports[0].texte indique 'Critical result notification documented through Primordial.'"
     }
   ],
   "n_claims": 25,
-  "supported": 24,
-  "contradicted": 1,
+  "supported": 25,
+  "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true
 }

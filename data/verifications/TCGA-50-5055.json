@@ -5,8 +5,7 @@
       "check": "stade",
       "expected": "IIA",
       "found": [
-        "IIA",
-        "II"
+        "IIA"
       ],
       "ok": true
     },
@@ -38,153 +37,163 @@
   ],
   "claims": [
     {
-      "claim": "Patiente de sexe féminin, âgée de 79,4 ans, identifiée sous le code TCGA‑50‑5055, décédée après 1 830 jours de suivi",
+      "claim": "Patient de sexe féminin",
       "verdict": "supported",
-      "evidence": "patient.sex='female', patient.age=79.4, patient.id='TCGA-50-5055', patient.vital_status='Dead', patient.days_to_last_follow_up=1830"
+      "evidence": "patient.sex = 'female'"
     },
     {
-      "claim": "Statut vital : décédée",
+      "claim": "Âge du patient 79,4 ans",
       "verdict": "supported",
-      "evidence": "patient.vital_status='Dead'"
+      "evidence": "patient.age = 79.4"
     },
     {
-      "claim": "Durée jusqu’au décès de 1 830 jours",
+      "claim": "Identifiant du patient TCGA‑50‑5055",
       "verdict": "supported",
-      "evidence": "patient.days_to_death=1830"
+      "evidence": "patient.id = 'TCGA-50-5055'"
     },
     {
-      "claim": "Statut tabagique : non renseigne",
+      "claim": "Statut vital décédé",
       "verdict": "supported",
-      "evidence": "patient.smoking='unknown'"
+      "evidence": "patient.vital_status = 'Dead'"
     },
     {
-      "claim": "Réponse à la maladie : WT‑With Tumor",
+      "claim": "Délai depuis le diagnostic jusqu’au décès 1 830,0 jours",
       "verdict": "supported",
-      "evidence": "patient.disease_response='WT-With Tumor'"
+      "evidence": "patient.days_to_death = 1830.0"
     },
     {
-      "claim": "Localisation de la tumeur : lobe inférieur du poumon gauche, site C34.3",
+      "claim": "Délai depuis le diagnostic jusqu’au décès identique au délai depuis le dernier suivi",
       "verdict": "supported",
-      "evidence": "diagnostic.site='Lower lobe, lung', diagnostic.laterality='Left', diagnostic.icd10='C34.3'"
+      "evidence": "patient.days_to_death = patient.days_to_last_follow_up = 1830.0"
     },
     {
-      "claim": "Type histologique : adénocarcinome avec sous‑types mixtes",
+      "claim": "Tabagisme indiqué comme inconnu",
       "verdict": "supported",
-      "evidence": "diagnostic.detail='Adenocarcinoma with mixed subtypes'"
+      "evidence": "patient.smoking = 'unknown'"
     },
     {
-      "claim": "Stade clinique : stade IIA (groupe II)",
+      "claim": "Réponse à la maladie notée comme WT‑With Tumor",
       "verdict": "supported",
-      "evidence": "diagnostic.stage='IIA', diagnostic.stage_group='II'"
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "Stade clinique : T1 N1 M0",
+      "claim": "Année de référence du dossier 2008",
       "verdict": "supported",
-      "evidence": "diagnostic.t='T1', diagnostic.n='N1', diagnostic.m='M0'"
+      "evidence": "patient.year = 2008"
     },
     {
-      "claim": "Stade clinique : résection R0",
+      "claim": "Cancer classé comme adénocarcinome pulmonaire (Lung adenocarcinoma)",
       "verdict": "supported",
-      "evidence": "diagnostic.residual='R0'"
+      "evidence": "type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "Aucune mutation répertoriée dans le jeu de données fourni",
+      "claim": "Localisation tumorale le lobe inférieur du poumon gauche (C34.3)",
       "verdict": "supported",
-      "evidence": "mutations=[]"
+      "evidence": "diagnostic.site = 'Lower lobe, lung', diagnostic.laterality = 'Left', diagnostic.icd10 = 'C34.3'"
     },
     {
-      "claim": "Imagerie disponible en tomographie par émission de positons (PT) : 2 séries au total",
+      "claim": "Stade clinique IIA correspondant à T1 N1 M0 avec résection R0",
       "verdict": "supported",
-      "evidence": "imagerie contains two entries with modalites ['PT']"
+      "evidence": "diagnostic.stage = 'IIA', diagnostic.t = 'T1', diagnostic.n = 'N1', diagnostic.m = 'M0', diagnostic.residual = 'R0'"
     },
     {
-      "claim": "Première série comprend 161 images",
+      "claim": "Détail histologique indique un adénocarcinome avec sous‑types mixtes",
       "verdict": "supported",
-      "evidence": "imagerie[0].images=161"
+      "evidence": "diagnostic.detail = 'Adenocarcinoma with mixed subtypes'"
     },
     {
-      "claim": "Seconde série comprend 32 images",
+      "claim": "Aucune mutation n’est répertoriée dans le jeu de données",
       "verdict": "supported",
-      "evidence": "imagerie[1].images=32"
+      "evidence": "mutations = []"
     },
     {
-      "claim": "Total d'images = 193",
+      "claim": "Deux séries d’imagerie ont été réalisées, toutes deux en tomographie par émission de positons (PT)",
       "verdict": "supported",
-      "evidence": "161 + 32 = 193"
+      "evidence": "imagerie[0].modalites = ['PT'] and imagerie[1].modalites = ['PT']"
     },
     {
-      "claim": "Ce compte rendu ne décrit pas la patiente du présent dossier",
+      "claim": "La première série comprend 161 images",
       "verdict": "supported",
-      "evidence": "Note indique que le compte rendu IU provient d'un autre patient"
+      "evidence": "imagerie[0].images = 161"
     },
     {
-      "claim": "Indication : Lung cancer",
+      "claim": "La seconde série comprend 32 images",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Indication: Lung cancer.'"
+      "evidence": "imagerie[1].images = 32"
     },
     {
-      "claim": "Findings : The heart size and pulmonary vascularity appear within normal limits",
+      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'The heart size and pulmonary vascularity appear within normal limits.'"
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
     },
     {
-      "claim": "Findings : Left pleural effusion is present",
+      "claim": "Indication : Lung cancer",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Left pleural effusion is present.'"
+      "evidence": "rapport texte commence par 'Indication: Lung cancer.'"
     },
     {
-      "claim": "Findings : A mass density is present in the left midlung zone",
+      "claim": "Findings : The heart size and pulmonary vascularity appear within normal limits",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'A mass density is present in the left midlung zone.'"
+      "evidence": "rapport texte contient 'The heart size and pulmonary vascularity appear within normal limits.'"
     },
     {
-      "claim": "Findings : This measures approximately 3.2 cm in diameter",
+      "claim": "Findings : Left pleural effusion is present",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'approximately 3.2 cm in diameter.'"
+      "evidence": "rapport texte contient 'Left pleural effusion is present.'"
     },
     {
-      "claim": "Findings : Air‑fluid level is present behind the heart which probably represents a hiatal hernia",
+      "claim": "Findings : A mass density is present in the left midlung zone",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Air‑fluid level is present behind the heart which probably represents a hiatal hernia.'"
+      "evidence": "rapport texte contient 'A mass density is present in the left midlung zone.'"
     },
     {
-      "claim": "Findings : Some XXXX of right lung atelectasis are noted",
+      "claim": "Findings : This measures approximately 3.2 cm in diameter",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Some XXXX of right lung atelectasis are noted.'"
+      "evidence": "rapport texte contient 'This measures approximately 3.2 cm in diameter.'"
     },
     {
-      "claim": "Findings : Osteopenia and XXXX deformities are present in the spine",
+      "claim": "Findings : Air‑fluid level is present behind the heart which probably represents a hiatal hernia",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Osteopenia and XXXX deformities are present in the spine.'"
+      "evidence": "rapport texte contient 'Air-fluid level is present behind the heart which probably represents a hiatal hernia.'"
     },
     {
-      "claim": "Findings : Multiple surgical clips are noted",
+      "claim": "Findings : Some XXXX of right lung atelectasis are noted",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Multiple surgical clips are noted.'"
+      "evidence": "rapport texte contient exactement 'Some XXXX of right lung atelectasis are noted.'"
     },
     {
-      "claim": "Findings : No pneumothorax is seen",
+      "claim": "Findings : Osteopenia and XXXX deformities are present in the spine",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'No pneumothorax is seen.'"
+      "evidence": "rapport texte contient exactement 'Osteopenia and XXXX deformities are present in the spine.'"
     },
     {
-      "claim": "Impression : 1. Left midlung mass",
+      "claim": "Findings : Multiple surgical clips are noted",
       "verdict": "supported",
-      "evidence": "rapport.texte contains 'Impression: 1. Left midlung mass.'"
+      "evidence": "rapport texte contient 'Multiple surgical clips are noted.'"
     },
     {
-      "claim": "Impression : 2. Left base effusion",
+      "claim": "Findings : No pneumothorax is seen",
       "verdict": "supported",
-      "evidence": "rapport.texte contains '2. Left base effusion.'"
+      "evidence": "rapport texte contient 'No pneumothorax is seen.'"
     },
     {
-      "claim": "Impression : 3. Probable hiatal hernia",
+      "claim": "Impression : 1. Left midlung mass",
       "verdict": "supported",
-      "evidence": "rapport.texte contains '3. Probable hiatal hernia.'"
+      "evidence": "rapport texte impression liste '1. Left midlung mass.'"
+    },
+    {
+      "claim": "Impression : 2. Left base effusion",
+      "verdict": "supported",
+      "evidence": "rapport texte impression liste '2. Left base effusion.'"
+    },
+    {
+      "claim": "Impression : 3. Probable hiatal hernia",
+      "verdict": "supported",
+      "evidence": "rapport texte impression liste '3. Probable hiatal hernia.'"
     }
   ],
-  "n_claims": 29,
-  "supported": 29,
+  "n_claims": 31,
+  "supported": 31,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

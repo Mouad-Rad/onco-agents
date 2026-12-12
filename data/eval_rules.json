@@ -1,12 +1,6 @@
 {
-  "clean": 14,
+  "clean": 17,
   "excluded": [
-    [
-      "TCGA-38-4629",
-      [
-        "fidelite_rapport_IU"
-      ]
-    ],
     [
       "TCGA-50-5941",
       [
@@ -16,24 +10,24 @@
   ],
   "stats": {
     "stade": {
-      "applicable": 14,
-      "detected": 14
+      "applicable": 17,
+      "detected": 17
     },
     "T": {
-      "applicable": 14,
-      "detected": 14
+      "applicable": 17,
+      "detected": 17
     },
     "N": {
-      "applicable": 14,
-      "detected": 14
+      "applicable": 17,
+      "detected": 17
     },
     "cote": {
-      "applicable": 14,
-      "detected": 14
+      "applicable": 17,
+      "detected": 17
     },
     "citation": {
-      "applicable": 1,
-      "detected": 1
+      "applicable": 0,
+      "detected": 0
     }
   },
   "rows": [
@@ -67,6 +61,35 @@
       "applicable": false
     },
     {
+      "patient": "TCGA-38-4629",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4629",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4629",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4629",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-38-4629",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
       "patient": "TCGA-38-A44F",
       "injection": "stade",
       "applicable": true,
@@ -122,8 +145,7 @@
     {
       "patient": "TCGA-50-5044",
       "injection": "citation",
-      "applicable": true,
-      "detected": true
+      "applicable": false
     },
     {
       "patient": "TCGA-50-5051",
@@ -441,6 +463,64 @@
     },
     {
       "patient": "TCGA-J2-8192",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-J2-A4AE",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AE",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AE",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AE",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AE",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-J2-A4AG",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AG",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AG",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AG",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-J2-A4AG",
       "injection": "citation",
       "applicable": false
     }

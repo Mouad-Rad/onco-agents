@@ -3,61 +3,67 @@
     "patient": "TCGA-38-4625",
     "status": "verified",
     "writes": 1,
-    "claims": 23,
-    "supported": 23,
+    "claims": 17,
+    "supported": 17,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-38-4629",
-    "status": "flagged",
-    "writes": 2,
-    "claims": 29,
-    "supported": 29,
+    "status": "verified",
+    "writes": 1,
+    "claims": 35,
+    "supported": 35,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": false
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-38-A44F",
     "status": "verified",
     "writes": 1,
-    "claims": 21,
-    "supported": 21,
+    "claims": 14,
+    "supported": 13,
     "contradicted": 0,
-    "unverifiable": 0,
-    "rules_ok": true
+    "unverifiable": 1,
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-5044",
     "status": "verified",
     "writes": 1,
-    "claims": 14,
-    "supported": 14,
+    "claims": 23,
+    "supported": 23,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-5051",
-    "status": "flagged",
-    "writes": 2,
+    "status": "verified",
+    "writes": 1,
     "claims": 25,
-    "supported": 24,
-    "contradicted": 1,
+    "supported": 25,
+    "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-5055",
-    "status": "verified",
-    "writes": 1,
-    "claims": 29,
-    "supported": 29,
+    "status": "corrected",
+    "writes": 2,
+    "claims": 31,
+    "supported": 31,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-5941",
@@ -67,7 +73,8 @@
     "supported": 24,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": false
+    "rules_ok": false,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-6590",
@@ -77,7 +84,8 @@
     "supported": 28,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-6591",
@@ -87,7 +95,8 @@
     "supported": 20,
     "contradicted": 1,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-6592",
@@ -97,7 +106,8 @@
     "supported": 22,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-6593",
@@ -107,12 +117,19 @@
     "supported": 23,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-6595",
-    "status": "error",
-    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service tier `on_demand` on tokens per day (TPD): Limit 200"
+    "status": "verified",
+    "writes": 1,
+    "claims": 36,
+    "supported": 36,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-6673",
@@ -122,7 +139,8 @@
     "supported": 19,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-8459",
@@ -132,26 +150,51 @@
     "supported": 20,
     "contradicted": 0,
     "unverifiable": 0,
-    "rules_ok": true
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-50-8460",
-    "status": "error",
-    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service tier `on_demand` on tokens per day (TPD): Limit 200"
+    "status": "verified",
+    "writes": 1,
+    "claims": 13,
+    "supported": 13,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-J2-8192",
-    "status": "error",
-    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service t"
+    "status": "flagged",
+    "writes": 2,
+    "claims": 21,
+    "supported": 20,
+    "contradicted": 1,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-J2-A4AE",
-    "status": "error",
-    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service t"
+    "status": "verified",
+    "writes": 1,
+    "claims": 26,
+    "supported": 26,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   },
   {
     "patient": "TCGA-J2-A4AG",
-    "status": "error",
-    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9enc1snesfrg7q4hn1nsfs7` service t"
+    "status": "corrected",
+    "writes": 2,
+    "claims": 23,
+    "supported": 23,
+    "contradicted": 0,
+    "unverifiable": 0,
+    "rules_ok": true,
+    "model": "openai/gpt-oss-120b"
   }
 ]

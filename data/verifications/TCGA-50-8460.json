@@ -1,0 +1,110 @@
+{
+  "patient": "TCGA-50-8460",
+  "rules": [
+    {
+      "check": "stade",
+      "expected": "IA",
+      "found": [
+        "IA"
+      ],
+      "ok": true
+    },
+    {
+      "check": "TNM",
+      "expected": [
+        "M0",
+        "N0",
+        "T1a"
+      ],
+      "found": [
+        "T1a",
+        "N0",
+        "M0"
+      ],
+      "ok": true
+    },
+    {
+      "check": "cote",
+      "expected": "right",
+      "ok": true
+    },
+    {
+      "check": "fidelite_rapport_IU",
+      "citations": 0,
+      "alterees": 0,
+      "ok": true
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Le patient est un homme de 74,7 ans, identifié sous le code TCGA‑50‑8460, vivant au moment du dernier suivi",
+      "verdict": "supported",
+      "evidence": "patient.age = 74.7, patient.sex = 'male', patient.id = 'TCGA-50-8460', patient.vital_status = 'Alive'"
+    },
+    {
+      "claim": "Le statut tabagique est indiqué comme « unknown »",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'unknown'"
+    },
+    {
+      "claim": "Le suivi clinique s’étend sur 829,0 jours depuis le dernier examen",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 829.0"
+    },
+    {
+      "claim": "La réponse de la maladie est notée « TF‑Tumor Free »",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+    },
+    {
+      "claim": "Le cancer est localisé dans le lobe supérieur du poumon droit, de type adénocarcinome pulmonaire, sous‑type papillaire, non spécifié (NOS)",
+      "verdict": "supported",
+      "evidence": "diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Right', type = 'Lung adenocarcinoma', diagnostic.detail = 'Papillary adenocarcinoma, NOS'"
+    },
+    {
+      "claim": "Le stade pathologique est IA (T1a N0 M0) avec résection R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IA', diagnostic.t = 'T1a', diagnostic.n = 'N0', diagnostic.m = 'M0', diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Le code ICD‑10 associé est C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "Une mutation missense du gène TP53, variante R282W, a été détectée",
+      "verdict": "supported",
+      "evidence": "mutations contains {gene: 'TP53', variant: 'R282W', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "Des acquisitions d’imagerie ont été réalisées, comprenant des séries de tomodensitométrie (CT) et une série combinée CT/PT, pour un total de 27 séries et 4 220 images",
+      "verdict": "supported",
+      "evidence": "imagerie series counts 6+4+12+5 = 27, images 262+449+1862+1647 = 4220"
+    },
+    {
+      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent cas",
+      "verdict": "supported",
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+    },
+    {
+      "claim": "Indication : Testicular cancer, Shielded.",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains 'Indication: Testicular cancer, Shielded.'"
+    },
+    {
+      "claim": "Findings : The heart is normal in size. The mediastinum is unremarkable. Small nodule in the right upper lung is stable. The lungs are otherwise clear.",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains the listed Findings sentence"
+    },
+    {
+      "claim": "Impression : Small right upper lobe nodule, stable. Otherwise, no acute disease.",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains the listed Impression sentence"
+    }
+  ],
+  "n_claims": 13,
+  "supported": 13,
+  "contradicted": 0,
+  "unverifiable": 0,
+  "rules_ok": true
+}
