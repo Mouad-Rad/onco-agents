@@ -20,23 +20,25 @@ def load_patient(s, p):
             pt.days_to_last_follow_up = $dfu, pt.disease_response = $resp
         MERGE (d:Diagnosis {name: $dx})
         CREATE (pt)-[:HAS_DIAGNOSIS {stage: $stage, stage_group: $sg, t: $t, n: $n, m: $m,
-                laterality: $lat, site: $site, icd10: $icd, residual: $res, detail: $detail}]->(d)
+                laterality: $lat, site: $site, icd10: $icd, residual: $res, detail: $detail, onto_id: $dxid, onto_match: $dxmatch}]->(d)
         """,
         id=p["id"], sex=p["sex"], age=p["age"], year=p["year"], smoking=p["smoking"],
         vs=p["vital_status"], dtd=p["days_to_death"], dfu=p["days_to_last_follow_up"],
         resp=p["disease_response"], dx=p["diagnosis"], stage=p["stage"], sg=p["stage_group"],
         t=p["t"], n=p["n"], m=p["m"], lat=p["laterality"], site=p["site"], icd=p["icd10"],
         res=p["residual"], detail=p["dx_detail"],
+        dxid=(p["dx_onto"] or {}).get("id"), dxmatch=(p["dx_onto"] or {}).get("match"),
     )
     for m in p["mutations"]:
         s.run(
             """
             MATCH (pt:Patient {id: $id})
             MERGE (g:Gene {symbol: $gene})
+            SET g.ncit = $gcode
             CREATE (mu:Mutation {id: $mid, variant: $variant, consequence: $cons})
             CREATE (pt)-[:HAS_MUTATION]->(mu)-[:IN_GENE]->(g)
             """,
-            id=p["id"], gene=m["gene"], mid=f'{p["id"]}-{m["gene"]}-{m["variant"]}',
+            id=p["id"], gene=m["gene"], gcode=m.get("onto_id"), mid=f'{p["id"]}-{m["gene"]}-{m["variant"]}',
             variant=m["variant"], cons=m["consequence"],
         )
     for st in p["studies"]:
@@ -64,9 +66,10 @@ def load_patient(s, p):
                 """
                 MATCH (rp:Report {id: $rid})
                 MERGE (fi:Finding {name: $name})
+                SET fi.ncit = $fcode
                 CREATE (rp)-[:MENTIONS {location: $loc, side: $side}]->(fi)
                 """,
-                rid=r["id"], name=f["finding"], loc=f["location"], side=f["side"],
+                rid=r["id"], name=f["finding"], fcode=f.get("onto_id"), loc=f["location"], side=f["side"],
             )
 
 

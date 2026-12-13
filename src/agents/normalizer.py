@@ -1,6 +1,26 @@
 import re
 
+from src.agents.ontology import lookup
 from src.schema import PatientCase
+
+EXCLUDE_FINDINGS = {"density", "opacity"}
+
+
+def add_code(f):
+    h = None if f["finding"].lower() in EXCLUDE_FINDINGS else lookup(f["finding"])
+    f["onto_id"] = h["id"] if h else None
+    return f
+
+
+def diagnosis_code(raw, general):
+    h = lookup(raw) if raw else None
+    if h:
+        return {"id": h["id"], "label": h["label"], "match": "exact"}
+    if general == "Lung adenocarcinoma":
+        g = lookup("Lung adenocarcinoma")
+        if g:
+            return {"id": g["id"], "label": g["label"], "match": "projet"}
+    return None
 
 MUT_RE = re.compile(r"^(\S+)\s+(.+?)\s+\((.+)\)$")
 
@@ -71,6 +91,8 @@ def normalize(case: PatientCase) -> dict:
         if b.name == "Somatic mutation":
             m = parse_mutation(b.value)
             if m:
+                h = lookup(m["gene"], f"{m['gene']} Gene")
+                m["onto_id"] = h["id"] if h else None
                 mutations.append(m)
     reports = []
     for r in case.reports:
@@ -82,12 +104,13 @@ def normalize(case: PatientCase) -> dict:
         reports.append({
             "id": r.report_id, "exam": r.exam, "text": text,
             "findings": r.findings, "impression": r.impression,
-            "mesh": [x for x in (parse_mesh(t) for t in r.mesh_terms) if x],
+            "mesh": [add_code(x) for x in (parse_mesh(t) for t in r.mesh_terms) if x],
         })
     return {
         "id": case.patient_id,
         "sex": c.gender, "age": c.age_at_diagnosis_years, "year": c.year_of_diagnosis,
         "diagnosis": norm_diagnosis(c.primary_diagnosis), "dx_detail": c.primary_diagnosis,
+        "dx_onto": diagnosis_code(c.primary_diagnosis, norm_diagnosis(c.primary_diagnosis)),
         "icd10": c.icd10, "site": c.tumor_site, "laterality": c.laterality,
         "stage_group": group, "stage": full, "t": c.t_stage, "n": c.n_stage, "m": c.m_stage,
         "residual": c.residual_disease,

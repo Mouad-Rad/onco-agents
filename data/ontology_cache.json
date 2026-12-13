@@ -1,0 +1,163 @@
+{
+  "ncit|Acinar cell carcinoma": {
+    "id": "NCIT:C3768",
+    "label": "Acinar Cell Carcinoma",
+    "ontology": "ncit",
+    "definition": "A malignant glandular epithelial neoplasm consisting of secretory cells forming acinar patterns. Representative examples include the acinar cell carcinoma of the pancreas and the acinar adenocarcinoma of the prostate gland."
+  },
+  "ncit|Adenocarcinoma with mixed subtypes": null,
+  "ncit|Adenocarcinoma, NOS": null,
+  "ncit|Mucinous adenocarcinoma": {
+    "id": "NCIT:C26712",
+    "label": "Mucinous Adenocarcinoma",
+    "ontology": "ncit",
+    "definition": "An invasive adenocarcinoma composed of malignant glandular cells that contain intracytoplasmic mucin. Often, the infiltrating glandular structures are associated with mucoid stromal formation. It may arise from the large and small intestine, appendix, stomach, lung, ovary, breast, corpus uteri, cervix, vagina, and salivary gland."
+  },
+  "ncit|Papillary adenocarcinoma, NOS": null,
+  "ncit|Lung adenocarcinoma": {
+    "id": "NCIT:C3512",
+    "label": "Lung Adenocarcinoma",
+    "ontology": "ncit",
+    "definition": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells.  There is a male predilection with a male to female ratio of 2:1.  Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding.  If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever.  Tobacco smoke is a known risk factor."
+  },
+  "ncit|BRAF Gene": {
+    "id": "NCIT:C18363",
+    "label": "BRAF Gene",
+    "ontology": "ncit",
+    "definition": "This gene is involved in cell organization/biogenesis and the inhibition of apoptosis."
+  },
+  "ncit|EGFR Gene": {
+    "id": "NCIT:C17757",
+    "label": "EGFR Gene",
+    "ontology": "ncit",
+    "definition": "This gene is involved in the epidermal growth factor signal transduction pathway."
+  },
+  "ncit|ERBB2 Gene": {
+    "id": "NCIT:C17756",
+    "label": "ERBB2 Gene",
+    "ontology": "ncit",
+    "definition": "This gene plays a role in cellular proliferation and is involved in the oncogenic process through amplification and/or overexpression in several cancers."
+  },
+  "ncit|KEAP1 Gene": {
+    "id": "NCIT:C112105",
+    "label": "KEAP1 Gene",
+    "ontology": "ncit",
+    "definition": "This gene is involved in ubiquitin-mediated protein degradation."
+  },
+  "ncit|KRAS Gene": {
+    "id": "NCIT:C25785",
+    "label": "KRAS Gene",
+    "ontology": "ncit",
+    "definition": "This gene is involved in signal transduction and apoptosis."
+  },
+  "ncit|MET Gene": {
+    "id": "NCIT:C18325",
+    "label": "MET Gene",
+    "ontology": "ncit",
+    "definition": "This gene plays a regulatory role in the modulation of cell-surface receptors and hepatocyte growth factor interactions."
+  },
+  "ncit|NF1 Gene": {
+    "id": "NCIT:C17424",
+    "label": "NF1 Gene",
+    "ontology": "ncit",
+    "definition": "This gene plays a role in signal transduction and cytoskeletal remodeling."
+  },
+  "ncit|PIK3CA Gene": {
+    "id": "NCIT:C21220",
+    "label": "PIK3CA Gene",
+    "ontology": "ncit",
+    "definition": "This gene is involved in second messenger signaling, apoptosis, cell growth and angiogenesis."
+  },
+  "ncit|RB1 Gene": {
+    "id": "NCIT:C17360",
+    "label": "RB1 Gene",
+    "ontology": "ncit",
+    "definition": "This gene is involved in the regulation of cell differentiation, growth and proliferation."
+  },
+  "ncit|TP53 Gene": {
+    "id": "NCIT:C17359",
+    "label": "TP53 Gene",
+    "ontology": "ncit",
+    "definition": "This gene plays a critical role in cell cycle regulation and has tumor suppressor activity."
+  },
+  "ncit|Airspace Disease": null,
+  "ncit|Aorta": {
+    "id": "NCIT:C12669",
+    "label": "Aorta",
+    "ontology": "ncit",
+    "definition": "The major arterial trunk that carries oxygenated blood from the left ventricle into the ascending aorta behind the heart, the aortic arch, through the thorax as the descending aorta and through the abdomen as the abdominal aorta; it bifurcates into the left and right common iliac arteries."
+  },
+  "ncit|Atherosclerosis": {
+    "id": "NCIT:C35768",
+    "label": "Atherosclerosis",
+    "ontology": "ncit",
+    "definition": "Build-up of fatty material and calcium deposition in the arterial wall resulting in partial or complete occlusion of the arterial lumen."
+  },
+  "ncit|Bone Diseases, Metabolic": null,
+  "ncit|Bone and Bones": null,
+  "ncit|Calcified Granuloma": null,
+  "ncit|Calcinosis": null,
+  "ncit|Contrast Media": null,
+  "ncit|Deformity": null,
+  "ncit|Density": {
+    "id": "NCIT:C45781",
+    "label": "Density",
+    "ontology": "ncit",
+    "definition": "The amount of something per unit size."
+  },
+  "ncit|Diaphragm": {
+    "id": "NCIT:C12702",
+    "label": "Diaphragm",
+    "ontology": "ncit",
+    "definition": "Fibromuscular tissue that separates the thoracic from the abdominal cavity. It increases the volume of the thoracic cavity through contractions, thus facilitating respiration."
+  },
+  "ncit|Emphysema": null,
+  "ncit|Granuloma": {
+    "id": "NCIT:C3064",
+    "label": "Granuloma",
+    "ontology": "ncit",
+    "definition": "An inflammatory reaction usually caused by infectious organisms, foreign bodies, or cholesterol deposits. It is characterized by the presence of epithelioid histiocytes and chronic inflammation."
+  },
+  "ncit|Granulomatous Disease": null,
+  "ncit|Hernia, Hiatal": null,
+  "ncit|Lung": {
+    "id": "NCIT:C12468",
+    "label": "Lung",
+    "ontology": "ncit",
+    "definition": "One of a pair of viscera occupying the pulmonary cavities of the thorax, the organs of respiration in which aeration of the blood takes place. As a rule, the right lung is slightly larger than the left and is divided into three lobes (an upper, a middle, and a lower or basal), while the left has two lobes (an upper and a lower or basal). Each lung is irregularly conical in shape, presenting a blunt upper extremity (the apex), a concave base following the curve of the diaphragm, an outer convex surface (costal surface), an inner or mediastinal surface (mediastinal surface), a thin and sharp anterior border, and a thick and rounded posterior border."
+  },
+  "ncit|Mass": {
+    "id": "NCIT:C34808",
+    "label": "Mass",
+    "ontology": "ncit",
+    "definition": "A benign or malignant pathologic structure in any part of the body, resulting from a neoplastic accumulation of cells, inflammatory cells, or cystic changes."
+  },
+  "ncit|Nodule": {
+    "id": "NCIT:C3280",
+    "label": "Nodule",
+    "ontology": "ncit",
+    "definition": "A small lump, swelling or collection of tissue."
+  },
+  "ncit|Opacity": {
+    "id": "NCIT:C71596",
+    "label": "Opacity",
+    "ontology": "ncit",
+    "definition": "The quality of being opaque to a degree; the degree to which something reduces the passage of light."
+  },
+  "ncit|Osteophyte": {
+    "id": "NCIT:C139151",
+    "label": "Osteophyte",
+    "ontology": "ncit",
+    "definition": "A bony projection that forms on the joints of the body."
+  },
+  "ncit|Pleural Effusion": {
+    "id": "NCIT:C3331",
+    "label": "Pleural Effusion",
+    "ontology": "ncit",
+    "definition": "Increased amounts of fluid within the pleural cavity. Symptoms include shortness of breath, cough, and chest pain. It is usually caused by lung infections, congestive heart failure, pleural and lung tumors, connective tissue disorders, and trauma."
+  },
+  "ncit|Pulmonary Atelectasis": null,
+  "ncit|Spine": null,
+  "ncit|Surgical Instruments": null,
+  "ncit|Technical Quality of Image Unsatisfactory": null
+}
