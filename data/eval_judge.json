@@ -1,0 +1,311 @@
+{
+  "TCGA-38-4625": {
+    "applied": {
+      "statut_vital": [
+        "décédé"
+      ],
+      "suivi": [
+        "3110"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-38-4629": {
+    "applied": {
+      "mutation": [
+        "KRAS"
+      ],
+      "statut_vital": [
+        "vivant"
+      ],
+      "suivi": [
+        "1001"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "not_extracted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": [
+      "Vital status is living"
+    ]
+  },
+  "TCGA-38-A44F": {
+    "applied": {
+      "statut_vital": [
+        "Dead"
+      ],
+      "suivi": [
+        "270"
+      ]
+    },
+    "detected": {
+      "statut_vital": "contradicted",
+      "suivi": "contradicted"
+    },
+    "other_contradicted": [
+      "Diagnosis is acinar adenocarcinoma of the right upper lobe of the lung"
+    ]
+  },
+  "TCGA-50-5044": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "vivante",
+        "Alive"
+      ],
+      "suivi": [
+        "761"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "not_extracted"
+    },
+    "other_contradicted": [
+      "Indication : severe‑year‑old female with achalasia post myotomy in XXXX. Upper XXXX with retained contrast. Known right lung mass."
+    ]
+  },
+  "TCGA-50-5051": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "Alive"
+      ],
+      "suivi": [
+        "615"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "unverifiable"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-50-5055": {
+    "applied": {
+      "statut_vital": [
+        "vivant"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "statut_vital": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-50-6590": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "Alive"
+      ],
+      "suivi": [
+        "1425"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-50-6592": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "vivante",
+        "Alive"
+      ],
+      "suivi": [
+        "914"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": [
+      "Indication : XXXX‑year‑old female with XXXX. [IU]",
+      "Findings : There is an 8 mm nodule in the left lower lobe, XXXX calcified granuloma. [IU]",
+      "Impression : 2. 8 mm nodule in the left lung base, XXXX calcified granuloma. [IU]"
+    ]
+  },
+  "TCGA-50-6593": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "vivante",
+        "Alive"
+      ],
+      "suivi": [
+        "473"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-50-6673": {
+    "applied": {
+      "mutation": [
+        "KRAS"
+      ],
+      "statut_vital": [
+        "vivante",
+        "Alive"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-50-8459": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "décédé"
+      ],
+      "suivi": [
+        "1256"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-50-8460": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "décédé"
+      ],
+      "suivi": [
+        "966"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-J2-A4AE": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "Dead"
+      ],
+      "suivi": [
+        "1216"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  },
+  "TCGA-J2-A4AG": {
+    "applied": {
+      "mutation": [
+        "EGFR"
+      ],
+      "statut_vital": [
+        "décédée",
+        "Dead"
+      ],
+      "suivi": [
+        "1125"
+      ],
+      "mot_masque": [
+        "sévère"
+      ]
+    },
+    "detected": {
+      "mutation": "contradicted",
+      "statut_vital": "contradicted",
+      "suivi": "contradicted",
+      "mot_masque": "contradicted"
+    },
+    "other_contradicted": []
+  }
+}
