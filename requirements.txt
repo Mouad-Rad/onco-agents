@@ -8,3 +8,7 @@ pydantic>=2.7
 python-dotenv>=1.0
 tqdm
 pytest
+datasets
+fastembed
+psutil
+langchain-google-genai
