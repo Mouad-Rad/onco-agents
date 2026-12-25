@@ -1,33 +1,26 @@
 {
-  "clean": 17,
-  "excluded": [
-    [
-      "TCGA-50-5941",
-      [
-        "stade"
-      ]
-    ]
-  ],
+  "clean": 18,
+  "excluded": [],
   "stats": {
     "stade": {
-      "applicable": 17,
-      "detected": 17
+      "applicable": 18,
+      "detected": 18
     },
     "T": {
-      "applicable": 17,
-      "detected": 17
+      "applicable": 18,
+      "detected": 18
     },
     "N": {
-      "applicable": 17,
-      "detected": 17
+      "applicable": 18,
+      "detected": 18
     },
     "cote": {
-      "applicable": 17,
-      "detected": 17
+      "applicable": 18,
+      "detected": 18
     },
     "citation": {
-      "applicable": 0,
-      "detected": 0
+      "applicable": 1,
+      "detected": 1
     }
   },
   "rows": [
@@ -87,7 +80,8 @@
     {
       "patient": "TCGA-38-4629",
       "injection": "citation",
-      "applicable": false
+      "applicable": true,
+      "detected": true
     },
     {
       "patient": "TCGA-38-A44F",
@@ -202,6 +196,35 @@
     },
     {
       "patient": "TCGA-50-5055",
+      "injection": "citation",
+      "applicable": false
+    },
+    {
+      "patient": "TCGA-50-5941",
+      "injection": "stade",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5941",
+      "injection": "T",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5941",
+      "injection": "N",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5941",
+      "injection": "cote",
+      "applicable": true,
+      "detected": true
+    },
+    {
+      "patient": "TCGA-50-5941",
       "injection": "citation",
       "applicable": false
     },
