@@ -34,12 +34,6 @@ def ask_json(system, human):
     return ask_json_retry(llm, system, human)
 
 
-def ask_json_unused(system, human):
-    out = llm.invoke([("system", system), ("human", human)]).content
-    m = re.search(r"\[.*\]", out, re.S)
-    return json.loads(m.group(0))
-
-
 def rule_checks(facts, summary):
     body = summary.split("4)")[0]
     d = facts["diagnostic"]
