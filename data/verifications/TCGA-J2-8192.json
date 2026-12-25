@@ -33,118 +33,176 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "EGFR"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "alive",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        739
+      ],
+      "found": [
+        739
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient est une femme de 65,4 ans",
+      "claim": "Patient identified TCGA-J2-8192 is a female",
       "verdict": "supported",
-      "evidence": "patient.sex = 'female' et patient.age = 65.4"
+      "evidence": "patient['sex']='female'"
     },
     {
-      "claim": "Le patient est jamais fumeuse",
+      "claim": "Patient age is 65,4 ans",
       "verdict": "supported",
-      "evidence": "patient.smoking = 'never'"
+      "evidence": "patient['age']=65.4"
     },
     {
-      "claim": "Le statut vital du patient est « Alive »",
+      "claim": "Patient is never smoker",
       "verdict": "supported",
-      "evidence": "patient.vital_status = 'Alive'"
+      "evidence": "patient['smoking']='never'"
     },
     {
-      "claim": "Le suivi du patient est de 739,0 jours depuis le dernier contrôle",
+      "claim": "Patient vital status is \"Alive\"",
       "verdict": "supported",
-      "evidence": "patient.days_to_last_follow_up = 739.0"
+      "evidence": "patient['vital_status']='Alive'"
     },
     {
-      "claim": "Le diagnostic est un adénocarcinome non spécifié (NOS) du lobe supérieur du poumon gauche",
+      "claim": "Follow‑up time is 739,0 jours",
       "verdict": "supported",
-      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS', diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Left'"
+      "evidence": "patient['days_to_last_follow_up']=739.0"
     },
     {
-      "claim": "Le cancer est classé stade IIA (T2a N1 MX) selon le groupe de stade II",
+      "claim": "Disease response is \"Unknown\"",
       "verdict": "supported",
-      "evidence": "diagnostic.stage_group = 'II', diagnostic.stage = 'IIA', diagnostic.t = 'T2a', diagnostic.n = 'N1', diagnostic.m = 'MX'"
+      "evidence": "patient['disease_response']='Unknown'"
     },
     {
-      "claim": "Le code CIM‑10 associé est C34.1",
+      "claim": "Reference year is 2011",
       "verdict": "supported",
-      "evidence": "diagnostic.icd10 = 'C34.1'"
+      "evidence": "patient['year']=2011"
     },
     {
-      "claim": "Une mutation du gène EGFR, délétion in‑frame E746_A750del, a été identifiée",
+      "claim": "Diagnosis is adenocarcinoma of lung, not otherwise specified (Adenocarcinoma, NOS)",
       "verdict": "supported",
-      "evidence": "mutations contient {gene: 'EGFR', variant: 'E746_A750del', consequence: 'inframe_deletion'}"
+      "evidence": "diagnostic['detail']='Adenocarcinoma, NOS'"
     },
     {
-      "claim": "Une série d’imagerie par tomodensitométrie (CT) comprend 6 séries contenant au total 642 images",
+      "claim": "Tumor location is left upper lobe of lung",
       "verdict": "supported",
-      "evidence": "imagerie[0] = {modalites: ['CT'], series: 6, images: 642}"
+      "evidence": "diagnostic['site']='Upper lobe, lung' and diagnostic['laterality']='Left'"
     },
     {
-      "claim": "L’indication du compte rendu externe est douleur abdominale",
+      "claim": "Diagnosis code is C34.1 (NCIT:C3512)",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Indication: Abdominal pain.'"
+      "evidence": "diagnostic['icd10']='C34.1' and diagnostic['onto_id']='NCIT:C3512'"
     },
     {
-      "claim": "La taille cardiaque est normale",
+      "claim": "Clinical stage is IIA (stage group II)",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Normal heart size'"
+      "evidence": "diagnostic['stage']='IIA' and diagnostic['stage_group']='II'"
     },
     {
-      "claim": "Les contours médiastinaux sont normaux",
+      "claim": "T stage is T2a",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'mediastinal contours' avec 'Normal'"
+      "evidence": "diagnostic['t']='T2a'"
     },
     {
-      "claim": "Les poumons sont exempts de toute maladie focale de l’espace aérien",
+      "claim": "N stage is N1",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'The lungs are free of any focal airspace disease.'"
+      "evidence": "diagnostic['n']='N1'"
     },
     {
-      "claim": "Au niveau de la base du poumon gauche, un nodule de 9 mm n’est pas clairement calcifié",
+      "claim": "M stage is Mx",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'In the left lung base, there is a 9 mm nodule that not definitively calcified.'"
+      "evidence": "diagnostic['m']='MX'"
     },
     {
-      "claim": "Il n’y a pas de pneumothorax",
+      "claim": "EGFR gene mutation variant E746_A750del detected",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'No pneumothorax'"
+      "evidence": "mutations list contains {'gene':'EGFR','variant':'E746_A750del'}"
     },
     {
-      "claim": "Il n’y a pas d’épanchement pleural",
+      "claim": "Consequence of mutation is inframe_deletion",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'No pleural effusion.'"
+      "evidence": "mutations list contains {'consequence':'inframe_deletion'}"
     },
     {
-      "claim": "Aucune anomalie osseuse aiguë n’est détectée",
+      "claim": "Imaging includes a CT series with 6 series and 642 images",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'No acute bony abnormalities.'"
+      "evidence": "imagerie entry: modalites ['CT'], series 6, images 642"
     },
     {
-      "claim": "L’impression indique aucun processus cardiopulmonaire aigu",
+      "claim": "Radiology report is from another patient and does not describe the present case",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Impression: 1. No acute cardiopulmonary process.'"
+      "evidence": "Note: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient"
     },
     {
-      "claim": "Le nodule pulmonaire de 9 mm dans le lobe inférieur gauche n’est pas clairement calcifié",
+      "claim": "Indication: Abdominal pain",
       "verdict": "supported",
-      "evidence": "rapports[0].texte décrit un nodule de 9 mm dans la base du poumon gauche non clairement calcifié"
+      "evidence": "rapports[0]['texte'] contains 'Indication: Abdominal pain.'"
     },
     {
-      "claim": "Il est recommandé de comparer avec des images antérieures pour documenter la stabilité",
+      "claim": "Findings: Normal heart size and mediastinal contours",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Recommend comparison with prior images to document stability.'"
+      "evidence": "rapports[0]['texte'] contains 'Normal heart size and mediastinal contours'"
     },
     {
-      "claim": "Si aucune image antérieure n’est disponible, envisager un examen non urgent thoracique pour une caractérisation supplémentaire",
-      "verdict": "contradicted",
-      "evidence": "Le texte original contient le masque 'XXXX' (nonemergent XXXX chest); le remplacer par 'thoracique' viole la règle du masque."
+      "claim": "Findings: The lungs are free of any focal airspace disease",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'The lungs are free of any focal airspace disease'"
+    },
+    {
+      "claim": "Findings: In the left lung base, there is a 9 mm nodule that not definitively calcified",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'In the left lung base, there is a 9 mm nodule that not definitively calcified'"
+    },
+    {
+      "claim": "Findings: No pneumothorax or pleural effusion",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'No pneumothorax or pleural effusion'"
+    },
+    {
+      "claim": "Findings: No acute bony abnormalities",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'No acute bony abnormalities'"
+    },
+    {
+      "claim": "Impression: No acute cardiopulmonary process",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Impression: 1. No acute cardiopulmonary process'"
+    },
+    {
+      "claim": "Impression: 9 mm left lower lobe pulmonary nodule not definitively calcified",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains '2. 9 mm left lower lobe pulmonary nodule not definitively calcified'"
+    },
+    {
+      "claim": "Recommend comparison with prior images to document stability",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Recommend comparison with prior images to document stability'"
+    },
+    {
+      "claim": "If none are available consider nonemergent XXXX chest for further characterization",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'If none are available consider nonemergent XXXX chest for further characterization'"
     }
   ],
-  "n_claims": 21,
-  "supported": 20,
-  "contradicted": 1,
+  "n_claims": 28,
+  "supported": 28,
+  "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true
 }

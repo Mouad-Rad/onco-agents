@@ -1,21 +1,18 @@
 **1) Profil et diagnostic**  
-Patient de sexe masculin, âgé de 80,9 ans, ancien fumeur, statut vital « Alive », réponse de la maladie « TF‑Tumor Free », suivi de 133 jours, année 2012, identifiant TCGA‑38‑A44F [TCGA].  
-Diagnostic : carcinome acinaire du lobe supérieur du poumon droit, stade IB (T2a N0 M0), groupe de stade I, résection R0, latéralité droite, code ICD‑10 C34.1 [TCGA].
+Le patient est un homme de 80,9 ans, ancien fumeur, suivi depuis 133 jours et vivant au moment du dernier suivi ; il est classé « TF‑Tumor Free » [TCGA].  
+Le cancer est localisé dans le lobe supérieur du poumon droit et est décrit comme un carcinome acinaire [TCGA].  
+Le stade clinique est I, correspondant à T2a N0 M0, classé stade IB avec résection R0 [TCGA].  
+Le code ICD‑10 de la tumeur est C34.1 et l’identifiant ontologique NCIT:C3768 [TCGA].
 
 **2) Biologie (mutations)**  
-non renseigne [GDC].
+Aucune mutation n’est renseignée dans le dossier [ GDC ].
 
 **3) Imagerie**  
-Imagerie disponible : tomodensitométrie (CT) comprenant 6 séries et 278 images [TCIA].
+Une imagerie par tomodensitométrie (CT) a été réalisée, comprenant 6 séries et 278 images [TCIA].
 
 **4) Compte rendu associé (source externe)**  
-Ce compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier [IU].  
-Indication : right shoulder pain cxr sob [IU].  
-Findings : The heart is normal in size [IU].  
-Findings : Prominent right paratracheal soft tissue density [IU].  
-Findings : Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm [IU].  
-Findings : There is mild surrounding airspace disease and/or atelectasis [IU].  
-Findings : No pleural effusions noted [IU].  
-Findings : The visualized bony thorax appears grossly intact [IU].  
-Impression : Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy [IU].  
-Impression : Further imaging with CT of the chest is recommended [IU].
+Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent dossier [IU].  
+Examen : radiographie thoracique PA et latérale [IU].  
+Indication : right shoulder pain cxr sob [IU].  
+Findings : The heart is normal in size. Prominent right paratracheal soft tissue density. Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm. There is mild surrounding airspace disease and/or atelectasis. No pleural effusions noted. The visualized bony thorax appears grossly intact. [IU].  
+Impression : Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy. Further imaging with CT of the chest is recommended. [IU].

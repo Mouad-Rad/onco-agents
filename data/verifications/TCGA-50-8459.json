@@ -34,112 +34,85 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "KRAS"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "alive",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        1119
+      ],
+      "found": [
+        1119
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient est un homme de 68,1 ans",
+      "claim": "Patient de sexe masculin, âgé de 68,1 ans, fumeur actuel, statut vital vivant, suivi jusqu’à 1119 jours, réponse à la maladie : WT‑With Tumor, année : 2012, identifiant : TCGA‑50‑8459.",
       "verdict": "supported",
-      "evidence": "patient.age = 68.1 et patient.sex = 'male'"
+      "evidence": "patient.sex='male', age=68.1, smoking='current', vital_status='Alive', days_to_last_follow_up=1119.0, disease_response='WT-With Tumor', year=2012, id='TCGA-50-8459'"
     },
     {
-      "claim": "Le patient est fumeur actuel",
+      "claim": "Cancer de type adénocarcinome pulmonaire, histologie mucineuse, situé dans le lobe inférieur du poumon droit, latéralité droite, code ICD‑10 C34.30, identifiant NCIT : NCIT:C26712.",
       "verdict": "supported",
-      "evidence": "patient.smoking = 'current'"
+      "evidence": "type='Lung adenocarcinoma', diagnostic.detail='Mucinous adenocarcinoma', diagnostic.site='Lower lobe, lung', laterality='Right', icd10='C34.30', onto_id='NCIT:C26712'"
     },
     {
-      "claim": "Le patient a été suivi jusqu’à 1119 jours après le dernier suivi, et est vivant",
+      "claim": "Stade clinique IIB (groupe de stade II), classification T3 N0 M0.",
       "verdict": "supported",
-      "evidence": "patient.days_to_last_follow_up = 1119.0 et patient.vital_status = 'Alive'"
+      "evidence": "stage_group='II', stage='IIB', t='T3', n='N0', m='M0'"
     },
     {
-      "claim": "Le diagnostic est un adénocarcinome mucineux du lobe inférieur du poumon droit, classé stade IIB (T3 N0 M0) selon le groupe de stade II",
+      "claim": "Mutation détectée dans le gène KRAS, variante G12C, conséquence missense_variant.",
       "verdict": "supported",
-      "evidence": "diagnostic.detail = 'Mucinous adenocarcinoma', diagnostic.site = 'Lower lobe, lung', diagnostic.laterality = 'Right', diagnostic.stage = 'IIB', diagnostic.t = 'T3', diagnostic.n = 'N0', diagnostic.m = 'M0', diagnostic.stage_group = 'II'"
+      "evidence": "mutations[0] = {gene:'KRAS', variant:'G12C', consequence:'missense_variant'}"
     },
     {
-      "claim": "Le type histologique est adénocarcinome pulmonaire",
+      "claim": "Imagerie comprenant une tomodensitométrie (CT) avec 4 séries et 519 images.",
       "verdict": "supported",
-      "evidence": "type = 'Lung adenocarcinoma'"
+      "evidence": "imagerie[0].modalites=['CT'], series=4, images=519"
     },
     {
-      "claim": "Le code ICD‑10 est C34.30",
+      "claim": "Imagerie supplémentaire incluant les modalités CT et PT avec 4 séries et 802 images.",
       "verdict": "supported",
-      "evidence": "diagnostic.icd10 = 'C34.30'"
+      "evidence": "imagerie[1].modalites=['CT','PT'], series=4, images=802"
     },
     {
-      "claim": "Le statut de réponse à la maladie est WT‑With Tumor",
+      "claim": "Ce compte rendu ne décrit pas le patient présenté ci‑dessus.",
       "verdict": "supported",
-      "evidence": "patient.disease_response = 'WT-With Tumor'"
+      "evidence": "NOTE indique que le compte rendu IU provient d'un autre patient"
     },
     {
-      "claim": "Une mutation KRAS de type missense_variant, variante G12C, a été identifiée",
+      "claim": "Le compte rendu radiologique IU‑1630 décrit un examen X‑ray Chest PA and Lateral avec l’indication : XXXX for one XXXX.",
       "verdict": "supported",
-      "evidence": "mutations[0] = {gene: 'KRAS', variant: 'G12C', consequence: 'missense_variant'}"
+      "evidence": "rapports[0].id='IU-1630', examen='Xray Chest PA and Lateral', texte contient 'Indication: XXXX for one XXXX.'"
     },
     {
-      "claim": "Des acquisitions d’imagerie ont été réalisées, incluant des séries de tomodensitométrie (CT) au nombre de 4 séries et 519 images",
+      "claim": "Findings : 2 images. There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib. Otherwise, the lungs are clear. No pleural effusion or pneumothorax. Heart size is normal. Critical result notification documented through Primordial.",
       "verdict": "supported",
-      "evidence": "imagerie[0] = {modalites: ['CT'], series: 4, images: 519}"
+      "evidence": "texte des Findings correspond exactement à la description fournie"
     },
     {
-      "claim": "Une seconde acquisition combine CT et PT, comportant également 4 séries et 802 images",
+      "claim": "Impression : 7 mm right upper lobe lung nodule. Recommend followup characterization with XXXX.",
       "verdict": "supported",
-      "evidence": "imagerie[1] = {modalites: ['CT', 'PT'], series: 4, images: 802}"
-    },
-    {
-      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
-      "verdict": "supported",
-      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
-    },
-    {
-      "claim": "Indication : XXXX for one XXXX",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Indication: XXXX for one XXXX.'"
-    },
-    {
-      "claim": "Findings : 2 images",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Findings: 2 images.'"
-    },
-    {
-      "claim": "There is a poorly defined lung nodule in the right upper lobe measuring approximately 7 mm and partially superimposed upon anterior right second rib",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient la phrase correspondante"
-    },
-    {
-      "claim": "Otherwise, the lungs are clear",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Otherwise, the lungs are clear.'"
-    },
-    {
-      "claim": "No pleural effusion or pneumothorax",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'No pleural effusion or pneumothorax.'"
-    },
-    {
-      "claim": "Heart size is normal",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Heart size is normal.'"
-    },
-    {
-      "claim": "Critical result notification documented through Primordial",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Critical result notification documented through Primordial.'"
-    },
-    {
-      "claim": "Impression : 7 mm right upper lobe lung nodule",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Impression: 7 mm right upper lobe lung nodule.'"
-    },
-    {
-      "claim": "Recommend followup characterization with XXXX",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contient 'Recommend followup characterization with XXXX.'"
+      "evidence": "texte de l'Impression correspond exactement à la description fournie"
     }
   ],
-  "n_claims": 20,
-  "supported": 20,
+  "n_claims": 10,
+  "supported": 10,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

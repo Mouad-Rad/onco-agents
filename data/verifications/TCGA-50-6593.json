@@ -5,8 +5,8 @@
       "check": "stade",
       "expected": "IIIA",
       "found": [
-        "IIIA",
-        "III"
+        "III",
+        "IIIA"
       ],
       "ok": true
     },
@@ -34,127 +34,214 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "TP53",
+        "NF1"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        336
+      ],
+      "found": [],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient TCGA-50-6593 est une femme âgée de 49,7 ans",
+      "claim": "Patient ID : TCGA-50-6593",
       "verdict": "supported",
-      "evidence": "patient sex='female', age=49.7"
+      "evidence": "patient.id = 'TCGA-50-6593'"
     },
     {
-      "claim": "Le patient TCGA-50-6593 est une ancienne fumeuse",
+      "claim": "sexe féminin",
       "verdict": "supported",
-      "evidence": "patient smoking='former'"
+      "evidence": "patient.sex = 'female'"
     },
     {
-      "claim": "Le patient TCGA-50-6593 est décédée après 336 jours de suivi",
+      "claim": "âge 49,7 ans",
       "verdict": "supported",
-      "evidence": "days_to_death=336.0, vital_status='Dead'"
+      "evidence": "patient.age = 49.7"
     },
     {
-      "claim": "Le patient TCGA-50-6593 a un statut vital « Dead »",
+      "claim": "statut tabagique ancien",
       "verdict": "supported",
-      "evidence": "vital_status='Dead'"
+      "evidence": "patient.smoking = 'former'"
     },
     {
-      "claim": "Le patient TCGA-50-6593 a une réponse à la maladie « WT‑With Tumor »",
+      "claim": "statut vital décédé",
       "verdict": "supported",
-      "evidence": "disease_response='WT-With Tumor'"
+      "evidence": "patient.vital_status = 'Dead'"
     },
     {
-      "claim": "La tumeur est située dans le lobe supérieur du poumon droit",
+      "claim": "jours jusqu’au décès 336",
       "verdict": "supported",
-      "evidence": "diagnostic site='Upper lobe, lung', laterality='Right'"
+      "evidence": "patient.days_to_death = 336.0"
     },
     {
-      "claim": "La tumeur est classée comme adénocarcinome avec sous‑types mixtes",
+      "claim": "jours jusqu’au dernier suivi 336",
       "verdict": "supported",
-      "evidence": "diagnostic detail='Adenocarcinoma with mixed subtypes'"
+      "evidence": "patient.days_to_last_follow_up = 336.0"
     },
     {
-      "claim": "La tumeur a le code ICD‑10 C34.1",
+      "claim": "réponse à la maladie WT‑With Tumor",
       "verdict": "supported",
-      "evidence": "diagnostic icd10='C34.1'"
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "La tumeur est au stade IIIA (groupe de stade III)",
+      "claim": "année 2008",
       "verdict": "supported",
-      "evidence": "stage_group='III', stage='IIIA'"
+      "evidence": "patient.year = 2008"
     },
     {
-      "claim": "La tumeur est T1 N2 M0",
+      "claim": "Type de tumeur : adénocarcinome pulmonaire",
       "verdict": "supported",
-      "evidence": "t='T1', n='N2', m='M0'"
+      "evidence": "type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "La résection résiduelle est R0",
+      "claim": "Site du cancer : lobe supérieur du poumon, côté droit",
       "verdict": "supported",
-      "evidence": "residual='R0'"
+      "evidence": "diagnostic.site = 'Upper lobe, lung' and diagnostic.laterality = 'Right'"
     },
     {
-      "claim": "Mutation TP53, variante X225_splice, type splice_acceptor_variant",
+      "claim": "Stade clinique : groupe de stade III",
       "verdict": "supported",
-      "evidence": "mutations include TP53 X225_splice splice_acceptor_variant"
+      "evidence": "diagnostic.stage_group = 'III'"
     },
     {
-      "claim": "Mutation NF1, variante G2539Efs*9, type frameshift_variant",
+      "claim": "stade IIIA",
       "verdict": "supported",
-      "evidence": "mutations include NF1 G2539Efs*9 frameshift_variant"
+      "evidence": "diagnostic.stage = 'IIIA'"
     },
     {
-      "claim": "Mutation NF1, variante A1268Qfs*17, type frameshift_variant",
+      "claim": "T1",
       "verdict": "supported",
-      "evidence": "mutations include NF1 A1268Qfs*17 frameshift_variant"
+      "evidence": "diagnostic.t = 'T1'"
     },
     {
-      "claim": "Imagerie par tomodensitométrie (CT) réalisée en 3 séries, totalisant 252 images",
+      "claim": "N2",
       "verdict": "supported",
-      "evidence": "imagerie modalites=['CT'], series=3, images=252"
+      "evidence": "diagnostic.n = 'N2'"
     },
     {
-      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent cas",
+      "claim": "M0",
       "verdict": "supported",
-      "evidence": "NOTE: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient"
+      "evidence": "diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "résection résiduelle R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "adénocarcinome avec sous‑types mixtes",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Adenocarcinoma with mixed subtypes'"
+    },
+    {
+      "claim": "code ICD‑10 C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "identifiant ontologique NCIT:C3512",
+      "verdict": "supported",
+      "evidence": "diagnostic.onto_id = 'NCIT:C3512'"
+    },
+    {
+      "claim": "correspondance ontologique « projet »",
+      "verdict": "supported",
+      "evidence": "diagnostic.onto_match = 'projet'"
+    },
+    {
+      "claim": "Mutation : gène TP53, variante X225_splice, conséquence splice_acceptor_variant",
+      "verdict": "supported",
+      "evidence": "mutations includes {'gene':'TP53','variant':'X225_splice','consequence':'splice_acceptor_variant'}"
+    },
+    {
+      "claim": "Mutation : gène NF1, variante G2539Efs*9, conséquence frameshift_variant",
+      "verdict": "supported",
+      "evidence": "mutations includes {'gene':'NF1','variant':'G2539Efs*9','consequence':'frameshift_variant'}"
+    },
+    {
+      "claim": "Mutation : gène NF1, variante A1268Qfs*17, conséquence frameshift_variant",
+      "verdict": "supported",
+      "evidence": "mutations includes {'gene':'NF1','variant':'A1268Qfs*17','consequence':'frameshift_variant'}"
+    },
+    {
+      "claim": "Imagerie disponible : tomodensitométrie (CT), 3 séries, 252 images",
+      "verdict": "supported",
+      "evidence": "imagerie[0] = {'modalites':['CT'],'series':3,'images':252}"
+    },
+    {
+      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la patiente présentée",
+      "verdict": "supported",
+      "evidence": "Note indique que le compte rendu IU provient d’un autre patient"
     },
     {
       "claim": "Indication : 724.1 lung nodule",
       "verdict": "supported",
-      "evidence": "texte contains 'Indication: 724.1 lung nodule'"
+      "evidence": "rapports[0].texte contains 'Indication: 724.1 lung nodule'"
     },
     {
       "claim": "Impression : Calcified right basilar nodule compatible with granuloma / histoplasmoma",
       "verdict": "supported",
-      "evidence": "texte contains 'Impression: Calcified right basilar nodule compatible with granuloma / histoplasmoma'"
+      "evidence": "rapports[0].texte contains 'Calcified right basilar nodule compatible with granuloma / histoplasmoma'"
     },
     {
-      "claim": "A few calcified right hilar lymph XXXX",
+      "claim": "Impression : A few calcified right hilar lymph XXXX",
       "verdict": "supported",
-      "evidence": "texte contains 'A few calcified right hilar lymph XXXX'"
+      "evidence": "rapports[0].texte contains 'A few calcified right hilar lymph XXXX'"
     },
     {
-      "claim": "Lungs overall well expanded and clear",
+      "claim": "Impression : Lungs overall well expanded and clear",
       "verdict": "supported",
-      "evidence": "texte contains 'Lungs overall well expanded and clear'"
+      "evidence": "rapports[0].texte contains 'Lungs overall well expanded and clear'"
     },
     {
-      "claim": "Unremarkable mediastinal contour",
+      "claim": "Impression : Unremarkable mediastinal contour",
       "verdict": "supported",
-      "evidence": "texte contains 'Unremarkable mediastinal contour'"
+      "evidence": "rapports[0].texte contains 'Unremarkable mediastinal contour'"
     },
     {
-      "claim": "No acute cardiopulmonary abnormality identified",
+      "claim": "Impression : No acute cardiopulmonary abnormality identified",
       "verdict": "supported",
-      "evidence": "texte contains 'No acute cardiopulmonary abnormality identified'"
+      "evidence": "rapports[0].texte contains 'No acute cardiopulmonary abnormality identified'"
     },
     {
-      "claim": "Le rapport mentionne une calcinosis au niveau du poumon basal droit, un nodule au même endroit, une calcinosis des ganglions hilarien droits multiples, et un granulome au poumon basal droit",
+      "claim": "Trouvaille : Calcinosis, localisation : poumon, base, droite, côté droit",
       "verdict": "supported",
-      "evidence": "trouvailles list includes those findings"
+      "evidence": "trouvailles includes {'finding':'Calcinosis','location':'lung, base, right','side':'right'}"
+    },
+    {
+      "claim": "Trouvaille : Nodule, localisation : poumon, base, droite, côté droit",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Nodule','location':'lung, base, right','side':'right'}"
+    },
+    {
+      "claim": "Trouvaille : Calcinosis, localisation : poumon, hile, ganglions lymphatiques, droite, multiples, côté droit",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Calcinosis','location':'lung, hilum, lymph nodes, right, multiple','side':'right'}"
+    },
+    {
+      "claim": "Trouvaille : Granuloma, localisation : poumon, base, droite, côté droit",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Granuloma','location':'lung, base, right','side':'right'}"
     }
   ],
-  "n_claims": 23,
-  "supported": 23,
+  "n_claims": 36,
+  "supported": 36,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

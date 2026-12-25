@@ -5,6 +5,8 @@
       "check": "stade",
       "expected": "I",
       "found": [
+        "I",
+        "I",
         "I"
       ],
       "ok": true
@@ -33,107 +35,146 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "EGFR",
+        "TP53"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        22
+      ],
+      "found": [
+        22
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient est une femme de 84 ans, jamais fumeuse, décédée, avec un statut vital indiqué comme « Dead »",
+      "claim": "Le patient est une femme de 84 ans, jamais fumeuse, décédée 22 jours après le dernier suivi, avec un statut vital indiqué comme « Dead ».",
       "verdict": "supported",
-      "evidence": "patient.sex='female', patient.age=84, patient.smoking='never', patient.vital_status='Dead'"
+      "evidence": "patient: sex female, age 84.0, smoking never, vital_status Dead, days_to_death 22.0"
     },
     {
-      "claim": "Le suivi le plus récent a été réalisé à 22 jours du décès, le délai entre le dernier suivi et le décès étant de 22 jours",
+      "claim": "Le diagnostic est un adénocarcinome non spécifié (NOS) du lobe supérieur droit du poumon, classé stade I (T1 N0 M0) avec résection R0.",
       "verdict": "supported",
-      "evidence": "patient.days_to_last_follow_up=22.0, patient.days_to_death=22.0"
+      "evidence": "diagnostic: detail Adenocarcinoma, NOS; laterality Right; stage I; t T1; n N0; m M0; residual R0"
     },
     {
-      "claim": "Le diagnostic est un adénocarcinome non spécifié du lobe supérieur du poumon droit, stade I (T1 N0 M0), avec résection R0",
+      "claim": "Le code ICD‑10 est C34.1.",
       "verdict": "supported",
-      "evidence": "diagnostic.detail='Adenocarcinoma, NOS', diagnostic.site='Upper lobe, lung', diagnostic.laterality='Right', diagnostic.stage_group='I', diagnostic.t='T1', diagnostic.n='N0', diagnostic.m='M0', diagnostic.residual='R0'"
+      "evidence": "diagnostic.icd10 = C34.1"
     },
     {
-      "claim": "Le code ICD‑10 est C34.1",
+      "claim": "L’identifiant ontologique est NCIT:C3512.",
       "verdict": "supported",
-      "evidence": "diagnostic.icd10='C34.1'"
+      "evidence": "diagnostic.onto_id = NCIT:C3512"
     },
     {
-      "claim": "Le type histologique est « Lung adenocarcinoma »",
+      "claim": "Le groupe de stade est I.",
       "verdict": "supported",
-      "evidence": "type='Lung adenocarcinoma'"
+      "evidence": "diagnostic.stage_group = I"
     },
     {
-      "claim": "Le statut de réponse à la maladie est indiqué comme « Unknown »",
+      "claim": "Le stade clinique est I.",
       "verdict": "supported",
-      "evidence": "patient.disease_response='Unknown'"
+      "evidence": "diagnostic.stage = I"
     },
     {
-      "claim": "Une mutation missense_variant du gène TP53, variante R337C, a été détectée",
+      "claim": "Le type histologique est « Lung adenocarcinoma ».",
       "verdict": "supported",
-      "evidence": "mutations includes {gene:'TP53', variant:'R337C', consequence:'missense_variant'}"
+      "evidence": "type = Lung adenocarcinoma"
     },
     {
-      "claim": "Une insertion in‑frame du gène EGFR, variante H773du, a été détectée",
+      "claim": "Le statut de réponse à la maladie est indiqué comme « Unknown ».",
       "verdict": "supported",
-      "evidence": "mutations includes {gene:'EGFR', variant:'H773du', consequence:'inframe_insertion'}"
+      "evidence": "patient.disease_response = Unknown"
     },
     {
-      "claim": "Des acquisitions d’imagerie par tomodensitométrie (CT) sont disponibles, comprenant trois séries distinctes",
+      "claim": "Une mutation missense du gène TP53, variante R337C, a été détectée.",
       "verdict": "supported",
-      "evidence": "imagerie list contains three entries, each modalites=['CT']"
+      "evidence": "mutations includes TP53 R337C missense_variant"
     },
     {
-      "claim": "La première série comporte 128 images",
+      "claim": "Une insertion in‑frame du gène EGFR, variante H773du, a été détectée.",
       "verdict": "supported",
-      "evidence": "imagerie[0].images=128"
+      "evidence": "mutations includes EGFR H773du inframe_insertion"
     },
     {
-      "claim": "La deuxième série comporte 195 images",
+      "claim": "Des acquisitions d’imagerie par tomodensitométrie (CT) sont disponibles, comprenant trois séries distinctes.",
       "verdict": "supported",
-      "evidence": "imagerie[1].images=195"
+      "evidence": "imagerie list contains three entries, each modalites ['CT']"
     },
     {
-      "claim": "La troisième série, identique à la deuxième, comporte également 195 images",
+      "claim": "La première acquisition comprend 3 séries contenant un total de 128 images.",
       "verdict": "supported",
-      "evidence": "imagerie[2].images=195"
+      "evidence": "first imagerie entry: series 3, images 128"
     },
     {
-      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "claim": "La deuxième acquisition comprend 11 séries contenant 195 images.",
       "verdict": "supported",
-      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+      "evidence": "second imagerie entry: series 11, images 195"
     },
     {
-      "claim": "Indication : XXXX‑year‑old female XXXX.",
+      "claim": "La troisième acquisition, également de 11 séries, contient 195 images.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Indication: XXXX-year-old female XXXX.'"
+      "evidence": "third imagerie entry: series 11, images 195"
     },
     {
-      "claim": "Findings : Cardiomediastinal silhouettes are within normal limits.",
+      "claim": "Le compte rendu radiologique suivant provient d’un autre patient et ne décrit pas la tumeur du présent dossier.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Cardiomediastinal silhouettes are within normal limits.'"
+      "evidence": "note indique que le rapport IU provient d'un AUTRE patient"
     },
     {
-      "claim": "There are 2 right upper lobe lung nodules, the largest measuring approximately 12 mm.",
+      "claim": "Examen : PA and lateral chest x-XXXX.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'There are 2 right upper lobe lung nodules, the largest measuring approximately 12 mm.'"
+      "evidence": "rapport.examen = 'PA and lateral chest x-XXXX '"
     },
     {
-      "claim": "Lungs are without focal consolidation, pneumothorax, or pleural effusion.",
+      "claim": "Indication : XXXX-year-old female XXXX.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Lungs are without focal consolidation, pneumothorax, or pleural effusion.'"
+      "evidence": "rapport.texte contains 'Indication: XXXX-year-old female XXXX.'"
     },
     {
-      "claim": "Bony thorax is unremarkable.",
+      "claim": "Les silhouettes cardiomédiastinales sont dans les limites normales.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Bony thorax is unremarkable.'"
+      "evidence": "rapport.texte: 'Cardiomediastinal silhouettes are within normal limits.'"
     },
     {
-      "claim": "Impression : Right upper lobe lung nodules. Recommend XXXX.",
+      "claim": "Deux nodules pulmonaires du lobe supérieur droit sont observés, le plus grand mesurant approximativement 12 mm.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Impression: Right upper lobe lung nodules. Recommend XXXX.'"
+      "evidence": "rapport.texte: 'There are 2 right upper lobe lung nodules, the largest measuring approximately 12 mm.'"
+    },
+    {
+      "claim": "Les poumons sont sans consolidation focale, pneumothorax ou épanchement pleural.",
+      "verdict": "supported",
+      "evidence": "rapport.texte: 'Lungs are without focal consolidation, pneumothorax, or pleural effusion.'"
+    },
+    {
+      "claim": "Le thorax osseux est sans anomalie remarquable.",
+      "verdict": "supported",
+      "evidence": "rapport.texte: 'Bony thorax is unremarkable.'"
+    },
+    {
+      "claim": "Impression : Nodules pulmonaires du lobe supérieur droit. Recommandation : XXXX.",
+      "verdict": "supported",
+      "evidence": "rapport.texte: 'Impression: Right upper lobe lung nodules. Recommend XXXX.'"
     }
   ],
-  "n_claims": 19,
-  "supported": 19,
+  "n_claims": 22,
+  "supported": 22,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

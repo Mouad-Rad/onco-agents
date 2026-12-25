@@ -34,127 +34,187 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "BRAF",
+        "PIK3CA"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        624
+      ],
+      "found": [
+        624,
+        624
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient est une femme âgée de 72,7 ans",
-      "verdict": "supported",
-      "evidence": "patient.sex = 'female' et patient.age = 72.7"
-    },
-    {
-      "claim": "Le patient est identifié sous le code TCGA‑50‑5044",
+      "claim": "Identifiant du patient : TCGA-50-5044.",
       "verdict": "supported",
       "evidence": "patient.id = 'TCGA-50-5044'"
     },
     {
-      "claim": "Le patient est décédé après 624 jours de suivi",
+      "claim": "Âge : 72,7 ans.",
       "verdict": "supported",
-      "evidence": "patient.days_to_death = 624.0 et patient.vital_status = 'Dead'"
+      "evidence": "patient.age = 72.7"
     },
     {
-      "claim": "Le statut vital est « Dead »",
+      "claim": "Sexe : féminin.",
+      "verdict": "supported",
+      "evidence": "patient.sex = 'female'"
+    },
+    {
+      "claim": "Statut vital : décédé.",
       "verdict": "supported",
       "evidence": "patient.vital_status = 'Dead'"
     },
     {
-      "claim": "Le tabagisme est indiqué comme inconnu",
+      "claim": "Jours jusqu’au décès : 624 jours.",
+      "verdict": "supported",
+      "evidence": "patient.days_to_death = 624.0"
+    },
+    {
+      "claim": "Jours jusqu’au dernier suivi : 624 jours.",
+      "verdict": "supported",
+      "evidence": "patient.days_to_last_follow_up = 624.0"
+    },
+    {
+      "claim": "Année de référence : 2002.",
+      "verdict": "supported",
+      "evidence": "patient.year = 2002"
+    },
+    {
+      "claim": "Statut tabagique : non renseigne.",
       "verdict": "supported",
       "evidence": "patient.smoking = 'unknown'"
     },
     {
-      "claim": "Le diagnostic est un adénocarcinome pulmonaire, non spécifié (NOS)",
-      "verdict": "supported",
-      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS'"
-    },
-    {
-      "claim": "Le cancer est situé dans le lobe inférieur du poumon droit",
-      "verdict": "supported",
-      "evidence": "diagnostic.site = 'Lower lobe, lung' et diagnostic.laterality = 'Right'"
-    },
-    {
-      "claim": "Le stade est IIIB (T4 N1 M0) selon le groupe de stade III",
-      "verdict": "supported",
-      "evidence": "diagnostic.stage = 'IIIB', diagnostic.t = 'T4', diagnostic.n = 'N1', diagnostic.m = 'M0', diagnostic.stage_group = 'III'"
-    },
-    {
-      "claim": "Le code ICD‑10 est C34.3",
-      "verdict": "supported",
-      "evidence": "diagnostic.icd10 = 'C34.3'"
-    },
-    {
-      "claim": "La réponse à la maladie est « WT‑With Tumor »",
+      "claim": "Réponse de la maladie : WT‑With Tumor.",
       "verdict": "supported",
       "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "Une mutation missense du gène PIK3CA, variante E542K, a été détectée",
+      "claim": "Type de tumeur : cancer du poumon à adénocarcinome.",
       "verdict": "supported",
-      "evidence": "mutations contient {'gene': 'PIK3CA', 'variant': 'E542K', 'consequence': 'missense_variant'}"
+      "evidence": "type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "Une mutation missense du gène BRAF, variante D634H, a été détectée",
+      "claim": "Site tumoral : lobe inférieur du poumon.",
       "verdict": "supported",
-      "evidence": "mutations contient {'gene': 'BRAF', 'variant': 'D634H', 'consequence': 'missense_variant'}"
+      "evidence": "diagnostic.site = 'Lower lobe, lung'"
     },
     {
-      "claim": "L’imagerie disponible comprend une série de tomodensitométrie (CT) contenant 43 images",
+      "claim": "Latéralité : droite.",
       "verdict": "supported",
-      "evidence": "imagerie[0] = {'modalites': ['CT'], 'series': 1, 'images': 43}"
+      "evidence": "diagnostic.laterality = 'Right'"
     },
     {
-      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "claim": "Classification histologique : Adenocarcinoma, NOS.",
       "verdict": "supported",
-      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS'"
     },
     {
-      "claim": "Indication : XXXX‑year‑old female with achalasia post myotomy in XXXX. Upper XXXX with retained contrast. Known right lung mass.",
+      "claim": "Stade clinique : IIIB (groupe III), T4 N1 M0.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contient exactement cette phrase avec les masques XXXX"
+      "evidence": "diagnostic.stage = 'IIIB', diagnostic.stage_group = 'III', diagnostic.t = 'T4', diagnostic.n = 'N1', diagnostic.m = 'M0'"
     },
     {
-      "claim": "Findings : There is a moderate amount of retained contrast within the distal esophagus.",
+      "claim": "Code ICD‑10 : C34.3.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'There is a moderate amount of retained contrast within the distal esophagus.'"
+      "evidence": "diagnostic.icd10 = 'C34.3'"
     },
     {
-      "claim": "Findings : There is no evidence of aspiration.",
+      "claim": "Identifiant d’ontologie : NCIT:C3512.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'There is no evidence of aspiration.'"
+      "evidence": "diagnostic.onto_id = 'NCIT:C3512'"
     },
     {
-      "claim": "Findings : A 3.0 cm nodule is present within the right hilum.",
+      "claim": "Mutation du gène PIK3CA, variante E542K, conséquence missense_variant.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'A 3.0 cm nodule is present within the right hilum.'"
+      "evidence": "mutations includes {'gene':'PIK3CA','variant':'E542K','consequence':'missense_variant'}"
     },
     {
-      "claim": "Findings : No moderate to large pleural effusion or pneumothorax is identified.",
+      "claim": "Mutation du gène BRAF, variante D634H, conséquence missense_variant.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'No moderate to large pleural effusion or pneumothorax is identified.'"
+      "evidence": "mutations includes {'gene':'BRAF','variant':'D634H','consequence':'missense_variant'}"
     },
     {
-      "claim": "Findings : The cardiomediastinal silhouette is within normal limits.",
+      "claim": "Imagerie disponible : tomodensitométrie (CT) avec 1 série contenant 43 images.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'The cardiomediastinal silhouette is within normal limits.'"
+      "evidence": "imagerie[0] = {'modalites':['CT'],'series':1,'images':43}"
     },
     {
-      "claim": "Findings : The pulmonary vasculature is normal.",
+      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas le présent cas.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'The pulmonary vasculature is normal.'"
+      "evidence": "Note indique que le compte rendu IU provient d'un AUTRE patient"
     },
     {
-      "claim": "Impression : 1. Retained contrast in the distal esophagus.",
+      "claim": "Examen : CHEST FRONTAL AND LATERAL VIEWS dated XXXX at XXXX.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'Impression: 1. Retained contrast in the distal esophagus.'"
+      "evidence": "rapports[0].examen = 'CHEST FRONTAL AND LATERAL VIEWS dated XXXX at XXXX.'"
     },
     {
-      "claim": "Impression : 2. Unchanged right hilar mass.",
+      "claim": "Indication : XXXX‑year‑old female with achalasia post myotomy in XXXX.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte inclut 'Impression: 2. Unchanged right hilar mass.'"
+      "evidence": "rapports[0].texte contient 'Indication: XXXX-year-old female with achalasia post myotomy in XXXX.'"
+    },
+    {
+      "claim": "Findings : présence d’une quantité modérée de produit de contraste retenu dans l’œsophage distal.",
+      "verdict": "supported",
+      "evidence": "texte mentionne 'moderate amount of retained contrast within the distal esophagus'"
+    },
+    {
+      "claim": "Findings : aucun signe d’aspiration.",
+      "verdict": "supported",
+      "evidence": "texte mentionne 'There is no evidence of aspiration.'"
+    },
+    {
+      "claim": "Findings : nodule de 3,0 cm situé dans le hile droit du poumon.",
+      "verdict": "supported",
+      "evidence": "texte mentionne 'A 3.0 cm nodule is present within the right hilum.'"
+    },
+    {
+      "claim": "Findings : pas d’épanchement pleural modéré à important ni de pneumothorax.",
+      "verdict": "supported",
+      "evidence": "texte mentionne 'No moderate to large pleural effusion or pneumothorax is identified.'"
+    },
+    {
+      "claim": "Findings : silhouette cardiomédiastinale dans les limites normales.",
+      "verdict": "supported",
+      "evidence": "texte mentionne 'The cardiomediastinal silhouette is within normal limits.'"
+    },
+    {
+      "claim": "Findings : vasculature pulmonaire normale.",
+      "verdict": "supported",
+      "evidence": "texte mentionne 'The pulmonary vasculature is normal.'"
+    },
+    {
+      "claim": "Impression : contraste retenu dans l’œsophage distal.",
+      "verdict": "supported",
+      "evidence": "texte impression contient 'Retained contrast in the distal esophagus.'"
+    },
+    {
+      "claim": "Impression : masse hilar droite inchangée.",
+      "verdict": "supported",
+      "evidence": "texte impression contient 'Unchanged right hilar mass.'"
     }
   ],
-  "n_claims": 23,
-  "supported": 23,
+  "n_claims": 30,
+  "supported": 30,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

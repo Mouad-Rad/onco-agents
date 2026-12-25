@@ -5,7 +5,8 @@
       "check": "stade",
       "expected": "IA",
       "found": [
-        "IA"
+        "IA",
+        "I"
       ],
       "ok": true
     },
@@ -32,142 +33,206 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "RB1",
+        "MET"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "alive",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        1079
+      ],
+      "found": [
+        1079
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient is a woman aged 77,1 ans",
+      "claim": "Patient sex female",
       "verdict": "supported",
-      "evidence": "sex: female, age: 77.1"
+      "evidence": "patient.sex = 'female'"
     },
     {
-      "claim": "Patient is a non fumeuse",
+      "claim": "Patient age 77,1 ans",
       "verdict": "supported",
-      "evidence": "smoking: never"
+      "evidence": "patient.age = 77.1"
     },
     {
-      "claim": "Patient vital status is \"Alive\"",
+      "claim": "Patient non fumeur",
       "verdict": "supported",
-      "evidence": "vital_status: Alive"
+      "evidence": "patient.smoking = 'never'"
     },
     {
-      "claim": "Patient disease response is \"TF‑Tumor Free\" at 1079,0 jours du dernier suivi",
+      "claim": "Patient statut vital vivant",
       "verdict": "supported",
-      "evidence": "disease_response: TF-Tumor Free, days_to_last_follow_up: 1079.0"
+      "evidence": "patient.vital_status = 'Alive'"
     },
     {
-      "claim": "Cancer is classified as adénocarcinome non spécifié (NOS) du lobe supérieur du poumon gauche",
+      "claim": "Follow‑up duration 1079,0 jours",
       "verdict": "supported",
-      "evidence": "detail: Adenocarcinoma, NOS; site: Upper lobe, lung; laterality: Left"
+      "evidence": "patient.days_to_last_follow_up = 1079.0"
     },
     {
-      "claim": "Cancer stage is IA (T1a N0 M X)",
+      "claim": "Disease response TF‑Tumor Free",
       "verdict": "supported",
-      "evidence": "stage: IA, t: T1a, n: N0, m: MX"
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
     },
     {
-      "claim": "Resection is R0",
+      "claim": "Year 2012",
       "verdict": "supported",
-      "evidence": "residual: R0"
+      "evidence": "patient.year = 2012"
     },
     {
-      "claim": "Associated ICD‑10 code is C34.1",
+      "claim": "Identifier TCGA‑J2‑A4AE",
       "verdict": "supported",
-      "evidence": "icd10: C34.1"
+      "evidence": "patient.id = 'TCGA-J2-A4AE'"
     },
     {
-      "claim": "Mutation RB1 variant M148Vfs*8 type frameshift_variant",
+      "claim": "Tumor type adénocarcinome pulmonaire (Lung adenocarcinoma)",
       "verdict": "supported",
-      "evidence": "mutations include RB1 M148Vfs*8 frameshift_variant"
+      "evidence": "type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "Mutation RB1 variant E237Dfs*27 type frameshift_variant",
+      "claim": "Tumor location lobe supérieur du poumon gauche",
       "verdict": "supported",
-      "evidence": "mutations include RB1 E237Dfs*27 frameshift_variant"
+      "evidence": "diagnostic.site = 'Upper lobe, lung' and diagnostic.laterality = 'Left'"
     },
     {
-      "claim": "Mutation MET variant n/a type frameshift_variant",
+      "claim": "Stage IA (groupe de stade I)",
       "verdict": "supported",
-      "evidence": "mutations include MET n/a frameshift_variant"
+      "evidence": "diagnostic.stage = 'IA' and diagnostic.stage_group = 'I'"
     },
     {
-      "claim": "Imaging includes tomodensitométrie (CT) series",
+      "claim": "T1a N0 MX",
       "verdict": "supported",
-      "evidence": "imagerie modalites contain CT"
+      "evidence": "diagnostic.t = 'T1a', diagnostic.n = 'N0', diagnostic.m = 'MX'"
     },
     {
-      "claim": "Imaging includes tomographie par émission de positons (PT) series",
+      "claim": "Resection residual R0",
       "verdict": "supported",
-      "evidence": "imagerie modalites contain PT"
+      "evidence": "diagnostic.residual = 'R0'"
     },
     {
-      "claim": "Number of imaging series is 3",
+      "claim": "Histology Adenocarcinoma, NOS",
       "verdict": "supported",
-      "evidence": "imagerie series: 3"
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS'"
     },
     {
-      "claim": "Number of imaging images is 535",
+      "claim": "ICD‑10 code C34.1",
       "verdict": "supported",
-      "evidence": "imagerie images: 535"
+      "evidence": "diagnostic.icd10 = 'C34.1'"
     },
     {
-      "claim": "The report does not describe this patient",
+      "claim": "NCIT ontology C3512",
       "verdict": "supported",
-      "evidence": "IU report attached but noted as from another patient"
+      "evidence": "diagnostic.onto_id = 'NCIT:C3512'"
     },
     {
-      "claim": "Indication: Chest pain",
+      "claim": "Mutation du gène RB1 variante M148Vfs*8 type de conséquence frameshift_variant",
       "verdict": "supported",
-      "evidence": "IU texte contains \"Indication: Chest pain\""
+      "evidence": "mutations includes {'gene':'RB1','variant':'M148Vfs*8','consequence':'frameshift_variant'}"
     },
     {
-      "claim": "Impression: Heart size is normal",
+      "claim": "Mutation du gène RB1 variante E237Dfs*27 type de conséquence frameshift_variant",
       "verdict": "supported",
-      "evidence": "IU texte contains \"Heart size is normal\""
+      "evidence": "mutations includes {'gene':'RB1','variant':'E237Dfs*27','consequence':'frameshift_variant'}"
     },
     {
-      "claim": "Impression: Mildly tortuous aorta, otherwise mediastinal silhouette and pulmonary vascularity are within normal limits",
+      "claim": "Mutation du gène MET variante n/a type de conséquence frameshift_variant",
       "verdict": "supported",
-      "evidence": "IU texte contains that sentence"
+      "evidence": "mutations includes {'gene':'MET','variant':'n/a','consequence':'frameshift_variant'}"
     },
     {
-      "claim": "Impression: No focal airspace consolidation of pneumonia, pleural effusion or pneumothorax",
+      "claim": "Imagerie réalisée avec modalité CT",
       "verdict": "supported",
-      "evidence": "IU texte contains that sentence"
+      "evidence": "imagerie.modalites contains 'CT'"
     },
     {
-      "claim": "Impression: Couple of XXXX nodules in the left base are XXXX calcified sequela of old granulomatous disease",
+      "claim": "Imagerie réalisée avec modalité PT",
       "verdict": "supported",
-      "evidence": "IU texte contains that exact phrase with XXXX placeholders"
+      "evidence": "imagerie.modalites contains 'PT'"
     },
     {
-      "claim": "Impression: No pleural effusion or pneumothorax",
+      "claim": "Imagerie comporte 3 séries",
       "verdict": "supported",
-      "evidence": "IU texte contains \"No pleural effusion or pneumothorax\""
+      "evidence": "imagerie.series = 3"
     },
     {
-      "claim": "Finding: Nodule, localisation lung, base, left",
+      "claim": "Imagerie comporte 535 images",
       "verdict": "supported",
-      "evidence": "IU trouvailles include Nodule location \"lung, base, left\""
+      "evidence": "imagerie.images = 535"
     },
     {
-      "claim": "Finding: Granulomatous Disease",
+      "claim": "Compte rendu radiologique ID IU‑1371 provient d’un autre patient et ne décrit pas ce patient",
       "verdict": "supported",
-      "evidence": "IU trouvailles include Granulomatous Disease"
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
     },
     {
-      "claim": "Finding: Calcified Granuloma, localisation lung, base, left",
+      "claim": "Indication : Chest pain",
       "verdict": "supported",
-      "evidence": "IU trouvailles include Calcified Granuloma location \"lung, base, left\""
+      "evidence": "rapports[0].texte contains 'Indication: Chest pain'"
     },
     {
-      "claim": "Finding: Aorta, description tortuous, mild",
+      "claim": "Impression : Heart size is normal",
       "verdict": "supported",
-      "evidence": "IU trouvailles include Aorta description \"tortuous, mild\""
+      "evidence": "rapports[0].texte contains 'Heart size is normal'"
+    },
+    {
+      "claim": "Impression : Mildly tortuous aorta, otherwise mediastinal silhouette and pulmonary vascularity are within normal limits",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains that exact phrase"
+    },
+    {
+      "claim": "Impression : No focal airspace consolidation of pneumonia, pleural effusion or pneumothorax",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains that exact phrase"
+    },
+    {
+      "claim": "Impression : Couple of XXXX nodules in the left base are XXXX calcified sequela of old granulomatous disease",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains the exact placeholder sentence"
+    },
+    {
+      "claim": "Impression : No pleural effusion or pneumothorax",
+      "verdict": "supported",
+      "evidence": "rapports[0].texte contains that exact phrase"
+    },
+    {
+      "claim": "Finding : Nodule, localisation lung, base, left, côté left",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Nodule','location':'lung, base, left','side':'left'}"
+    },
+    {
+      "claim": "Finding : Granulomatous Disease",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Granulomatous Disease'}"
+    },
+    {
+      "claim": "Finding : Calcified Granuloma, localisation lung, base, left, côté left",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Calcified Granuloma','location':'lung, base, left','side':'left'}"
+    },
+    {
+      "claim": "Finding : Aorta, description tortuous, mild",
+      "verdict": "supported",
+      "evidence": "trouvailles includes {'finding':'Aorta','location':'tortuous, mild'}"
     }
   ],
-  "n_claims": 26,
-  "supported": 26,
+  "n_claims": 34,
+  "supported": 34,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

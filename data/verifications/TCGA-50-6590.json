@@ -34,152 +34,147 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "TP53",
+        "PIK3CA"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        1288
+      ],
+      "found": [
+        1288,
+        1288
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient code TCGA‑50‑6590 is a woman",
+      "claim": "Le patient identifié sous le code TCGA‑50‑6590 est une femme âgée de 72,4 ans",
       "verdict": "supported",
-      "evidence": "patient.sex = 'female'"
+      "evidence": "patient.id = TCGA-50-6590, sex = female, age = 72.4"
     },
     {
-      "claim": "Patient age is 72.4 years",
+      "claim": "Son statut tabagique est « former »",
       "verdict": "supported",
-      "evidence": "patient.age = 72.4"
+      "evidence": "patient.smoking = former"
     },
     {
-      "claim": "Patient is a former smoker",
+      "claim": "Le statut vital est « Dead » avec un délai de décès de 1288 jours",
       "verdict": "supported",
-      "evidence": "patient.smoking = 'former'"
+      "evidence": "patient.vital_status = Dead, days_to_death = 1288.0"
     },
     {
-      "claim": "Patient is deceased",
-      "verdict": "supported",
-      "evidence": "patient.vital_status = 'Dead'"
-    },
-    {
-      "claim": "Death interval is 1288 days",
-      "verdict": "supported",
-      "evidence": "patient.days_to_death = 1288.0"
-    },
-    {
-      "claim": "Follow‑up time is 1288 days",
+      "claim": "Le délai de suivi le plus récent est également de 1288 jours",
       "verdict": "supported",
       "evidence": "patient.days_to_last_follow_up = 1288.0"
     },
     {
-      "claim": "Vital status is Dead",
+      "claim": "La réponse à la maladie est notée « TF‑Tumor Free »",
       "verdict": "supported",
-      "evidence": "patient.vital_status = 'Dead'"
+      "evidence": "patient.disease_response = TF-Tumor Free"
     },
     {
-      "claim": "Disease response is TF‑Tumor Free",
+      "claim": "L’année de référence du dossier est 2005",
       "verdict": "supported",
-      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+      "evidence": "patient.year = 2005"
     },
     {
-      "claim": "Diagnosis is adenocarcinoma of lung, not otherwise specified (Adenocarcinoma, NOS)",
+      "claim": "Le diagnostic porte sur un adénocarcinome pulmonaire, non spécifié (NOS), situé dans le lobe supérieur du poumon droit",
       "verdict": "supported",
-      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS'"
+      "evidence": "diagnostic.detail = Adenocarcinoma, NOS; site = Upper lobe, lung; laterality = Right"
     },
     {
-      "claim": "Tumor location is right upper lobe",
+      "claim": "Le stade clinique est IB, correspondant au groupe de stade I, avec les critères T2 N0 M0",
       "verdict": "supported",
-      "evidence": "diagnostic.site = 'Upper lobe, lung' and diagnostic.laterality = 'Right'"
+      "evidence": "diagnostic.stage = IB, stage_group = I, t = T2, n = N0, m = M0"
     },
     {
-      "claim": "Stage is IB (stage group I)",
+      "claim": "Le code ICD‑10 associé est C34.1 et l’identifiant ontologique NCIT:C3512",
       "verdict": "supported",
-      "evidence": "diagnostic.stage = 'IB' and diagnostic.stage_group = 'I'"
+      "evidence": "diagnostic.icd10 = C34.1, diagnostic.onto_id = NCIT:C3512"
     },
     {
-      "claim": "TNM classification is T2 N0 M0",
+      "claim": "Une mutation du gène TP53, variante X187_splice, de type splice_donor_variant, est détectée",
       "verdict": "supported",
-      "evidence": "diagnostic.t = 'T2', diagnostic.n = 'N0', diagnostic.m = 'M0'"
+      "evidence": "mutations includes {gene: TP53, variant: X187_splice, consequence: splice_donor_variant}"
     },
     {
-      "claim": "ICD‑10 code is C34.1",
+      "claim": "Une mutation du gène PIK3CA, variante T342S, de type missense_variant, est détectée",
       "verdict": "supported",
-      "evidence": "diagnostic.icd10 = 'C34.1'"
+      "evidence": "mutations includes {gene: PIK3CA, variant: T342S, consequence: missense_variant}"
     },
     {
-      "claim": "A splice_donor_variant mutation in TP53 (variant X187_splice) was detected",
+      "claim": "L’imagerie comprend des séries de tomodensitométrie (CT) et de tomographie par émission de positons (PT), au nombre de 5 séries et 1047 images",
       "verdict": "supported",
-      "evidence": "mutations includes {'gene':'TP53','variant':'X187_splice','consequence':'splice_donor_variant'}"
+      "evidence": "imagerie.modalites = [CT, PT], series = 5, images = 1047"
     },
     {
-      "claim": "A missense_variant mutation in PIK3CA (variant T342S) was detected",
+      "claim": "Le compte rendu radiologique suivant provient d’un autre patient et ne décrit pas la patiente présentée",
       "verdict": "supported",
-      "evidence": "mutations includes {'gene':'PIK3CA','variant':'T342S','consequence':'missense_variant'}"
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
     },
     {
-      "claim": "Imaging includes CT and PT series",
+      "claim": "Examen : PA and lateral views.",
       "verdict": "supported",
-      "evidence": "imagerie.modalites = ['CT','PT']"
+      "evidence": "rapports[0].examen = \" PA and lateral views. \""
     },
     {
-      "claim": "Number of imaging series is 5",
+      "claim": "Indication : [mot masque]-year-old male. [mot masque].",
       "verdict": "supported",
-      "evidence": "imagerie.series = 5"
+      "evidence": "rapports[0].texte contient \"Indication: XXXX-year-old male. XXXX.\""
     },
     {
-      "claim": "Total number of imaging images is 1047",
+      "claim": "Findings : The cardiomediastinal silhouette is normal in size and contour.",
       "verdict": "supported",
-      "evidence": "imagerie.images = 1047"
+      "evidence": "rapports[0].texte contient \"The cardiomediastinal silhouette is normal in size and contour.\""
     },
     {
-      "claim": "The associated report is from another patient and does not describe the tumor of the present case",
+      "claim": "Findings : Masslike opacification of right apex.",
       "verdict": "supported",
-      "evidence": "Note: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient"
+      "evidence": "rapports[0].texte contient \"Masslike opacification of right apex.\""
     },
     {
-      "claim": "Examination: PA and lateral views",
+      "claim": "Findings : No pneumothorax or large pleural effusion.",
       "verdict": "supported",
-      "evidence": "rapports[0].examen = ' PA and lateral views. '"
+      "evidence": "rapports[0].texte contient \"No pneumothorax or large pleural effusion.\""
     },
     {
-      "claim": "Indication: XXXX‑year‑old male. XXXX",
+      "claim": "Findings : [mot masque] are grossly normal.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Indication: XXXX-year-old male. XXXX'"
+      "evidence": "rapports[0].texte contient \"XXXX are grossly normal.\""
     },
     {
-      "claim": "Finding: The cardiomediastinal silhouette is normal in size and contour",
+      "claim": "Impression : Worsening masslike opacification of right apex, suggesting worsening malignancy or malignancy with postobstructive pneumonia.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'The cardiomediastinal silhouette is normal in size and contour'"
+      "evidence": "rapports[0].texte contient l'impression correspondante"
     },
     {
-      "claim": "Finding: Masslike opacification of right apex",
+      "claim": "Trouvailles : Mass located in lung, apex, right (right side).",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Masslike opacification of right apex'"
+      "evidence": "rapports[0].trouvailles inclut {finding: Mass, location: lung, apex, right, side: right}"
     },
     {
-      "claim": "Finding: No pneumothorax or large pleural effusion",
+      "claim": "Trouvailles : Opacity located in lung, apex, right (right side).",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'No pneumothorax or large pleural effusion'"
-    },
-    {
-      "claim": "Finding: XXXX are grossly normal",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'XXXX are grossly normal'"
-    },
-    {
-      "claim": "Impression: Worsening masslike opacification of right apex, suggesting worsening malignancy or malignancy with postobstructive pneumonia",
-      "verdict": "supported",
-      "evidence": "rapports[0].texte contains the same impression sentence"
-    },
-    {
-      "claim": "Reported findings include a \"Mass\" located in the lung, apex, right",
-      "verdict": "supported",
-      "evidence": "rapports[0].trouvailles includes {'finding':'Mass','location':'lung, apex, right','side':'right'}"
-    },
-    {
-      "claim": "Reported findings include an \"Opacity\" at the same location and side",
-      "verdict": "supported",
-      "evidence": "rapports[0].trouvailles includes {'finding':'Opacity','location':'lung, apex, right','side':'right'}"
+      "evidence": "rapports[0].trouvailles inclut {finding: Opacity, location: lung, apex, right, side: right}"
     }
   ],
-  "n_claims": 28,
-  "supported": 28,
+  "n_claims": 22,
+  "supported": 22,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

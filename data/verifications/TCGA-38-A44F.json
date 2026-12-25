@@ -5,8 +5,8 @@
       "check": "stade",
       "expected": "IB",
       "found": [
-        "IB",
-        "I"
+        "I",
+        "IB"
       ],
       "ok": true
     },
@@ -34,83 +34,174 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "alive",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        133
+      ],
+      "found": [
+        133
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient de sexe masculin, âgé de 80,9 ans, ancien fumeur, statut vital « Alive », réponse de la maladie « TF‑Tumor Free », suivi de 133 jours, année 2012, identifiant TCGA‑38‑A44F",
+      "claim": "Le patient est un homme",
       "verdict": "supported",
-      "evidence": "Facts list patient sex male, age 80.9, smoking former, vital_status Alive, disease_response TF‑Tumor Free, days_to_last_follow_up 133.0, year 2012, id TCGA‑38‑A44F."
+      "evidence": "patient.sex = 'male'"
     },
     {
-      "claim": "Diagnostic : carcinome acinaire du lobe supérieur du poumon droit, stade IB (T2a N0 M0), groupe de stade I, résection R0, latéralité droite, code ICD‑10 C34.1",
+      "claim": "Le patient a 80,9 ans",
       "verdict": "supported",
-      "evidence": "Diagnostic facts: site Upper lobe, lung; laterality Right; detail Acinar cell carcinoma; stage IB, T2a N0 M0; stage_group I; residual R0; icd10 C34.1."
+      "evidence": "patient.age = 80.9"
     },
     {
-      "claim": "non renseigne",
-      "verdict": "unverifiable",
-      "evidence": "Aucun fait fourni concernant une information \"non renseigne\" provenant de GDC."
+      "claim": "Le patient est ancien fumeur",
+      "verdict": "supported",
+      "evidence": "patient.smoking = 'former'"
     },
     {
-      "claim": "Imagerie disponible : tomodensitométrie (CT) comprenant 6 séries et 278 images",
+      "claim": "Le patient est suivi depuis 133 jours",
       "verdict": "supported",
-      "evidence": "Imagerie facts: modalites ['CT'], series 6, images 278."
+      "evidence": "patient.days_to_last_follow_up = 133.0"
     },
     {
-      "claim": "Ce compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "claim": "Le patient était vivant au moment du dernier suivi",
       "verdict": "supported",
-      "evidence": "Note explicite : le compte rendu IU est attaché à ce dossier mais provient d'un AUTRE patient."
+      "evidence": "patient.vital_status = 'Alive'"
+    },
+    {
+      "claim": "Le patient est classé « TF‑Tumor Free »",
+      "verdict": "supported",
+      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+    },
+    {
+      "claim": "Le cancer est localisé dans le lobe supérieur du poumon droit",
+      "verdict": "supported",
+      "evidence": "diagnostic.site = 'Upper lobe, lung' and diagnostic.laterality = 'Right'"
+    },
+    {
+      "claim": "Le cancer est décrit comme un carcinome acinaire",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Acinar cell carcinoma'"
+    },
+    {
+      "claim": "Le stade clinique est I",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage_group = 'I'"
+    },
+    {
+      "claim": "Le stade clinique correspond à T2a N0 M0",
+      "verdict": "supported",
+      "evidence": "diagnostic.t = 'T2a', diagnostic.n = 'N0', diagnostic.m = 'M0'"
+    },
+    {
+      "claim": "Le stade clinique est classé stade IB avec résection R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage = 'IB' and diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Le code ICD‑10 de la tumeur est C34.1",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.1'"
+    },
+    {
+      "claim": "L’identifiant ontologique de la tumeur est NCIT:C3768",
+      "verdict": "supported",
+      "evidence": "diagnostic.onto_id = 'NCIT:C3768'"
+    },
+    {
+      "claim": "Aucune mutation n’est renseignée dans le dossier",
+      "verdict": "supported",
+      "evidence": "mutations = []"
+    },
+    {
+      "claim": "Une imagerie par tomodensitométrie (CT) a été réalisée",
+      "verdict": "supported",
+      "evidence": "imagerie.modalites includes 'CT'"
+    },
+    {
+      "claim": "L’imagerie comprend 6 séries",
+      "verdict": "supported",
+      "evidence": "imagerie.series = 6"
+    },
+    {
+      "claim": "L’imagerie comprend 278 images",
+      "verdict": "supported",
+      "evidence": "imagerie.images = 278"
+    },
+    {
+      "claim": "Le compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "verdict": "supported",
+      "evidence": "Note indique que le compte rendu IU provient d'un autre patient"
+    },
+    {
+      "claim": "Examen : radiographie thoracique PA et latérale",
+      "verdict": "supported",
+      "evidence": "rapports[0].examen = 'Xray Chest PA and Lateral'"
     },
     {
       "claim": "Indication : right shoulder pain cxr sob",
       "verdict": "supported",
-      "evidence": "IU report texte commence par \"Indication: right shoulder pain cxr sob\"."
+      "evidence": "rapports[0].texte contains 'Indication: right shoulder pain cxr sob'"
     },
     {
       "claim": "Findings : The heart is normal in size",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"Findings: The heart is normal in size\"."
+      "evidence": "rapports[0].texte contains 'The heart is normal in size'"
     },
     {
       "claim": "Findings : Prominent right paratracheal soft tissue density",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"Prominent right paratracheal soft tissue density\"."
+      "evidence": "rapports[0].texte contains 'Prominent right paratracheal soft tissue density'"
     },
     {
-      "claim": "Findings : Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm",
+      "claim": "Findings : Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm\"."
+      "evidence": "rapports[0].texte contains 'Rounded mass in the right middle lobe measures approximately 4.6 cm x 3.7 cm'"
     },
     {
       "claim": "Findings : There is mild surrounding airspace disease and/or atelectasis",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"There is mild surrounding airspace disease and/or atelectasis\"."
+      "evidence": "rapports[0].texte contains 'There is mild surrounding airspace disease and/or atelectasis'"
     },
     {
       "claim": "Findings : No pleural effusions noted",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"No pleural effusions noted\"."
+      "evidence": "rapports[0].texte contains 'No pleural effusions noted'"
     },
     {
       "claim": "Findings : The visualized bony thorax appears grossly intact",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"The visualized bony thorax appears grossly intact\"."
+      "evidence": "rapports[0].texte contains 'The visualized bony thorax appears grossly intact'"
     },
     {
       "claim": "Impression : Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"Impression: Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy\"."
+      "evidence": "rapports[0].texte contains 'Impression: Right mid lung mass with mild right paratracheal soft tissue may be secondary to associated lymphadenopathy'"
     },
     {
       "claim": "Impression : Further imaging with CT of the chest is recommended",
       "verdict": "supported",
-      "evidence": "IU report texte contient \"Further imaging with CT of the chest is recommended\"."
+      "evidence": "rapports[0].texte contains 'Further imaging with CT of the chest is recommended'"
     }
   ],
-  "n_claims": 14,
-  "supported": 13,
+  "n_claims": 28,
+  "supported": 28,
   "contradicted": 0,
-  "unverifiable": 1,
+  "unverifiable": 0,
   "rules_ok": true
 }

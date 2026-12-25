@@ -34,117 +34,122 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "EGFR",
+        "TP53"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        119
+      ],
+      "found": [
+        119,
+        119
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient is a woman of 63,2 ans",
+      "claim": "Le patient est une femme de 63,2 ans",
       "verdict": "supported",
-      "evidence": "patient sex = female and age = 63.2"
+      "evidence": "patient.age = 63.2 et patient.sex = 'female'"
     },
     {
-      "claim": "Patient is non‑fumeuse",
+      "claim": "Le patient est non‑fumeuse",
       "verdict": "supported",
-      "evidence": "smoking = 'never'"
+      "evidence": "patient.smoking = 'never'"
     },
     {
-      "claim": "Patient died 119 jours après le dernier suivi",
+      "claim": "Diagnostiquée en 2007 avec un adénocarcinome pulmonaire non spécifié (NOS) du lobe inférieur du poumon gauche",
+      "verdict": "supported",
+      "evidence": "patient.year = 2007, diagnostic.detail = 'Adenocarcinoma, NOS', diagnostic.site = 'Lower lobe, lung', diagnostic.laterality = 'Left'"
+    },
+    {
+      "claim": "Classé stade IV (T2 N0 M1) selon le groupe de stade IV et le code ICD‑10 C34.3",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage_group = 'IV', diagnostic.t = 'T2', diagnostic.n = 'N0', diagnostic.m = 'M1', diagnostic.icd10 = 'C34.3'"
+    },
+    {
+      "claim": "Le statut vital est « Dead »",
+      "verdict": "supported",
+      "evidence": "patient.vital_status = 'Dead'"
+    },
+    {
+      "claim": "Le décès est survenu 119 jours après le dernier suivi",
       "verdict": "contradicted",
-      "evidence": "days_to_death = 119.0 and days_to_last_follow_up = 119.0 (death not after follow‑up)"
+      "evidence": "days_to_death = 119.0 et days_to_last_follow_up = 119.0 (les deux valeurs sont égales, pas « après »)"
     },
     {
-      "claim": "Statut vital « Dead »",
+      "claim": "Les deux valeurs étant de 119,0 jours, indiquant que le décès coïncide avec le dernier suivi enregistré",
       "verdict": "supported",
-      "evidence": "vital_status = 'Dead'"
+      "evidence": "days_to_death = 119.0 et days_to_last_follow_up = 119.0"
     },
     {
-      "claim": "Réponse tumorale « WT‑With Tumor »",
+      "claim": "La réponse à la maladie est notée « WT‑With Tumor »",
       "verdict": "supported",
-      "evidence": "disease_response = 'WT-With Tumor'"
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "Identifiant du dossier est TCGA‑50‑6591",
+      "claim": "Une mutation frameshift_variant du gène TP53 (variant F54Sfs*69) est détectée",
       "verdict": "supported",
-      "evidence": "id = 'TCGA-50-6591'"
+      "evidence": "mutations contient {gene: 'TP53', variant: 'F54Sfs*69', consequence: 'frameshift_variant'}"
     },
     {
-      "claim": "Année de collecte est 2007",
+      "claim": "Une mutation missense_variant du gène EGFR (variant L833V) est détectée",
       "verdict": "supported",
-      "evidence": "year = 2007"
+      "evidence": "mutations contient {gene: 'EGFR', variant: 'L833V', consequence: 'missense_variant'}"
     },
     {
-      "claim": "Cancer est un adénocarcinome non spécifié (NOS) du lobe inférieur du poumon gauche",
+      "claim": "Une mutation inframe_deletion du gène EGFR (variant K754_I759del) est détectée",
       "verdict": "supported",
-      "evidence": "detail = 'Adenocarcinoma, NOS', site = 'Lower lobe, lung', laterality = 'Left'"
+      "evidence": "mutations contient {gene: 'EGFR', variant: 'K754_I759del', consequence: 'inframe_deletion'}"
     },
     {
-      "claim": "Stade du cancer est IV (T2 N0 M1)",
+      "claim": "Des acquisitions d’imagerie comprennent deux séries de tomodensitométrie (CT) totalisant 33 images",
       "verdict": "supported",
-      "evidence": "stage = 'IV', t = 'T2', n = 'N0', m = 'M1'"
+      "evidence": "imagerie[0] = {'modalites': ['CT'], 'series': 2, 'images': 33}"
     },
     {
-      "claim": "Groupe de stade est IV",
+      "claim": "Une autre série combine CT et tomographie par émission de positons (PT) avec 7 séries et 1 115 images",
       "verdict": "supported",
-      "evidence": "stage_group = 'IV'"
+      "evidence": "imagerie[1] = {'modalites': ['CT', 'PT'], 'series': 7, 'images': 1115}"
     },
     {
-      "claim": "Code ICD‑10 C34.3",
+      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
       "verdict": "supported",
-      "evidence": "icd10 = 'C34.3'"
-    },
-    {
-      "claim": "Mutation frameshift_variant du gène TP53 (variant F54Sfs*69) détectée",
-      "verdict": "supported",
-      "evidence": "mutations include TP53 F54Sfs*69 with consequence frameshift_variant"
-    },
-    {
-      "claim": "Mutation missense_variant du gène EGFR (variant L833V) détectée",
-      "verdict": "supported",
-      "evidence": "mutations include EGFR L833V with consequence missense_variant"
-    },
-    {
-      "claim": "Mutation inframe_deletion du gène EGFR (variant K754_I759del) détectée",
-      "verdict": "supported",
-      "evidence": "mutations include EGFR K754_I759del with consequence inframe_deletion"
-    },
-    {
-      "claim": "Acquisitions CT comprennent 2 séries contenant 33 images",
-      "verdict": "supported",
-      "evidence": "imagerie entry: modalites ['CT'], series 2, images 33"
-    },
-    {
-      "claim": "Acquisitions combinées CT et PT comprennent 7 séries contenant 1 115 images",
-      "verdict": "supported",
-      "evidence": "imagerie entry: modalites ['CT','PT'], series 7, images 1115"
-    },
-    {
-      "claim": "Le compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
-      "verdict": "supported",
-      "evidence": "note indique que le rapport IU provient d'un autre patient"
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
     },
     {
       "claim": "Indication : XXXX",
       "verdict": "supported",
-      "evidence": "rapport IU texte contient 'Indication: XXXX.'"
+      "evidence": "rapports[0].texte contient 'Indication: XXXX.'"
     },
     {
-      "claim": "Impression : There are 2 XXXX masses within the right chest, largest over the right heart XXXX measuring up to 3.8 x 3.4 cm",
+      "claim": "Impression : There are 2 XXXX masses within the right chest, largest over the right heart XXXX measuring up to 3.8 x 3.4 cm. The appearance is concerning for metastatic disease, given the history of right‑sided breast cancer.",
       "verdict": "supported",
-      "evidence": "rapport IU texte contient cette phrase avec les placeholders XXXX"
+      "evidence": "rapports[0].texte contient l'Impression avec les placeholders XXXX"
     },
     {
-      "claim": "The appearance is concerning for metastatic disease, given the history of right‑sided breast cancer",
+      "claim": "Trouvailles : Masse(s) localisée(s) dans le thorax, multiples",
       "verdict": "supported",
-      "evidence": "rapport IU texte contient cette phrase"
-    },
-    {
-      "claim": "Finding : Mass, location = thorax, multiple",
-      "verdict": "supported",
-      "evidence": "trouvailles list includes finding 'Mass' location 'thorax, multiple'"
+      "evidence": "rapports[0].trouvailles contient {'finding': 'Mass', 'location': 'thorax, multiple'}"
     }
   ],
-  "n_claims": 21,
-  "supported": 20,
+  "n_claims": 17,
+  "supported": 16,
   "contradicted": 1,
   "unverifiable": 0,
   "rules_ok": true

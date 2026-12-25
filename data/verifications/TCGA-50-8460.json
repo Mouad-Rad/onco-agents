@@ -5,7 +5,8 @@
       "check": "stade",
       "expected": "IA",
       "found": [
-        "IA"
+        "IA",
+        "I"
       ],
       "ok": true
     },
@@ -33,77 +34,170 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "TP53"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "alive",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        829
+      ],
+      "found": [
+        829
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient est un homme de 74,7 ans, identifié sous le code TCGA‑50‑8460, vivant au moment du dernier suivi",
+      "claim": "Le patient est de sexe masculin.",
       "verdict": "supported",
-      "evidence": "patient.age = 74.7, patient.sex = 'male', patient.id = 'TCGA-50-8460', patient.vital_status = 'Alive'"
+      "evidence": "patient['sex'] = 'male'"
     },
     {
-      "claim": "Le statut tabagique est indiqué comme « unknown »",
+      "claim": "Le patient a 74,7 ans.",
       "verdict": "supported",
-      "evidence": "patient.smoking = 'unknown'"
+      "evidence": "patient['age'] = 74.7"
     },
     {
-      "claim": "Le suivi clinique s’étend sur 829,0 jours depuis le dernier examen",
+      "claim": "Le statut vital est « Alive ».",
       "verdict": "supported",
-      "evidence": "patient.days_to_last_follow_up = 829.0"
+      "evidence": "patient['vital_status'] = 'Alive'"
     },
     {
-      "claim": "La réponse de la maladie est notée « TF‑Tumor Free »",
+      "claim": "La réponse à la maladie est « TF‑Tumor Free ».",
       "verdict": "supported",
-      "evidence": "patient.disease_response = 'TF-Tumor Free'"
+      "evidence": "patient['disease_response'] = 'TF-Tumor Free'"
     },
     {
-      "claim": "Le cancer est localisé dans le lobe supérieur du poumon droit, de type adénocarcinome pulmonaire, sous‑type papillaire, non spécifié (NOS)",
+      "claim": "Le suivi s’étend sur 829,0 jours.",
       "verdict": "supported",
-      "evidence": "diagnostic.site = 'Upper lobe, lung', diagnostic.laterality = 'Right', type = 'Lung adenocarcinoma', diagnostic.detail = 'Papillary adenocarcinoma, NOS'"
+      "evidence": "patient['days_to_last_follow_up'] = 829.0"
     },
     {
-      "claim": "Le stade pathologique est IA (T1a N0 M0) avec résection R0",
+      "claim": "Le statut tabagique est « unknown ».",
       "verdict": "supported",
-      "evidence": "diagnostic.stage = 'IA', diagnostic.t = 'T1a', diagnostic.n = 'N0', diagnostic.m = 'M0', diagnostic.residual = 'R0'"
+      "evidence": "patient['smoking'] = 'unknown'"
     },
     {
-      "claim": "Le code ICD‑10 associé est C34.1",
+      "claim": "Le cancer est classé comme adénocarcinome pulmonaire.",
       "verdict": "supported",
-      "evidence": "diagnostic.icd10 = 'C34.1'"
+      "evidence": "type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "Une mutation missense du gène TP53, variante R282W, a été détectée",
+      "claim": "Le sous‑type est « Papillary adenocarcinoma, NOS ».",
       "verdict": "supported",
-      "evidence": "mutations contains {gene: 'TP53', variant: 'R282W', consequence: 'missense_variant'}"
+      "evidence": "diagnostic['detail'] = 'Papillary adenocarcinoma, NOS'"
     },
     {
-      "claim": "Des acquisitions d’imagerie ont été réalisées, comprenant des séries de tomodensitométrie (CT) et une série combinée CT/PT, pour un total de 27 séries et 4 220 images",
+      "claim": "Le cancer est situé dans le lobe supérieur du poumon droit.",
       "verdict": "supported",
-      "evidence": "imagerie series counts 6+4+12+5 = 27, images 262+449+1862+1647 = 4220"
+      "evidence": "diagnostic['site'] = 'Upper lobe, lung' and diagnostic['laterality'] = 'Right'"
     },
     {
-      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent cas",
+      "claim": "Le stade clinique est IA (groupe de stade I).",
       "verdict": "supported",
-      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+      "evidence": "diagnostic['stage'] = 'IA' and diagnostic['stage_group'] = 'I'"
+    },
+    {
+      "claim": "Les caractéristiques sont T1a N0 M0.",
+      "verdict": "supported",
+      "evidence": "diagnostic['t'] = 'T1a', diagnostic['n'] = 'N0', diagnostic['m'] = 'M0'"
+    },
+    {
+      "claim": "La résection résiduelle est R0.",
+      "verdict": "supported",
+      "evidence": "diagnostic['residual'] = 'R0'"
+    },
+    {
+      "claim": "Le code ICD‑10 est C34.1.",
+      "verdict": "supported",
+      "evidence": "diagnostic['icd10'] = 'C34.1'"
+    },
+    {
+      "claim": "L’identifiant ontologique est NCIT:C3512.",
+      "verdict": "supported",
+      "evidence": "diagnostic['onto_id'] = 'NCIT:C3512'"
+    },
+    {
+      "claim": "Une mutation missense du gène TP53, variante R282W, a été détectée.",
+      "verdict": "supported",
+      "evidence": "mutations contains {'gene':'TP53','variant':'R282W','consequence':'missense_variant'}"
+    },
+    {
+      "claim": "Le jeu d’imagerie comprend 6 séries contenant 262 images.",
+      "verdict": "supported",
+      "evidence": "imagerie entry with series=6, images=262"
+    },
+    {
+      "claim": "Le jeu d’imagerie comprend 4 séries contenant 449 images.",
+      "verdict": "supported",
+      "evidence": "imagerie entry with series=4, images=449"
+    },
+    {
+      "claim": "Le jeu d’imagerie comprend 12 séries contenant 1 862 images (CT et PT).",
+      "verdict": "supported",
+      "evidence": "imagerie entry with series=12, images=1862, modalites=['CT','PT']"
+    },
+    {
+      "claim": "Le jeu d’imagerie comprend 5 séries contenant 1 647 images.",
+      "verdict": "supported",
+      "evidence": "imagerie entry with series=5, images=1647"
+    },
+    {
+      "claim": "Le compte rendu provient d’un autre patient et ne décrit pas la tumeur du présent dossier.",
+      "verdict": "supported",
+      "evidence": "Note indique que le rapport IU est attaché mais provient d’un autre patient"
     },
     {
       "claim": "Indication : Testicular cancer, Shielded.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Indication: Testicular cancer, Shielded.'"
+      "evidence": "rapports[0]['texte'] contains 'Indication: Testicular cancer, Shielded.'"
     },
     {
-      "claim": "Findings : The heart is normal in size. The mediastinum is unremarkable. Small nodule in the right upper lung is stable. The lungs are otherwise clear.",
+      "claim": "Findings : The heart is normal in size.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains the listed Findings sentence"
+      "evidence": "rapports[0]['texte'] contains 'Findings: The heart is normal in size.'"
     },
     {
-      "claim": "Impression : Small right upper lobe nodule, stable. Otherwise, no acute disease.",
+      "claim": "Findings : The mediastinum is unremarkable.",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains the listed Impression sentence"
+      "evidence": "rapports[0]['texte'] contains 'Findings: The mediastinum is unremarkable.'"
+    },
+    {
+      "claim": "Findings : Small nodule in the right upper lung is stable.",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Findings: Small nodule in the right upper lung is stable.'"
+    },
+    {
+      "claim": "Findings : The lungs are otherwise clear.",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Findings: The lungs are otherwise clear.'"
+    },
+    {
+      "claim": "Impression : Small right upper lobe nodule, stable.",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Impression: Small right upper lobe nodule, stable.'"
+    },
+    {
+      "claim": "Impression : Otherwise, no acute disease.",
+      "verdict": "supported",
+      "evidence": "rapports[0]['texte'] contains 'Impression: Otherwise, no acute disease.'"
     }
   ],
-  "n_claims": 13,
-  "supported": 13,
+  "n_claims": 27,
+  "supported": 27,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

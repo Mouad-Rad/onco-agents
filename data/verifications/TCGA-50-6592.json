@@ -34,122 +34,196 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "TP53",
+        "PIK3CA"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        777
+      ],
+      "found": [
+        777
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Le patient est une femme de 71,7 ans, ancienne fumeuse, décédée après 777 jours de suivi, avec un statut vital « Dead »",
+      "claim": "Le patient est une femme de 71,7 ans",
       "verdict": "supported",
-      "evidence": "patient.sex='female', patient.age=71.7, patient.smoking='former', patient.vital_status='Dead', patient.days_to_last_follow_up=777"
+      "evidence": "patient.sex = 'female' et patient.age = 71.7"
     },
     {
-      "claim": "Le diagnostic est un adénocarcinome non spécifié (NOS) du lobe inférieur du poumon gauche, classé stade IB (T2 N0 M0) selon le groupe de stade I",
+      "claim": "Le patient est ancienne fumeuse",
       "verdict": "supported",
-      "evidence": "diagnostic.detail='Adenocarcinoma, NOS', diagnostic.site='Lower lobe, lung', diagnostic.laterality='Left', diagnostic.stage='IB', diagnostic.stage_group='I', diagnostic.t='T2', diagnostic.n='N0', diagnostic.m='M0'"
+      "evidence": "patient.smoking = 'former'"
     },
     {
-      "claim": "Le code ICD‑10 associé est C34.3",
+      "claim": "Le patient est décédée après 777 jours de suivi",
       "verdict": "supported",
-      "evidence": "diagnostic.icd10='C34.3'"
+      "evidence": "patient.days_to_death = 777.0 et patient.vital_status = 'Dead'"
     },
     {
-      "claim": "Une mutation missense du gène TP53 (variant R249G) a été identifiée",
+      "claim": "Le statut vital est « Dead »",
       "verdict": "supported",
-      "evidence": "mutations includes {gene:'TP53', variant:'R249G', consequence:'missense_variant'}"
+      "evidence": "patient.vital_status = 'Dead'"
     },
     {
-      "claim": "Une mutation missense du gène PIK3CA (variant K111N) a été identifiée",
+      "claim": "La réponse à la maladie est « WT‑With Tumor »",
       "verdict": "supported",
-      "evidence": "mutations includes {gene:'PIK3CA', variant:'K111N', consequence:'missense_variant'}"
+      "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "Des acquisitions d’imagerie ont été réalisées, incluant des séries de tomodensitométrie (CT)",
+      "claim": "L’identifiant du patient est TCGA‑50‑6592",
       "verdict": "supported",
-      "evidence": "imagerie entries contain modalites with 'CT'"
+      "evidence": "patient.id = 'TCGA-50-6592'"
     },
     {
-      "claim": "La première série comprend 2 séries contenant 16 images",
+      "claim": "L’année de référence est 2007",
       "verdict": "supported",
-      "evidence": "imagerie[0] = {series:2, images:16}"
+      "evidence": "patient.year = 2007"
     },
     {
-      "claim": "La deuxième série comprend 3 séries contenant 142 images",
+      "claim": "Le cancer est un adénocarcinome, NOS, du poumon",
       "verdict": "supported",
-      "evidence": "imagerie[1] = {series:3, images:142}"
+      "evidence": "diagnostic.detail = 'Adenocarcinoma, NOS' et type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "La troisième série comprend 5 séries contenant 1 609 images",
+      "claim": "Le cancer est localisé dans le lobe inférieur gauche",
       "verdict": "supported",
-      "evidence": "imagerie[2] = {series:5, images:1609}"
+      "evidence": "diagnostic.site = 'Lower lobe, lung' et diagnostic.laterality = 'Left'"
     },
     {
-      "claim": "La quatrième série combine les modalités CT et PT, avec 7 séries contenant 1 117 images",
+      "claim": "Le stade clinique est IB (T2 N0 M0)",
       "verdict": "supported",
-      "evidence": "imagerie[3] = {modalites:['CT','PT'], series:7, images:1117}"
+      "evidence": "diagnostic.stage = 'IB', diagnostic.t = 'T2', diagnostic.n = 'N0', diagnostic.m = 'M0'"
     },
     {
-      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas le présent cas",
+      "claim": "Le stade clinique appartient au groupe de stade I",
       "verdict": "supported",
-      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+      "evidence": "diagnostic.stage_group = 'I'"
     },
     {
-      "claim": "Examen : PA and lateral chest radiograph, XXXX at XXXX hours.",
+      "claim": "Le code ICD‑10 est C34.3",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.3'"
+    },
+    {
+      "claim": "L’identifiant ontologique est NCIT:C3512",
+      "verdict": "supported",
+      "evidence": "diagnostic.onto_id = 'NCIT:C3512'"
+    },
+    {
+      "claim": "Une mutation missense du gène TP53, variante R249G, a été détectée",
+      "verdict": "supported",
+      "evidence": "mutations contient {gene: 'TP53', variant: 'R249G', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "Une mutation missense du gène PIK3CA, variante K111N, a été détectée",
+      "verdict": "supported",
+      "evidence": "mutations contient {gene: 'PIK3CA', variant: 'K111N', consequence: 'missense_variant'}"
+    },
+    {
+      "claim": "L’imagerie comprend quatre séries d’examens",
+      "verdict": "supported",
+      "evidence": "imagerie contient 4 objets"
+    },
+    {
+      "claim": "Trois séries de tomodensitométrie (CT) seules (séries 2, 3 et 5)",
+      "verdict": "supported",
+      "evidence": "séries 2, 3 et 5 ont modalites ['CT']"
+    },
+    {
+      "claim": "Une série combinée CT et PT (série 7)",
+      "verdict": "supported",
+      "evidence": "série 7 a modalites ['CT', 'PT']"
+    },
+    {
+      "claim": "La série 2 comporte 16 images",
+      "verdict": "supported",
+      "evidence": "imagerie[?] series 2 images = 16"
+    },
+    {
+      "claim": "La série 3 comporte 142 images",
+      "verdict": "supported",
+      "evidence": "imagerie[?] series 3 images = 142"
+    },
+    {
+      "claim": "La série 5 comporte 1 609 images",
+      "verdict": "supported",
+      "evidence": "imagerie[?] series 5 images = 1609"
+    },
+    {
+      "claim": "La série 7 comporte 1 117 images",
+      "verdict": "supported",
+      "evidence": "imagerie[?] series 7 images = 1117"
+    },
+    {
+      "claim": "Le compte rendu radiologique suivant provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
+      "verdict": "supported",
+      "evidence": "note indique que le compte rendu IU provient d’un AUTRE patient"
+    },
+    {
+      "claim": "Examen : PA and lateral chest radiograph, XXXX at XXXX hours",
       "verdict": "supported",
       "evidence": "rapports[0].examen = 'PA and lateral chest radiograph, XXXX at XXXX hours.'"
     },
     {
-      "claim": "Indication : XXXX‑year‑old female with XXXX.",
+      "claim": "Indication : XXXX‑year‑old female with XXXX",
       "verdict": "supported",
-      "evidence": "rapports[0].texte contains 'Indication: XXXX-year-old female with XXXX.'"
+      "evidence": "rapports[0].texte contient 'Indication: XXXX-year-old female with XXXX.'"
     },
     {
-      "claim": "Findings : The cardiac and mediastinal contours are within normal limits.",
+      "claim": "Findings : The cardiac and mediastinal contours are within normal limits",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that sentence"
+      "evidence": "rapports[0].texte contient 'The cardiac and mediastinal contours are within normal limits.'"
     },
     {
-      "claim": "Findings : The lungs are well‑inflated and clear.",
+      "claim": "Findings : The lungs are well‑inflated and clear",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that sentence"
+      "evidence": "rapports[0].texte contient 'The lungs are well-inflated and clear.'"
     },
     {
-      "claim": "Findings : There is an 8 mm nodule in the left lower lobe, XXXX calcified granuloma.",
+      "claim": "Findings : There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that sentence with XXXX placeholder"
+      "evidence": "rapports[0].texte contient 'There is an 8mm nodule in the left lower lobe, XXXX calcified granuloma.'"
     },
     {
-      "claim": "Findings : There is no pneumothorax or effusion.",
+      "claim": "Findings : There is no pneumothorax or effusion",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that sentence"
+      "evidence": "rapports[0].texte contient 'There is no pneumothorax or effusion.'"
     },
     {
-      "claim": "Findings : Bony structures of the thorax are intact with minimal early degenerative change.",
+      "claim": "Findings : Bony structures of the thorax are intact with minimal early degenerative change",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that sentence"
+      "evidence": "rapports[0].texte contient 'Bony structures of the thorax are intact with minimal early degenerative change.'"
     },
     {
-      "claim": "Impression : 1. No evidence of acute cardiopulmonary process.",
+      "claim": "Impression : 1. No evidence of acute cardiopulmonary process",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that impression line"
+      "evidence": "rapports[0].texte contient 'Impression: 1. No evidence of acute cardiopulmonary process.'"
     },
     {
-      "claim": "Impression : 2. 8 mm nodule in the left lung base, XXXX calcified granuloma.",
+      "claim": "Impression : 2. 8mm nodule in the left lung base, XXXX calcified granuloma",
       "verdict": "supported",
-      "evidence": "rapports[0].texte includes that impression line with XXXX"
-    },
-    {
-      "claim": "Trouvailles : Bone and Bones – thorax, degenerative, mild",
-      "verdict": "supported",
-      "evidence": "rapports[0].trouvailles includes {finding:'Bone and Bones', location:'thorax, degenerative, mild'}"
-    },
-    {
-      "claim": "Trouvailles : Nodule – lung, base, left (side = left)",
-      "verdict": "supported",
-      "evidence": "rapports[0].trouvailles includes {finding:'Nodule', location:'lung, base, left', side:'left'}"
+      "evidence": "rapports[0].texte contient 'Impression: 2. 8mm nodule in the left lung base, XXXX calcified granuloma.'"
     }
   ],
-  "n_claims": 22,
-  "supported": 22,
+  "n_claims": 32,
+  "supported": 32,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

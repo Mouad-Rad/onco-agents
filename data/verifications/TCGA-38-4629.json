@@ -31,190 +31,166 @@
     },
     {
       "check": "fidelite_rapport_IU",
-      "citations": 0,
+      "citations": 1,
       "alterees": 0,
+      "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "EGFR",
+        "TP53",
+        "NF1",
+        "ERBB2"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        864
+      ],
+      "found": [
+        864
+      ],
       "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient identified TCGA‑38‑4629 is male",
+      "claim": "Le patient est un homme de 68,7 ans",
       "verdict": "supported",
-      "evidence": "patient sex = 'male'"
+      "evidence": "patient['sex']='male' et patient['age']=68.7"
     },
     {
-      "claim": "Patient age is 68.7 years",
+      "claim": "Le patient est un ancien fumeur",
       "verdict": "supported",
-      "evidence": "patient age = 68.7"
+      "evidence": "patient['smoking']='former'"
     },
     {
-      "claim": "Patient is a former smoker",
+      "claim": "Le patient est décédé après 864 jours de suivi",
       "verdict": "supported",
-      "evidence": "patient smoking = 'former'"
+      "evidence": "patient['days_to_death']=864.0 et patient['vital_status']='Dead'"
     },
     {
-      "claim": "Vital status is deceased",
+      "claim": "Le statut vital du patient est « Dead »",
       "verdict": "supported",
-      "evidence": "patient vital_status = 'Dead'"
+      "evidence": "patient['vital_status']='Dead'"
     },
     {
-      "claim": "Death interval is 864 days",
+      "claim": "Le diagnostic porte sur un adénocarcinome non spécifié (NOS) du lobe supérieur du poumon droit",
       "verdict": "supported",
-      "evidence": "patient days_to_death = 864.0"
+      "evidence": "diagnostic['detail']='Adenocarcinoma, NOS', diagnostic['site']='Upper lobe, lung', diagnostic['laterality']='Right'"
     },
     {
-      "claim": "Last follow‑up is 864 days",
+      "claim": "Le cancer est classé stade IIB (T3 N0 M0)",
       "verdict": "supported",
-      "evidence": "patient days_to_last_follow_up = 864.0"
+      "evidence": "diagnostic['stage']='IIB', diagnostic['t']='T3', diagnostic['n']='N0', diagnostic['m']='M0'"
     },
     {
-      "claim": "Disease response is \"WT‑With Tumor\"",
+      "claim": "La résection est R0",
       "verdict": "supported",
-      "evidence": "patient disease_response = 'WT-With Tumor'"
+      "evidence": "diagnostic['residual']='R0'"
     },
     {
-      "claim": "Reference year is 2003",
+      "claim": "Le groupe de stade est indiqué comme II",
       "verdict": "supported",
-      "evidence": "patient year = 2003"
+      "evidence": "diagnostic['stage_group']='II'"
     },
     {
-      "claim": "Diagnosis is lung adenocarcinoma",
+      "claim": "Le code ICD‑10 associé est C34.1",
       "verdict": "supported",
-      "evidence": "type = 'Lung adenocarcinoma'"
+      "evidence": "diagnostic['icd10']='C34.1'"
     },
     {
-      "claim": "Tumor location is right upper lobe",
+      "claim": "Le type histologique est « Lung adenocarcinoma »",
       "verdict": "supported",
-      "evidence": "diagnostic site = 'Upper lobe, lung' and laterality = 'Right'"
+      "evidence": "type='Lung adenocarcinoma'"
     },
     {
-      "claim": "Stage is IIB (stage group II)",
+      "claim": "Une mutation frameshift_variant du gène TP53 (L201Ffs*8) est détectée",
       "verdict": "supported",
-      "evidence": "diagnostic stage = 'IIB' and stage_group = 'II'"
+      "evidence": "mutations contient {'gene':'TP53','variant':'L201Ffs*8','consequence':'frameshift_variant'}"
     },
     {
-      "claim": "TNM classification is T3 N0 M0",
+      "claim": "Une mutation missense_variant du gène NF1 (L1208F) est détectée",
       "verdict": "supported",
-      "evidence": "diagnostic t='T3', n='N0', m='M0'"
+      "evidence": "mutations contient {'gene':'NF1','variant':'L1208F','consequence':'missense_variant'}"
     },
     {
-      "claim": "Resection margin is R0",
+      "claim": "Une mutation missense_variant du gène ERBB2 (V308M) est détectée",
       "verdict": "supported",
-      "evidence": "diagnostic residual = 'R0'"
+      "evidence": "mutations contient {'gene':'ERBB2','variant':'V308M','consequence':'missense_variant'}"
     },
     {
-      "claim": "Histology is \"Adenocarcinoma, NOS\"",
+      "claim": "Une mutation missense_variant du gène EGFR (G465R) est détectée",
       "verdict": "supported",
-      "evidence": "diagnostic detail = 'Adenocarcinoma, NOS'"
+      "evidence": "mutations contient {'gene':'EGFR','variant':'G465R','consequence':'missense_variant'}"
     },
     {
-      "claim": "ICD‑10 code is C34.1",
+      "claim": "Des acquisitions d’imagerie par tomodensitométrie (CT) sont disponibles, chacune comportant 2 séries",
       "verdict": "supported",
-      "evidence": "diagnostic icd10 = 'C34.1'"
+      "evidence": "imagerie[0]['modalites']=['CT'], imagerie[0]['series']=2 (et idem pour les deux autres)"
     },
     {
-      "claim": "TP53 mutation variant L201Ffs*8 is a frameshift_variant",
+      "claim": "Le premier jeu d’acquisitions comprend 63 images",
       "verdict": "supported",
-      "evidence": "mutations include TP53 L201Ffs*8, consequence 'frameshift_variant'"
+      "evidence": "imagerie[0]['images']=63"
     },
     {
-      "claim": "NF1 mutation variant L1208F is a missense_variant",
+      "claim": "Le deuxième jeu d’acquisitions comprend 55 images",
       "verdict": "supported",
-      "evidence": "mutations include NF1 L1208F, consequence 'missense_variant'"
+      "evidence": "imagerie[1]['images']=55"
     },
     {
-      "claim": "ERBB2 mutation variant V308M is a missense_variant",
+      "claim": "Le troisième jeu d’acquisitions comprend 64 images",
       "verdict": "supported",
-      "evidence": "mutations include ERBB2 V308M, consequence 'missense_variant'"
+      "evidence": "imagerie[2]['images']=64"
     },
     {
-      "claim": "EGFR mutation variant G465R is a missense_variant",
+      "claim": "Le compte rendu radiologique identifié sous l’ID IU‑2944 provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
       "verdict": "supported",
-      "evidence": "mutations include EGFR G465R, consequence 'missense_variant'"
+      "evidence": "Note indique que le compte rendu IU est attaché mais provient d’un AUTRE patient"
     },
     {
-      "claim": "CT imaging comprises 2 series and 63 images",
+      "claim": "Indication : XXXX",
       "verdict": "supported",
-      "evidence": "imagerie entry: modalites ['CT'], series 2, images 63"
+      "evidence": "rapports[0]['texte'] contient 'Indication: XXXX'"
     },
     {
-      "claim": "CT imaging comprises 2 series and 55 images",
+      "claim": "Impression : « There is a large masslike opacity in the right lung base which may represent a lung cancer. Additional evaluation XXXX advised. Right hilum appears prominent and may contain some enlarged lymph XXXX. Some calcified granulomas are seen with within the right lung. Unremarkable mediastinal contour. No effusions. »",
       "verdict": "supported",
-      "evidence": "imagerie entry: modalites ['CT'], series 2, images 55"
+      "evidence": "rapports[0]['texte'] contient exactement cette impression avec les placeholders XXXX"
     },
     {
-      "claim": "CT imaging comprises 2 series and 64 images",
+      "claim": "Les constatations listées sont : calcified granuloma (lung, right, multiple)",
       "verdict": "supported",
-      "evidence": "imagerie entry: modalites ['CT'], series 2, images 64"
+      "evidence": "rapports[0]['trouvailles'] inclut {'finding':'Calcified Granuloma','location':'lung, right, multiple'}"
     },
     {
-      "claim": "The report comes from another patient and does not describe the tumor of the present case",
+      "claim": "Les constatations listées sont : hilum (right, prominent)",
       "verdict": "supported",
-      "evidence": "NOTE: le compte rendu IU est attache a ce dossier mais provient d'un AUTRE patient"
+      "evidence": "rapports[0]['trouvailles'] inclut {'finding':'Lung','location':'hilum, right, prominent'}"
     },
     {
-      "claim": "Indication: XXXX",
+      "claim": "Les constatations listées sont : opacity (lung, base, right, large)",
       "verdict": "supported",
-      "evidence": "rapport texte contains 'Indication: XXXX'"
+      "evidence": "rapports[0]['trouvailles'] inclut {'finding':'Opacity','location':'lung, base, right, large'}"
     },
     {
-      "claim": "There is a large masslike opacity in the right lung base which may represent a lung cancer",
+      "claim": "Les constatations listées sont : mass (lung, base, right, large)",
       "verdict": "supported",
-      "evidence": "rapport impression includes that sentence"
-    },
-    {
-      "claim": "Additional evaluation XXXX advised",
-      "verdict": "supported",
-      "evidence": "rapport texte contains 'Additional evaluation XXXX advised'"
-    },
-    {
-      "claim": "Right hilum appears prominent",
-      "verdict": "supported",
-      "evidence": "rapport impression includes 'Right hilum appears prominent'"
-    },
-    {
-      "claim": "May contain some enlarged lymph XXXX",
-      "verdict": "supported",
-      "evidence": "rapport texte contains 'May contain some enlarged lymph XXXX'"
-    },
-    {
-      "claim": "Some calcified granulomas are seen within the right lung",
-      "verdict": "supported",
-      "evidence": "rapport impression includes 'Some calcified granulomas are seen with within the right lung'"
-    },
-    {
-      "claim": "Unremarkable mediastinal contour",
-      "verdict": "supported",
-      "evidence": "rapport impression includes 'Unremarkable mediastinal contour'"
-    },
-    {
-      "claim": "No effusions",
-      "verdict": "supported",
-      "evidence": "rapport impression includes 'No effusions'"
-    },
-    {
-      "claim": "Finding: Calcified Granuloma, localisation: lung, right, multiple, côté: right",
-      "verdict": "supported",
-      "evidence": "rapport trouvailles list includes that finding"
-    },
-    {
-      "claim": "Finding: Lung, localisation: hilum, right, prominent, côté: right",
-      "verdict": "supported",
-      "evidence": "rapport trouvailles list includes that finding"
-    },
-    {
-      "claim": "Finding: Opacity, localisation: lung, base, right, large, côté: right",
-      "verdict": "supported",
-      "evidence": "rapport trouvailles list includes that finding"
-    },
-    {
-      "claim": "Finding: Mass, localisation: lung, base, right, large, côté: right",
-      "verdict": "supported",
-      "evidence": "rapport trouvailles list includes that finding"
+      "evidence": "rapports[0]['trouvailles'] inclut {'finding':'Mass','location':'lung, base, right, large'}"
     }
   ],
-  "n_claims": 35,
-  "supported": 35,
+  "n_claims": 25,
+  "supported": 25,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

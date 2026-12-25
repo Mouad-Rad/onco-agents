@@ -6,8 +6,7 @@
       "expected": "IIIA",
       "found": [
         "IIIA",
-        "III",
-        "IIIA"
+        "III"
       ],
       "ok": true
     },
@@ -35,192 +34,191 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [
+        "EGFR"
+      ],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        189
+      ],
+      "found": [
+        189,
+        189
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient code TCGA‑50‑6595 is a woman aged 74.5 years",
+      "claim": "Le patient identifié sous le code TCGA-50-6595 est une femme âgée de 74,5 ans.",
       "verdict": "supported",
-      "evidence": "patient sex 'female', age 74.5"
+      "evidence": "patient sex='female', age=74.5"
     },
     {
-      "claim": "Patient is a former smoker",
+      "claim": "Le patient est fumeuse ancienne.",
       "verdict": "supported",
-      "evidence": "smoking 'former'"
+      "evidence": "smoking='former'"
     },
     {
-      "claim": "Patient vital status is deceased",
+      "claim": "Le statut vital du patient est décédé.",
       "verdict": "supported",
-      "evidence": "vital_status 'Dead'"
+      "evidence": "vital_status='Dead'"
     },
     {
-      "claim": "Time from diagnosis to death is 189.0 days",
+      "claim": "Le délai de décès du patient est de 189,0 jours.",
       "verdict": "supported",
-      "evidence": "days_to_death 189.0"
+      "evidence": "days_to_death=189.0"
     },
     {
-      "claim": "Year of diagnosis is 2009",
+      "claim": "Le délai de suivi final du patient est de 189,0 jours.",
       "verdict": "supported",
-      "evidence": "year 2009"
+      "evidence": "days_to_last_follow_up=189.0"
     },
     {
-      "claim": "Disease response is \"WT‑With Tumor\"",
+      "claim": "Le patient a été diagnostiqué en 2009.",
       "verdict": "supported",
-      "evidence": "disease_response 'WT-With Tumor'"
+      "evidence": "year=2009"
     },
     {
-      "claim": "Histologic type is adenocarcinoma of lung, NOS",
+      "claim": "Le patient présente une réponse à la maladie de type WT‑With Tumor.",
       "verdict": "supported",
-      "evidence": "diagnostic detail 'Adenocarcinoma, NOS'"
+      "evidence": "disease_response='WT-With Tumor'"
     },
     {
-      "claim": "Tumor site is upper lobe of right lung",
+      "claim": "Le type histologique est un adénocarcinome, NOS du poumon.",
       "verdict": "supported",
-      "evidence": "site 'Upper lobe, lung', laterality 'Right'"
+      "evidence": "diagnostic.detail='Adenocarcinoma, NOS', type='Lung adenocarcinoma'"
     },
     {
-      "claim": "Clinical stage is IIIA (stage_group III, stage IIIA)",
+      "claim": "La localisation tumorale est le lobe supérieur droit.",
       "verdict": "supported",
-      "evidence": "stage_group 'III', stage 'IIIA'"
+      "evidence": "diagnostic.site='Upper lobe, lung', laterality='Right'"
     },
     {
-      "claim": "TNM classification is T2, N2, M0",
+      "claim": "Le stade est IIIA (groupe de stade III).",
       "verdict": "supported",
-      "evidence": "t 'T2', n 'N2', m 'M0'"
+      "evidence": "stage='IIIA', stage_group='III'"
     },
     {
-      "claim": "ICD‑10 code is C34.1",
+      "claim": "Les critères de stadification sont T2 N2 M0.",
       "verdict": "supported",
-      "evidence": "icd10 'C34.1'"
+      "evidence": "t='T2', n='N2', m='M0'"
     },
     {
-      "claim": "EGFR S768I mutation is a missense_variant",
+      "claim": "Le code ICD‑10 est C34.1.",
       "verdict": "supported",
-      "evidence": "gene EGFR, variant S768I, consequence missense_variant"
+      "evidence": "icd10='C34.1'"
     },
     {
-      "claim": "EGFR G719A mutation is a missense_variant",
+      "claim": "Mutation EGFR S768I de type missense_variant.",
       "verdict": "supported",
-      "evidence": "gene EGFR, variant G719A, consequence missense_variant"
+      "evidence": "mutations includes EGFR S768I missense_variant"
     },
     {
-      "claim": "Three imaging series are available",
+      "claim": "Mutation EGFR G719A de type missense_variant.",
       "verdict": "supported",
-      "evidence": "imagerie list contains three entries"
+      "evidence": "mutations includes EGFR G719A missense_variant"
     },
     {
-      "claim": "First series modality is CT, contains 6 series, 549 images",
+      "claim": "Première acquisition : modalité CT, 6 séries, 549 images.",
       "verdict": "supported",
-      "evidence": "first series modalites ['CT'], series 6, images 549"
+      "evidence": "imagerie[0] modalites=['CT'], series=6, images=549"
     },
     {
-      "claim": "Second series modalities are CT and PT, contains 5 series, 1 069 images",
+      "claim": "Deuxième acquisition : modalités CT et PT, 5 séries, 1069 images.",
       "verdict": "supported",
-      "evidence": "second series modalites ['CT','PT'], series 5, images 1069"
+      "evidence": "imagerie[1] modalites=['CT','PT'], series=5, images=1069"
     },
     {
-      "claim": "Third series modality is CT, contains 4 series, 89 images",
+      "claim": "Troisième acquisition : modalité CT, 4 séries, 89 images.",
       "verdict": "supported",
-      "evidence": "third series modalites ['CT'], series 4, images 89"
+      "evidence": "imagerie[2] modalites=['CT'], series=4, images=89"
     },
     {
-      "claim": "Indication: XXXX‑year‑old male with worsening XXXX loss",
+      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la patiente présentée.",
       "verdict": "supported",
-      "evidence": "IU report text contains exactly this phrase"
+      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
     },
     {
-      "claim": "Findings: The cardiac and mediastinal contours are within normal limits",
+      "claim": "Indication : XXXX‑year‑old male with worsening XXXX loss.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte contient exactement cette phrase"
     },
     {
-      "claim": "There are calcifications of the aortic XXXX",
+      "claim": "Rule out malignancy.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut 'Rule out malignancy.'"
     },
     {
-      "claim": "The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms",
+      "claim": "Findings : The cardiac and mediastinal contours are within normal limits.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "There is haziness in the right lung apex",
+      "claim": "There are calcifications of the aortic XXXX.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "There is a 1.7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view",
+      "claim": "The lungs are hyperinflated with increased retrosternal airspace and flattening of hemidiaphragms.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "This may represent a vessel on end",
+      "claim": "There is haziness in the right lung apex.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "There is no consolidation, pneumothorax, or effusion",
+      "claim": "There is a 1.7 cm nodular density in the medial right lung base seen on the frontal view, not identified on the lateral view.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "There are mild degenerative changes of the spine",
+      "claim": "This may represent a vessel on end.",
       "verdict": "supported",
-      "evidence": "IU report text includes this sentence"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "Impression 1: Haziness in the right lung apex and questionable right middle lobe pulmonary nodule. These may be explained by overlapping structures, XXXX chest would be useful for further evaluation",
+      "claim": "There is no consolidation, pneumothorax, or effusion.",
       "verdict": "supported",
-      "evidence": "IU report text includes this impression"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "Impression 2: Emphysematous changes",
+      "claim": "There are mild degenerative changes of the spine.",
       "verdict": "supported",
-      "evidence": "IU report text includes this impression"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "Trouvaille: Spine – degenerative, mild",
+      "claim": "Impression : 1. Haziness in the right lung apex and questionable right middle lobe pulmonary nodule.",
       "verdict": "supported",
-      "evidence": "trouvailles list includes finding Spine, location degenerative, mild"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "Trouvaille: Emphysema",
+      "claim": "These may be explained by overlapping structures, XXXX chest would be useful for further evaluation.",
       "verdict": "supported",
-      "evidence": "trouvailles list includes finding Emphysema"
+      "evidence": "rapport IU texte inclut cette phrase"
     },
     {
-      "claim": "Trouvaille: Nodule – lung, base, right",
+      "claim": "2. Emphysematous changes.",
       "verdict": "supported",
-      "evidence": "trouvailles list includes finding Nodule, location lung, base, right"
-    },
-    {
-      "claim": "Trouvaille: Density – lung, base, right, round",
-      "verdict": "supported",
-      "evidence": "trouvailles list includes finding Density, location lung, base, right, round"
-    },
-    {
-      "claim": "Trouvaille: Opacity – lung, apex, right",
-      "verdict": "supported",
-      "evidence": "trouvailles list includes finding Opacity, location lung, apex, right"
-    },
-    {
-      "claim": "Trouvaille: Diaphragm – flattened",
-      "verdict": "supported",
-      "evidence": "trouvailles list includes finding Diaphragm, location flattened"
-    },
-    {
-      "claim": "Trouvaille: Lung – hyperdistention",
-      "verdict": "supported",
-      "evidence": "trouvailles list includes finding Lung, location hyperdistention"
-    },
-    {
-      "claim": "Trouvaille: Calcinosis – aorta",
-      "verdict": "supported",
-      "evidence": "trouvailles list includes finding Calcinosis, location aorta"
+      "evidence": "rapport IU texte inclut cette phrase"
     }
   ],
-  "n_claims": 36,
-  "supported": 36,
+  "n_claims": 31,
+  "supported": 31,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true

@@ -33,167 +33,173 @@
       "citations": 0,
       "alterees": 0,
       "ok": true
+    },
+    {
+      "check": "mutations",
+      "cited": [],
+      "not_in_record": [],
+      "ok": true
+    },
+    {
+      "check": "statut_vital",
+      "expected": "dead",
+      "ok": true
+    },
+    {
+      "check": "jours",
+      "allowed": [
+        1830
+      ],
+      "found": [
+        1830
+      ],
+      "ok": true
     }
   ],
   "claims": [
     {
-      "claim": "Patient de sexe féminin",
+      "claim": "Le patient est une femme âgée de 79,4 ans",
       "verdict": "supported",
-      "evidence": "patient.sex = 'female'"
+      "evidence": "patient.sex = 'female' et patient.age = 79.4"
     },
     {
-      "claim": "Âge du patient 79,4 ans",
-      "verdict": "supported",
-      "evidence": "patient.age = 79.4"
-    },
-    {
-      "claim": "Identifiant du patient TCGA‑50‑5055",
-      "verdict": "supported",
-      "evidence": "patient.id = 'TCGA-50-5055'"
-    },
-    {
-      "claim": "Statut vital décédé",
+      "claim": "Le patient est décédée avec un statut vital « Dead »",
       "verdict": "supported",
       "evidence": "patient.vital_status = 'Dead'"
     },
     {
-      "claim": "Délai depuis le diagnostic jusqu’au décès 1 830,0 jours",
+      "claim": "Le suivi final est à 1830 jours, le décès coïncidant avec le dernier suivi",
       "verdict": "supported",
-      "evidence": "patient.days_to_death = 1830.0"
+      "evidence": "patient.days_to_last_follow_up = 1830.0 et patient.days_to_death = 1830.0"
     },
     {
-      "claim": "Délai depuis le diagnostic jusqu’au décès identique au délai depuis le dernier suivi",
-      "verdict": "supported",
-      "evidence": "patient.days_to_death = patient.days_to_last_follow_up = 1830.0"
-    },
-    {
-      "claim": "Tabagisme indiqué comme inconnu",
+      "claim": "Le statut tabagique est indiqué comme « unknown »",
       "verdict": "supported",
       "evidence": "patient.smoking = 'unknown'"
     },
     {
-      "claim": "Réponse à la maladie notée comme WT‑With Tumor",
+      "claim": "La réponse à la maladie est « WT‑With Tumor »",
       "verdict": "supported",
       "evidence": "patient.disease_response = 'WT-With Tumor'"
     },
     {
-      "claim": "Année de référence du dossier 2008",
+      "claim": "L’année de référence du dossier est 2008",
       "verdict": "supported",
       "evidence": "patient.year = 2008"
     },
     {
-      "claim": "Cancer classé comme adénocarcinome pulmonaire (Lung adenocarcinoma)",
+      "claim": "Le diagnostic porte sur un adénocarcinome pulmonaire avec sous‑types mixtes, situé dans le lobe inférieur du poumon gauche",
+      "verdict": "supported",
+      "evidence": "diagnostic.detail = 'Adenocarcinoma with mixed subtypes', diagnostic.site = 'Lower lobe, lung', diagnostic.laterality = 'Left'"
+    },
+    {
+      "claim": "Le stade clinique est IIA (T1 N1 M0) avec résection R0",
+      "verdict": "supported",
+      "evidence": "diagnostic.stage_group = 'II', diagnostic.stage = 'IIA', diagnostic.t = 'T1', diagnostic.n = 'N1', diagnostic.m = 'M0', diagnostic.residual = 'R0'"
+    },
+    {
+      "claim": "Le code ICD‑10 est C34.3",
+      "verdict": "supported",
+      "evidence": "diagnostic.icd10 = 'C34.3'"
+    },
+    {
+      "claim": "L’identifiant ontologique est NCIT:C3512",
+      "verdict": "supported",
+      "evidence": "diagnostic.onto_id = 'NCIT:C3512'"
+    },
+    {
+      "claim": "Le type histologique est « Lung adenocarcinoma »",
       "verdict": "supported",
       "evidence": "type = 'Lung adenocarcinoma'"
     },
     {
-      "claim": "Localisation tumorale le lobe inférieur du poumon gauche (C34.3)",
+      "claim": "Biologie (mutations) non renseignée",
       "verdict": "supported",
-      "evidence": "diagnostic.site = 'Lower lobe, lung', diagnostic.laterality = 'Left', diagnostic.icd10 = 'C34.3'"
+      "evidence": "mutations = [] (liste vide)"
     },
     {
-      "claim": "Stade clinique IIA correspondant à T1 N1 M0 avec résection R0",
+      "claim": "Imagerie par tomographie par émission de positons (PT) : 1 série contenant 161 images",
       "verdict": "supported",
-      "evidence": "diagnostic.stage = 'IIA', diagnostic.t = 'T1', diagnostic.n = 'N1', diagnostic.m = 'M0', diagnostic.residual = 'R0'"
+      "evidence": "imagerie[0] : modalites ['PT'], series 1, images 161"
     },
     {
-      "claim": "Détail histologique indique un adénocarcinome avec sous‑types mixtes",
+      "claim": "Imagerie par tomographie par émission de positons (PT) : 1 série contenant 32 images",
       "verdict": "supported",
-      "evidence": "diagnostic.detail = 'Adenocarcinoma with mixed subtypes'"
+      "evidence": "imagerie[1] : modalites ['PT'], series 1, images 32"
     },
     {
-      "claim": "Aucune mutation n’est répertoriée dans le jeu de données",
+      "claim": "Le compte rendu suivant provient d’un autre patient et ne décrit pas la tumeur du présent cas",
       "verdict": "supported",
-      "evidence": "mutations = []"
-    },
-    {
-      "claim": "Deux séries d’imagerie ont été réalisées, toutes deux en tomographie par émission de positons (PT)",
-      "verdict": "supported",
-      "evidence": "imagerie[0].modalites = ['PT'] and imagerie[1].modalites = ['PT']"
-    },
-    {
-      "claim": "La première série comprend 161 images",
-      "verdict": "supported",
-      "evidence": "imagerie[0].images = 161"
-    },
-    {
-      "claim": "La seconde série comprend 32 images",
-      "verdict": "supported",
-      "evidence": "imagerie[1].images = 32"
-    },
-    {
-      "claim": "Le compte rendu radiologique provient d’un autre patient et ne décrit pas la tumeur du présent dossier",
-      "verdict": "supported",
-      "evidence": "NOTE indique que le compte rendu IU provient d'un AUTRE patient"
+      "evidence": "Note explicite : le compte rendu IU est attaché à ce dossier mais provient d'un AUTRE patient"
     },
     {
       "claim": "Indication : Lung cancer",
       "verdict": "supported",
-      "evidence": "rapport texte commence par 'Indication: Lung cancer.'"
+      "evidence": "rapport.texte contient 'Indication: Lung cancer.'"
     },
     {
       "claim": "Findings : The heart size and pulmonary vascularity appear within normal limits",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'The heart size and pulmonary vascularity appear within normal limits.'"
+      "evidence": "rapport.texte contient 'The heart size and pulmonary vascularity appear within normal limits.'"
     },
     {
       "claim": "Findings : Left pleural effusion is present",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'Left pleural effusion is present.'"
+      "evidence": "rapport.texte contient 'Left pleural effusion is present.'"
     },
     {
       "claim": "Findings : A mass density is present in the left midlung zone",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'A mass density is present in the left midlung zone.'"
+      "evidence": "rapport.texte contient 'A mass density is present in the left midlung zone.'"
     },
     {
       "claim": "Findings : This measures approximately 3.2 cm in diameter",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'This measures approximately 3.2 cm in diameter.'"
+      "evidence": "rapport.texte contient 'This measures approximately 3.2 cm in diameter.'"
     },
     {
       "claim": "Findings : Air‑fluid level is present behind the heart which probably represents a hiatal hernia",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'Air-fluid level is present behind the heart which probably represents a hiatal hernia.'"
+      "evidence": "rapport.texte contient 'Air-fluid level is present behind the heart which probably represents a hiatal hernia.'"
     },
     {
       "claim": "Findings : Some XXXX of right lung atelectasis are noted",
       "verdict": "supported",
-      "evidence": "rapport texte contient exactement 'Some XXXX of right lung atelectasis are noted.'"
+      "evidence": "rapport.texte contient 'Some XXXX of right lung atelectasis are noted.' (XXXX est le masque)"
     },
     {
       "claim": "Findings : Osteopenia and XXXX deformities are present in the spine",
       "verdict": "supported",
-      "evidence": "rapport texte contient exactement 'Osteopenia and XXXX deformities are present in the spine.'"
+      "evidence": "rapport.texte contient 'Osteopenia and XXXX deformities are present in the spine.' (XXXX est le masque)"
     },
     {
       "claim": "Findings : Multiple surgical clips are noted",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'Multiple surgical clips are noted.'"
+      "evidence": "rapport.texte contient 'Multiple surgical clips are noted.'"
     },
     {
       "claim": "Findings : No pneumothorax is seen",
       "verdict": "supported",
-      "evidence": "rapport texte contient 'No pneumothorax is seen.'"
+      "evidence": "rapport.texte contient 'No pneumothorax is seen.'"
     },
     {
       "claim": "Impression : 1. Left midlung mass",
       "verdict": "supported",
-      "evidence": "rapport texte impression liste '1. Left midlung mass.'"
+      "evidence": "rapport.texte contient 'Impression: 1. Left midlung mass.'"
     },
     {
       "claim": "Impression : 2. Left base effusion",
       "verdict": "supported",
-      "evidence": "rapport texte impression liste '2. Left base effusion.'"
+      "evidence": "rapport.texte contient '2. Left base effusion.'"
     },
     {
       "claim": "Impression : 3. Probable hiatal hernia",
       "verdict": "supported",
-      "evidence": "rapport texte impression liste '3. Probable hiatal hernia.'"
+      "evidence": "rapport.texte contient '3. Probable hiatal hernia.'"
     }
   ],
-  "n_claims": 31,
-  "supported": 31,
+  "n_claims": 28,
+  "supported": 28,
   "contradicted": 0,
   "unverifiable": 0,
   "rules_ok": true
