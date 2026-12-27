@@ -70,7 +70,7 @@ Create a `.env` file:
 | Run on 18 patients | Result |
 |---|---|
 | Final status | 15 verified, 2 corrected, 1 flagged |
-| Rule checks, injected errors | 140 / 140 detected |
+| Rule checks, injected errors | 123 / 123 detected |
 | LLM judge, injected errors | 46 / 49 detected |
 
 ## Project layout
@@ -80,3 +80,4 @@ Create a `.env` file:
     scripts/       runs and evaluations (one-off tools in scripts/archive/)
     data/cases/    patient records
     data/summaries/, data/verifications/    pipeline outputs
+
